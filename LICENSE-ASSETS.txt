@@ -1,4 +1,49 @@
-﻿本仓库中 assets/ 下的立绘为本模组作者在《Steel Wolverines》游戏内截取的画面，仅用于本模组展示；
-游戏本体、单位模型与贴图版权归 Steel Wolverines 原开发方所有。
-locale/ 下的中文词条由本模组作者编写，与 Cpt-Ryo 的汉化包互补，不包含其词条内容。
-数据文件（data/*.json）为本模组作者依据原版数据结构编写的原创配置，采用 MIT 许可（同 LICENSE-CODE.txt）。
+ASSETS 许可与来源说明 —— Undertow: Russian Firepower
+=====================================================
+
+本文件说明本模组中**美术、字体与第三方素材**的来源、用途与使用限制。
+代码与数据本身的许可见 LICENSE-CODE.txt（MIT）。
+
+1. 立绘（modpack/undertow_ru_firepower/assets/portraits/，29 张 PNG，640×360）
+------------------------------------------------------------------------------
+- 来源：公开网络图片；逐张来源 URL 记录在 modpack/undertow_ru_firepower/data/image_manifest.json
+  （items 字段为 "单位 id -> 原始 URL"），主要来自 Wikimedia Commons（12 张）、ZALA Aero（2 张），
+  以及 Army Recognition、Janes、ROE.ru、United24、Frontliner、Britannica、StateWatch 等公开页面。
+- 处理：tools/prepare_firepower_images.py 按 640×360 居中裁剪（Pillow），不做其他修饰。
+- 一部分百科 photo 记录写作 credit = "UNDERTOW DEMO russia pack"、source = "reference screenshot"，
+  即取自游戏内/官方公开宣传截图的参考图（具体哪些条目以 image_manifest.json 与 encyclopedia.json 为准）。
+- 权利状态：**逐张版权与再分发许可未逐一核实（未验证）**。绝大部分为公开可访问的军事/新闻图片，
+  其权利通常属于原始摄影者/媒体；本模组仅作非商业同人用途的 640×360 裁切引用。
+- 使用限制：不得用于商业用途；转载或以本模组为基础再发布时请保留本文件、注明"立绘取自公开网络图片，
+  原来源见 image_manifest.json"，并在合适位置链接本仓库。
+- 若原作者/媒体要求下架，请在本仓库提 issue，我们会移除相关图片或替换为自制素材。
+
+2. 字体（locale_base/zh.ttf、zh-bold.ttf；安装后为 <mods>/undertow_ru_firepower/locale/zh.ttf、zh-bold.ttf）
+------------------------------------------------------------------------------
+- 安装器文案称其为 **Noto 字体**（Noto Sans CJK 系），版权属 Google / 原字体作者，
+  以 SIL Open Font License 1.1 发布的版本为常见情形；但**本仓库未附带该字体的许可文本，属未验证项**。
+- 用途：仅在"无其他中文包"的全量模式下复制给游戏显示中文；
+  若你已有 Cpt-Ryo 等中文包，安装器走增量模式，不会复制字体文件。
+- 使用限制：遵循原字体许可；请勿单独 redistribut 这两个字体文件而不带许可文本。
+
+3. 中文词库
+------------------------------------------------------------------------------
+- locale/zh_dlc.po（129 条）为本项目自制词条，随 MIT（LICENSE-CODE.txt）。
+- locale_base/zh_base.po 中来源非本项目的词条，版权归原词库作者（参见 CREDITS.md 中对 Cpt-Ryo 的致谢）。
+
+4. 游戏本体资源
+------------------------------------------------------------------------------
+- 本模组**不包含、不修改、不重打包** Steel Wolverines 的 *.pck 或任何游戏内资源；
+  引用到的原版精灵（sprites/uav/orlan_10.png、sprites/lm/lancet.png、sprites/lm/switchblade_600.png、
+  ah64e 的机体与残骸贴图等）仍从原版游戏读取，仅在运行时按路径引用。
+- "Steel Wolverines - Modern Armored Combat"、Godot 及相关名称、商标归各自权利人；
+  本模组是非官方同人作品，与原开发者/发行方无关，也未获其授权或背书。
+
+5. 使用条款摘要
+------------------------------------------------------------------------------
+- 允许：个人游玩、直播/录像、改造自用、以本模组为基础发布衍生 mod（需保留本文件与 CREDITS.md 的致谢，
+  并遵守第 1、2 条对图片与字体的限制）。
+- 禁止：将本模组的立绘/字体用于商业产品；删除或篡改原作者署名后重新发布；声称本模组为官方作品。
+- 免责：本模组按"现状"提供，不附带任何担保；因使用导致的存档损坏、联机兼容问题等，作者不承担责任。
+
+最后更新：2026-12-31
