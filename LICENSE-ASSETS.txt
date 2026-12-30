@@ -1,0 +1,4 @@
+﻿本仓库中 assets/ 下的立绘为本模组作者在《Steel Wolverines》游戏内截取的画面，仅用于本模组展示；
+游戏本体、单位模型与贴图版权归 Steel Wolverines 原开发方所有。
+locale/ 下的中文词条由本模组作者编写，与 Cpt-Ryo 的汉化包互补，不包含其词条内容。
+数据文件（data/*.json）为本模组作者依据原版数据结构编写的原创配置，采用 MIT 许可（同 LICENSE-CODE.txt）。
