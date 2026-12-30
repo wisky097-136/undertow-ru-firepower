@@ -1,0 +1,1119 @@
+{
+  "_comment": "undertow_ru_firepower v0.2 · aircraft overlay. Player-facing copy written by Gemini; numbers are data only (see GEMINI_BRIEF §6.3/§9).",
+  "aircraft": {
+    "su35sm": {
+      "name": "Su-35SM Flanker-E+",
+      "short": "Su-35SM",
+      "desc": "Russian Air Force · flight of two\nPick the loadout: CAP, CAS or SEAD",
+      "description": "Russian Air Force multirole fighter for CAP, CAS, and SEAD. Slightly sharper beyond-visual-range reach than standard peers, but retains full radar and IR signatures without low-observable traits. Cannot act as a laser designator; exposed to dense SAM networks.",
+      "type": "AIR",
+      "cost": 80,
+      "flight": 2,
+      "sorties": 2,
+      "response_turns": 5,
+      "turnaround_turns": 4,
+      "signature": {
+        "radar": 1.0,
+        "ir": 1.0
+      },
+      "countermeasures": {
+        "radar": 0.25,
+        "ir": 0.3
+      },
+      "first_look": 1.0,
+      "self_defence": {
+        "weapon": "R-73",
+        "seeker": "ir",
+        "a2a_pk": 0.35,
+        "a2a_lethality": 0.8,
+        "missiles": 1
+      },
+      "rwr": "ru_jet",
+      "sound": "res://assets/sfx/jet.mp3",
+      "support_faction": "russia",
+      "callsigns": [
+        "TIGER 21",
+        "TIGER 22"
+      ],
+      "callsigns_native": [
+        "ТИГР 21",
+        "ТИГР 22"
+      ],
+      "loadouts": [
+        "su35sm_r77",
+        "su35sm_kab500l",
+        "su35sm_ofab500",
+        "su35sm_kh31p"
+      ],
+      "description_zh": "空天军多用途战机，可执行制空、对地支援与压制防空任务。超视距截击略具优势，但无低可探测特征，雷达与红外信号完整暴露。不能充当激光照射器，进入严密防空圈易遭拦截。",
+      "name_zh": "Su-35SM 多用途战机"
+    },
+    "su57": {
+      "name": "Su-57 Felon",
+      "short": "Su-57",
+      "desc": "Low-observable flight · two aircraft\nPick the loadout: CAP, strike or SEAD",
+      "description": "Low-observable multirole fighter covering CAP, strike, and SEAD roles. Reduced signature lowers incoming hit probability and buys the first shot, not radar invisibility. Internal weapon bay restricts total payload. Cannot act as a laser designator.",
+      "type": "AIR",
+      "cost": 105,
+      "flight": 2,
+      "sorties": 2,
+      "response_turns": 5,
+      "turnaround_turns": 4,
+      "signature": {
+        "radar": 0.22,
+        "ir": 0.85
+      },
+      "countermeasures": {
+        "radar": 0.3,
+        "ir": 0.35
+      },
+      "first_look": 1.8,
+      "self_defence": {
+        "weapon": "R-73",
+        "seeker": "ir",
+        "a2a_pk": 0.42,
+        "a2a_lethality": 0.85,
+        "missiles": 1
+      },
+      "rwr": "ru_jet",
+      "sound": "res://assets/sfx/jet.mp3",
+      "support_faction": "russia",
+      "callsigns": [
+        "FELON 11",
+        "FELON 12"
+      ],
+      "callsigns_native": [
+        "ФЕЛОН 11",
+        "ФЕЛОН 12"
+      ],
+      "loadouts": [
+        "su57_r77m",
+        "su57_r73",
+        "su57_kh38",
+        "su57_kh58",
+        "su57_ofab500"
+      ],
+      "description_zh": "低可探测多用途战机，覆盖制空、对地与压制防空。低特征可降低被命中率并争取先手开火，并非雷达不可见。内埋弹舱限制载弹总量，且不能充当激光照射器。",
+      "name_zh": "Su-57 多用途战机"
+    },
+    "s70_okhotnik": {
+      "name": "S-70 Okhotnik-B",
+      "short": "S-70",
+      "desc": "Unmanned low-observable wingman · pair\nCAP or strike; cannot designate targets",
+      "description": "Unmanned low-observable wingman for CAP and strike. Reduced signature lowers hit probability and buys the first shot, not radar invisibility. No cockpit crew enters high-threat airspace, though loss penalties still apply. Lacks SEAD loadouts and cannot lase targets.",
+      "type": "AIR",
+      "cost": 90,
+      "flight": 2,
+      "sorties": 2,
+      "response_turns": 3,
+      "turnaround_turns": 3,
+      "signature": {
+        "radar": 0.26,
+        "ir": 0.9
+      },
+      "countermeasures": {
+        "radar": 0.25,
+        "ir": 0.3
+      },
+      "first_look": 1.65,
+      "self_defence": {
+        "weapon": "R-73",
+        "seeker": "ir",
+        "a2a_pk": 0.34,
+        "a2a_lethality": 0.78,
+        "missiles": 1
+      },
+      "rwr": "ru_jet",
+      "sound": "res://assets/sfx/jet.mp3",
+      "support_faction": "russia",
+      "callsigns": [
+        "HUNTER 01",
+        "HUNTER 02"
+      ],
+      "callsigns_native": [
+        "ОХОТНИК 01",
+        "ОХОТНИК 02"
+      ],
+      "loadouts": [
+        "s70_r77m",
+        "s70_kab500"
+      ],
+      "description_zh": "无人低可探测僚机，执行制空与打击任务。低特征降低被命中率并争取先手，并非雷达不可见。无飞行员进入高危空域，但损失仍计入战损。无反辐射挂载，不能照射目标。",
+      "name_zh": "S-70 猎人无人僚机"
+    },
+    "su_34m_umpk": {
+      "description": "Su-34M strike variant working the UMPK glide-bomb corridor: two FAB-500 with planning kits, released from stand-off and corrected by GLONASS. Wide stocking with little anti-armour bite; a pair of Kh-31P is carried when the corridor has to be opened first.",
+      "name": "Su-34M Fullback (UMPK)",
+      "short": "Su-34M",
+      "sound": "res://assets/sfx/jet.mp3",
+      "rwr": "ru_jet",
+      "support_faction": "russia",
+      "type": "AIR",
+      "cost": 60,
+      "desc": "Russian strike aircraft · flight of 2\nPick the loadout: CAS or SEAD",
+      "flight": 2,
+      "sorties": 2,
+      "response_turns": 5,
+      "turnaround_turns": 4,
+      "signature": {
+        "radar": 1.0,
+        "ir": 1.0
+      },
+      "countermeasures": {
+        "radar": 0.25,
+        "ir": 0.3
+      },
+      "first_look": 0.9,
+      "self_defence": {
+        "weapon": "R-73",
+        "seeker": "ir",
+        "a2a_pk": 0.3,
+        "a2a_lethality": 0.8,
+        "missiles": 1
+      },
+      "callsigns": [
+        "GROM 21",
+        "GROM 22"
+      ],
+      "callsigns_native": [
+        "ГРОМ 21",
+        "ГРОМ 22"
+      ],
+      "loadouts": [
+        "su34m_umpk_fab",
+        "su34m_kh31p"
+      ],
+      "description_zh": "Su-34M 的 UMPK 滑翔炸弹构型：两枚挂滑翔套件的 FAB-500，防区外投放、卫星修正。覆盖面广但反装甲穿透有限；需要先开走廊时换挂两枚 Kh-31P。",
+      "name_zh": "Su-34M（UMPK/UMPB 滑翔炸弹）"
+    },
+    "mi_28nm": {
+      "description": "Mi-28NM attack-helicopter pair with the LMUR heavy missile: one guided hit can finish a tank, but the pair must hold a position with sight lines and stays exposed while it works. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call.",
+      "name": "Mi-28NM Night Hunter",
+      "short": "Mi-28NM",
+      "rwr": "ru_helo",
+      "support_faction": "russia",
+      "type": "AIR",
+      "cost": 60,
+      "desc": "Russian attack helicopters · pair\nHold a battle position for several turns",
+      "flight": 2,
+      "sorties": 2,
+      "response_turns": 2,
+      "turnaround_turns": 2,
+      "airframe": "rotary",
+      "c2_net": "voice",
+      "station_turns": 3,
+      "shift_hexes": 20,
+      "standoff_km": 3.0,
+      "standoff_attack": true,
+      "signature": {
+        "radar": 0.9,
+        "ir": 1.0
+      },
+      "countermeasures": {
+        "radar": 0.25,
+        "ir": 0.4,
+        "laser_beam": 0.3
+      },
+      "first_look": 1.0,
+      "callsigns": [
+        "BERKUT 31",
+        "BERKUT 32"
+      ],
+      "callsigns_native": [
+        "БЕРКУТ 31",
+        "БЕРКУТ 32"
+      ],
+      "sprite": "res://assets/sprites/helicopters/ah64e.png",
+      "length_m": 17.7,
+      "rotor": {
+        "type": "single",
+        "blades": 4,
+        "hub_px": [
+          190,
+          61.5
+        ],
+        "centre_px": [
+          138,
+          61.5
+        ],
+        "radius_px": 112,
+        "rps": 3.1,
+        "chord_px": 6,
+        "tail_px": [
+          33,
+          47.5
+        ],
+        "tail_half_px": 21
+      },
+      "sight": "goes451",
+      "sight_km": 15.0,
+      "sound": "res://assets/sfx/helo.mp3",
+      "loadouts": [
+        "mi28nm_lmur",
+        "mi28nm_ataka16"
+      ],
+      "fcr": {
+        "name": "N025",
+        "range_km": 10.0,
+        "vehicles_only": true,
+        "mast": true
+      },
+      "description_zh": "Mi-28NM 武装直升机双机，挂产品-305 重型导弹：一次命中即可解决坦克，但双机必须停在有视线的位置，且作业期间持续暴露。 可用性：每场 2 个架次，架次之间 2 回合周转，从呼叫到到场 2 回合。",
+      "name_zh": "Mi-28NM 夜间猎手",
+      "wreck": {
+        "tail_break_px": [
+          [
+            107,
+            44
+          ],
+          [
+            101,
+            79
+          ]
+        ],
+        "nose_break_px": [
+          [
+            252,
+            35
+          ],
+          [
+            248,
+            88
+          ]
+        ],
+        "wings_px": [
+          [
+            [
+              172,
+              8
+            ],
+            [
+              208,
+              8
+            ],
+            [
+              208,
+              40
+            ],
+            [
+              172,
+              40
+            ]
+          ],
+          [
+            [
+              172,
+              83
+            ],
+            [
+              208,
+              83
+            ],
+            [
+              208,
+              115
+            ],
+            [
+              172,
+              115
+            ]
+          ]
+        ],
+        "cockpit_px": [
+          [
+            206,
+            50
+          ],
+          [
+            250,
+            50
+          ],
+          [
+            250,
+            73
+          ],
+          [
+            206,
+            73
+          ]
+        ],
+        "ejection_chance": 0.0,
+        "parts": [
+          {
+            "kind": "radar_dome",
+            "diameter_m": 1.0
+          },
+          {
+            "kind": "sight_turret",
+            "style": "tads",
+            "from_px": [
+              268,
+              61.5
+            ],
+            "size_m": 0.9
+          },
+          {
+            "kind": "gun",
+            "style": "m230",
+            "from_px": [
+              255,
+              61.5
+            ],
+            "length_m": 1.7
+          },
+          {
+            "kind": "store",
+            "style": "hellfire_rail",
+            "wing": 0,
+            "length_m": 1.8,
+            "width_m": 0.55
+          },
+          {
+            "kind": "store",
+            "style": "rocket_pod",
+            "wing": 1,
+            "length_m": 1.6,
+            "width_m": 0.4
+          },
+          {
+            "kind": "missile",
+            "style": "hellfire",
+            "length_m": 1.63,
+            "diameter_m": 0.18
+          }
+        ]
+      },
+      "_note": "DLC: 3 sorties, 2-turn turnaround and 2-turn response so an armoured threat can be answered inside the same battle; the second loadout is the pure anti-armour option."
+    },
+    "ka_52m_305": {
+      "description": "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe, no Vikhr. The heaviest helicopter punch in the pack, and the least forgiving position to hold. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call.",
+      "name": "Ka-52M Alligator (all-LMUR)",
+      "short": "Ka-52M-305",
+      "rwr": "ru_helo",
+      "support_faction": "russia",
+      "type": "AIR",
+      "cost": 70,
+      "desc": "Russian attack helicopters · Ka-52M (all-LMUR) · pair\nLMUR beyond line of sight; hold a battle position for several turns",
+      "flight": 2,
+      "sorties": 2,
+      "response_turns": 2,
+      "turnaround_turns": 2,
+      "airframe": "rotary",
+      "c2_net": "voice",
+      "station_turns": 3,
+      "shift_hexes": 20,
+      "standoff_km": 3.0,
+      "standoff_attack": true,
+      "signature": {
+        "radar": 0.9,
+        "ir": 1.0
+      },
+      "countermeasures": {
+        "radar": 0.25,
+        "ir": 0.4,
+        "laser_beam": 0.3
+      },
+      "first_look": 1.0,
+      "callsigns": [
+        "BERKUT 41",
+        "BERKUT 42"
+      ],
+      "callsigns_native": [
+        "БЕРКУТ 41",
+        "БЕРКУТ 42"
+      ],
+      "sprite": "res://assets/sprites/helicopters/ka52.png",
+      "length_m": 16.0,
+      "rotor": {
+        "type": "coaxial",
+        "blades": 3,
+        "hub_px": [
+          160,
+          66
+        ],
+        "centre_px": [
+          130,
+          66
+        ],
+        "radius_px": 117,
+        "rps": 2.6,
+        "chord_px": 7,
+        "tail_px": null,
+        "tail_half_px": 0
+      },
+      "wreck": {
+        "tail_break_px": [
+          [
+            100,
+            42
+          ],
+          [
+            92,
+            90
+          ]
+        ],
+        "nose_break_px": [
+          [
+            245,
+            48
+          ],
+          [
+            241,
+            84
+          ]
+        ],
+        "wings_px": [
+          [
+            [
+              132,
+              0
+            ],
+            [
+              186,
+              0
+            ],
+            [
+              186,
+              47
+            ],
+            [
+              132,
+              47
+            ]
+          ],
+          [
+            [
+              132,
+              85
+            ],
+            [
+              186,
+              85
+            ],
+            [
+              186,
+              135
+            ],
+            [
+              132,
+              135
+            ]
+          ]
+        ],
+        "cockpit_px": [
+          [
+            188,
+            50
+          ],
+          [
+            240,
+            50
+          ],
+          [
+            240,
+            82
+          ],
+          [
+            188,
+            82
+          ]
+        ],
+        "ejection_chance": 0.5,
+        "parts": [
+          {
+            "kind": "radome",
+            "from_px": [
+              258,
+              66
+            ],
+            "length_m": 1.3
+          },
+          {
+            "kind": "sight_turret",
+            "style": "goes451",
+            "from_px": [
+              255,
+              66
+            ],
+            "size_m": 0.65
+          },
+          {
+            "kind": "gun",
+            "style": "2a42",
+            "from_px": [
+              196,
+              86
+            ],
+            "length_m": 3.0
+          },
+          {
+            "kind": "store",
+            "style": "vikhr_launcher",
+            "wing": 0,
+            "length_m": 2.8,
+            "width_m": 0.62
+          },
+          {
+            "kind": "store",
+            "style": "rocket_pod",
+            "wing": 1,
+            "length_m": 2.0,
+            "width_m": 0.52
+          },
+          {
+            "kind": "missile",
+            "style": "vikhr",
+            "length_m": 2.75,
+            "diameter_m": 0.13
+          }
+        ]
+      },
+      "fcr": {
+        "name": "V006 REZETS AESA",
+        "range_km": 10.0,
+        "vehicles_only": true,
+        "mast": false
+      },
+      "sight": "goes451",
+      "sight_km": 15.0,
+      "sound": "res://assets/sfx/helo.mp3",
+      "loadouts": [
+        "ka52m_305",
+        "ka52m_vikhr12"
+      ],
+      "description_zh": "Ka-52M 的 LMUR 全挂载双机：每架八枚产品-305、不挂 Vikhr。本包最重的直升机火力，也是最难守的阵地。 可用性：每场 2 个架次，架次之间 2 回合周转，从呼叫到到场 2 回合。",
+      "name_zh": "Ka-52M 短吻鳄（全 LMUR）",
+      "_note": "DLC: 3 sorties, 2-turn turnaround and 2-turn response so an armoured threat can be answered inside the same battle; the second loadout is the pure anti-armour option."
+    }
+  },
+  "loadouts": {
+    "su57_r77m": {
+      "role": "air_superiority",
+      "name": "6× R-77M",
+      "weapon": "R-77M",
+      "weapon_native": "Р-77М",
+      "seeker": "radar",
+      "per_aircraft": 6,
+      "profile": "high",
+      "a2a_pk": 0.6,
+      "description": "Long-range air-to-air loadout in internal bay; limited count reduces sustained CAP endurance.",
+      "description_zh": "内埋弹舱远程空空导弹；携弹量少，持续制空能力有限。"
+    },
+    "su57_r73": {
+      "role": "air_superiority",
+      "name": "6× R-73",
+      "weapon": "R-73",
+      "weapon_native": "Р-73",
+      "seeker": "ir",
+      "per_aircraft": 6,
+      "profile": "medium",
+      "a2a_pk": 0.66,
+      "description": "Close-range dogfight missiles; closing for IR lock forfeits the low-observable standoff advantage.",
+      "description_zh": "近距格斗导弹；抵近交战会丧失低可探测距离优势。"
+    },
+    "su57_kh38": {
+      "role": "cas",
+      "name": "4× Kh-38ME",
+      "weapon": "Kh-38ME",
+      "weapon_native": "Х-38МЭ",
+      "seeker": "laser",
+      "per_aircraft": 4,
+      "profile": "medium",
+      "guided": true,
+      "attack_radius_hexes": 2,
+      "description": "Precision air-to-ground missiles for hardened points; bay capacity caps missiles per sortie.",
+      "description_zh": "精确对地导弹打坚固目标；受内埋弹舱容量限制。"
+    },
+    "su35sm_r77": {
+      "role": "air_superiority",
+      "name": "4× R-77-1",
+      "weapon": "R-77-1",
+      "weapon_native": "Р-77-1",
+      "seeker": "radar",
+      "per_aircraft": 4,
+      "profile": "high",
+      "a2a_pk": 0.5,
+      "description": "BVR air-to-air missiles for CAP; full airframe signature invites enemy SAM or fighter response.",
+      "description_zh": "超视距空空导弹用于制空；机体特征明显，易遭反制。"
+    },
+    "su35sm_kab500l": {
+      "role": "cas",
+      "name": "2× KAB-500L",
+      "weapon": "KAB-500L",
+      "weapon_native": "КАБ-500Л",
+      "seeker": "laser",
+      "per_aircraft": 2,
+      "profile": "medium",
+      "guided": true,
+      "attack_radius_hexes": 2,
+      "description": "Laser-guided bombs for point armor; requires external designation, and smoke breaks laser lock.",
+      "description_zh": "激光制导炸弹打点目标；需外部照射，烟幕会断锁。",
+      "a2a_pk": 0.5
+    },
+    "su35sm_ofab500": {
+      "role": "cas",
+      "name": "4× OFAB-500",
+      "weapon": "OFAB-500",
+      "weapon_native": "ОФАБ-500",
+      "per_aircraft": 4,
+      "profile": "low",
+      "guided": false,
+      "cep_m": 18,
+      "attack_radius_hexes": 1,
+      "description": "Unguided high-explosive bombs for area suppression; wide scatter limits effect against moving armor.",
+      "suppression": 22,
+      "description_zh": "非制导高爆炸弹面压制；散布偏大，难击中机动装甲。",
+      "a2a_pk": 0.5,
+      "guidance": "UNGUIDED"
+    },
+    "su35sm_kh31p": {
+      "role": "sead",
+      "name": "2× Kh-31P",
+      "weapon": "Kh-31P",
+      "weapon_native": "Х-31П",
+      "seeker": "radar",
+      "per_aircraft": 2,
+      "profile": "medium",
+      "description": "Anti-radiation missiles for SEAD; requires active radar emissions, ineffective against silent launchers.",
+      "description_zh": "反辐射导弹用于压制防空；对方关机沉默即失去目标。"
+    },
+    "s70_r77m": {
+      "role": "air_superiority",
+      "name": "4× R-77M",
+      "weapon": "R-77M",
+      "weapon_native": "Р-77М",
+      "seeker": "radar",
+      "per_aircraft": 4,
+      "profile": "high",
+      "a2a_pk": 0.58,
+      "description": "Unmanned CAP intercept missiles; limited bay load and cannot perform laser target designation.",
+      "description_zh": "无人制空截击导弹；内埋载弹有限，不能激光照射。"
+    },
+    "s70_kab500": {
+      "role": "cas",
+      "name": "4× KAB-500Kr",
+      "weapon": "KAB-500Kr",
+      "weapon_native": "КАБ-500Кр",
+      "seeker": "laser",
+      "per_aircraft": 4,
+      "profile": "medium",
+      "guided": true,
+      "attack_radius_hexes": 2,
+      "description": "Guided bombs for fixed or lased targets; needs external designator, smoke breaks lock.",
+      "description_zh": "制导炸弹打固定或照射目标；需外部引导，烟幕断锁。"
+    },
+    "su57_kh58": {
+      "role": "sead",
+      "name": "2× Kh-58UShK",
+      "weapon": "Kh-58UShK",
+      "weapon_native": "Х-58УШК",
+      "per_aircraft": 2,
+      "guidance": "ANTI-RADIATION",
+      "warhead_kg": 149,
+      "profile": "medium",
+      "release_km": 40.0,
+      "eta_mod": 0,
+      "arm_range_km": 130.0,
+      "arm_pk": 0.66,
+      "arm_lethality": 0.62,
+      "description": "Anti-radiation SEAD missiles; targets active emitters only, loses track if radar shuts down.",
+      "description_zh": "反辐射压制防空导弹；仅锁开机雷达，对方关机易偏离。"
+    },
+    "su34m_umpk_fab": {
+      "description": "Two 500 kg bombs with UMPK planning kits, released from stand-off and corrected by GLONASS. One grid, wide blast, thin anti-armour effect; the release point keeps the aircraft outside most short-range SAM.",
+      "role": "cas",
+      "name": "2× FAB-500 UMPK",
+      "weapon": "FAB-500 UMPK",
+      "weapon_native": "ФАБ-500 УМПК",
+      "per_aircraft": 2,
+      "guidance": "GPS",
+      "seeker": "gps",
+      "guided": true,
+      "profile": "medium",
+      "release_km": 40.0,
+      "eta_mod": 0,
+      "dust_turns": 4,
+      "caliber_mm": 500,
+      "blast_rings": [
+        {
+          "vehicle_hit": 0.95,
+          "fragment_penetration": 70,
+          "vehicle_damage": 120,
+          "infantry_hit": 1.0,
+          "infantry_damage": 90,
+          "roof_hit": 0.03
+        },
+        {
+          "vehicle_hit": 0.7,
+          "fragment_penetration": 22,
+          "vehicle_damage": 55,
+          "infantry_hit": 0.9,
+          "infantry_damage": 55
+        },
+        {
+          "vehicle_hit": 0.4,
+          "fragment_penetration": 10,
+          "vehicle_damage": 25,
+          "infantry_hit": 0.6,
+          "infantry_damage": 25
+        }
+      ],
+      "vehicle_penetration": 170,
+      "vehicle_damage": 200,
+      "suppression": 60,
+      "guided_hit_chance": 0.88,
+      "attack_radius_hexes": 2,
+      "description_zh": "两枚 500 公斤滑翔套件炸弹，防区外投放、卫星修正。覆盖广、后劲足但穿甲弱；投放点能让飞机避开多数近程防空。"
+    },
+    "su34m_kh31p": {
+      "description": "An anti-radiation load for attacking radar-based air defences. It is best used as preparation for other air strikes, especially when a known radar site threatens their approach. It gives up the aircraft's bomb load, so use another flight for direct attacks on troops and vehicles.",
+      "role": "sead",
+      "name": "2× Kh-31P",
+      "weapon": "Kh-31P",
+      "weapon_native": "Х-31П",
+      "per_aircraft": 2,
+      "guidance": "ANTI-RADIATION",
+      "warhead_kg": 87,
+      "profile": "medium",
+      "release_km": 35.0,
+      "eta_mod": 0,
+      "arm_range_km": 90.0,
+      "arm_pk": 0.6,
+      "arm_lethality": 0.6,
+      "description_zh": "两枚 Kh-31P 反辐射导弹，压掉开机的搜索雷达。"
+    },
+    "mi28nm_lmur": {
+      "description": "Eight izdeliye-305 LMUR rounds per aircraft — a full magazine, no mixed Vikhr rack — plus the 2A42 30 mm cannon. LMUR is a fire-and-forget top-attack missile with a 14 km reach; the pair carries sixteen rounds in total.",
+      "role": "attack_helo",
+      "name": "8× LMUR (izd. 305) + 2A42 30 mm",
+      "weapon": "LMUR",
+      "weapon_native": "ЛМУР / ВИХРЬ",
+      "per_aircraft": 8,
+      "guidance": "MISSILE / GUN",
+      "guided": true,
+      "profile": "pop_up",
+      "eta_mod": 0,
+      "attack_radius_hexes": 2,
+      "weapon_groups": [
+        {
+          "kind": "missile",
+          "name": "LMUR (izd. 305)",
+          "ammo": "IZD305_LMUR",
+          "seeker": "eo",
+          "loal": true,
+          "count": 8,
+          "per_engage": 1,
+          "range_km": [
+            2.0,
+            14.0
+          ],
+          "top_attack": true,
+          "guided": true,
+          "caliber_mm": 0,
+          "building_damage": 40,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.0,
+              "fragment_penetration": 0,
+              "vehicle_damage": 0,
+              "infantry_hit": 0.6,
+              "infantry_damage": 45
+            }
+          ],
+          "vehicle_penetration": 0,
+          "vehicle_damage": 0,
+          "suppression": 45
+        },
+        {
+          "kind": "gun",
+          "name": "2A42 30 mm",
+          "ammo": "HEF_I",
+          "count": 10,
+          "per_engage": 2,
+          "range_km": [
+            0.0,
+            1.7
+          ],
+          "cep_m": 10,
+          "guided": false,
+          "caliber_mm": 30,
+          "building_damage": 6,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.7,
+              "fragment_penetration": 6,
+              "vehicle_damage": 12,
+              "infantry_hit": 0.75,
+              "infantry_damage": 38,
+              "roof_hit": 0.3
+            }
+          ],
+          "vehicle_penetration": 22,
+          "vehicle_damage": 40,
+          "suppression": 40
+        }
+      ],
+      "description_zh": "每架挂满八枚产品-305 LMUR（不混挂 Vikhr），外加 2A42 30 mm 机炮。305 是发射后不管的攻顶弹，射程 14 km；双机编队共十六枚。",
+      "seeker": "eo"
+    },
+    "ka52m_305": {
+      "description": "Eight izdeliye-305 LMUR rounds per aircraft — a full magazine, no mixed Vikhr rack — plus the 2A42 30 mm cannon. LMUR is a fire-and-forget top-attack missile with a 14 km reach; the pair carries sixteen rounds in total.",
+      "role": "attack_helo",
+      "name": "8× LMUR (izd. 305) + 2A42 30 mm",
+      "weapon": "LMUR",
+      "weapon_native": "ЛМУР / ВИХРЬ",
+      "per_aircraft": 8,
+      "guidance": "MISSILE / GUN",
+      "guided": true,
+      "profile": "pop_up",
+      "eta_mod": 0,
+      "attack_radius_hexes": 2,
+      "weapon_groups": [
+        {
+          "kind": "missile",
+          "name": "LMUR (izd. 305)",
+          "ammo": "IZD305_LMUR",
+          "seeker": "eo",
+          "loal": true,
+          "count": 8,
+          "per_engage": 1,
+          "range_km": [
+            2.0,
+            14.0
+          ],
+          "top_attack": true,
+          "guided": true,
+          "caliber_mm": 0,
+          "building_damage": 40,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.0,
+              "fragment_penetration": 0,
+              "vehicle_damage": 0,
+              "infantry_hit": 0.6,
+              "infantry_damage": 45
+            }
+          ],
+          "vehicle_penetration": 0,
+          "vehicle_damage": 0,
+          "suppression": 45
+        },
+        {
+          "kind": "gun",
+          "name": "2A42 30 mm",
+          "ammo": "HEF_I",
+          "count": 10,
+          "per_engage": 2,
+          "range_km": [
+            0.0,
+            1.7
+          ],
+          "cep_m": 10,
+          "guided": false,
+          "caliber_mm": 30,
+          "building_damage": 6,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.7,
+              "fragment_penetration": 6,
+              "vehicle_damage": 12,
+              "infantry_hit": 0.75,
+              "infantry_damage": 38,
+              "roof_hit": 0.3
+            }
+          ],
+          "vehicle_penetration": 22,
+          "vehicle_damage": 40,
+          "suppression": 40
+        }
+      ],
+      "description_zh": "每架挂满八枚产品-305 LMUR（不混挂 Vikhr），外加 2A42 30 mm 机炮。305 是发射后不管的攻顶弹，射程 14 km；双机编队共十六枚。",
+      "seeker": "eo"
+    },
+    "mi28nm_ataka16": {
+      "role": "attack_helo",
+      "name": "8× 9M120 Ataka + 2A42 30 mm",
+      "weapon": "9M120 ATAKA",
+      "weapon_native": "АТАКА",
+      "per_aircraft": 8,
+      "guidance": "MISSILE / GUN",
+      "guided": true,
+      "profile": "pop_up",
+      "eta_mod": 0,
+      "attack_radius_hexes": 2,
+      "description": "A missile-only anti-armour load: 8 tandem-HEAT guided missiles per aircraft, plus the 2A42 cannon. Built for repeated kills on armoured vehicles rather than area suppression. Smoke and terrain can still break the firing solution, so pick the approach and the moment.",
+      "description_zh": "纯反装甲挂载：每架 8 枚反坦克制导弹，外加 2A42 机炮。用来反复点名装甲目标，而不是面杀伤。烟幕和地形仍可能打断瞄准，要挑进场时机。",
+      "weapon_groups": [
+        {
+          "kind": "missile",
+          "name": "9M120 ATAKA",
+          "ammo": "9M120_ATAKA",
+          "count": 8,
+          "per_engage": 1,
+          "range_km": [
+            0.5,
+            10.0
+          ],
+          "top_attack": false,
+          "guided": true,
+          "caliber_mm": 0,
+          "building_damage": 20,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.0,
+              "fragment_penetration": 0,
+              "vehicle_damage": 0,
+              "infantry_hit": 0.35,
+              "infantry_damage": 30
+            }
+          ],
+          "vehicle_penetration": 0,
+          "vehicle_damage": 0,
+          "suppression": 30
+        },
+        {
+          "kind": "gun",
+          "name": "2A42 30 mm",
+          "ammo": "HEF_I",
+          "count": 10,
+          "per_engage": 2,
+          "range_km": [
+            0.0,
+            1.7
+          ],
+          "cep_m": 10,
+          "guided": false,
+          "caliber_mm": 30,
+          "building_damage": 6,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.7,
+              "fragment_penetration": 6,
+              "vehicle_damage": 12,
+              "infantry_hit": 0.75,
+              "infantry_damage": 38,
+              "roof_hit": 0.3
+            }
+          ],
+          "vehicle_penetration": 22,
+          "vehicle_damage": 40,
+          "suppression": 40
+        }
+      ]
+    },
+    "ka52m_vikhr12": {
+      "role": "attack_helo",
+      "name": "12× 9K121 Vikhr + 2A42 30 mm",
+      "weapon": "9K121 VIKHR",
+      "weapon_native": "ВИХРЬ",
+      "per_aircraft": 12,
+      "guidance": "MISSILE / GUN",
+      "guided": true,
+      "profile": "pop_up",
+      "eta_mod": 0,
+      "attack_radius_hexes": 2,
+      "description": "A missile-only anti-armour load: 12 tandem-HEAT guided missiles per aircraft, plus the 2A42 cannon. Built for repeated kills on armoured vehicles rather than area suppression. Smoke and terrain can still break the firing solution, so pick the approach and the moment.",
+      "description_zh": "纯反装甲挂载：每架 12 枚串列破甲制导弹，外加 2A42 机炮。用来反复点名装甲目标，而不是面杀伤。烟幕和地形仍可能打断瞄准，要挑进场时机。",
+      "weapon_groups": [
+        {
+          "kind": "missile",
+          "name": "9K121 VIKHR",
+          "ammo": "9M127_VIKHR",
+          "count": 12,
+          "per_engage": 1,
+          "range_km": [
+            0.5,
+            10.0
+          ],
+          "top_attack": false,
+          "guided": true,
+          "caliber_mm": 0,
+          "building_damage": 20,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.0,
+              "fragment_penetration": 0,
+              "vehicle_damage": 0,
+              "infantry_hit": 0.35,
+              "infantry_damage": 30
+            }
+          ],
+          "vehicle_penetration": 0,
+          "vehicle_damage": 0,
+          "suppression": 30
+        },
+        {
+          "kind": "gun",
+          "name": "2A42 30 mm",
+          "ammo": "HEF_I",
+          "count": 10,
+          "per_engage": 2,
+          "range_km": [
+            0.0,
+            1.7
+          ],
+          "cep_m": 10,
+          "guided": false,
+          "caliber_mm": 30,
+          "building_damage": 6,
+          "blast_rings": [
+            {
+              "vehicle_hit": 0.7,
+              "fragment_penetration": 6,
+              "vehicle_damage": 12,
+              "infantry_hit": 0.75,
+              "infantry_damage": 38,
+              "roof_hit": 0.3
+            }
+          ],
+          "vehicle_penetration": 22,
+          "vehicle_damage": 40,
+          "suppression": 40
+        }
+      ]
+    },
+    "su57_ofab500": {
+      "role": "cas",
+      "name": "8× OFAB-500 (no cannon)",
+      "weapon": "OFAB-500",
+      "weapon_native": "ОФАБ-500",
+      "per_aircraft": 8,
+      "profile": "medium",
+      "guided": false,
+      "attack_radius_hexes": 1,
+      "cep_m": 20,
+      "description": "A stealth-clean strike load: eight 500 kg general-purpose bombs from the internal bay and no cannon at all. Nothing hangs on the wings, so the airframe keeps its low signature on the way in; the trade is that everything must be delivered from the bay and the aircraft cannot strafe.",
+      "description_zh": "低可探测对地挂载：内置弹仓 8 枚 500 公斤常规炸弹，完全不挂航炮。翼下不挂任何东西，进场全程保持低信号；代价是所有弹药只能从弹仓投放，也无法扫射。"
+    }
+  },
+  "area_air_defence": {
+    "pantsir_sm": {
+      "name": "Pantsir-SM",
+      "short": "PANTSIR-SM",
+      "support_faction": "russia",
+      "type": "AIR DEFENCE",
+      "desc": "Off-map short-range SAM\nRadar · 20 km · 24 missiles",
+      "description": "Pantsir-SM battery behind Russian lines: the longer-ranged Pantsir variant, 20 km reach and a 24-missile load. It punishes helicopters and low-level strike runs, and still cannot reach a medium-altitude jet releasing glide bombs from stand-off.",
+      "cost": 65,
+      "guidance": "radar",
+      "emitter": true,
+      "range_km": 20.0,
+      "ceiling_km": 12.0,
+      "pk": 0.5,
+      "jet_pk_scale": 0.35,
+      "helo_pk_scale": 0.8,
+      "shots": 3,
+      "missiles": 24,
+      "lethality": 0.7,
+      "reaction_s": 4,
+      "salvo_s": 2,
+      "missile_speed_ms": 1000,
+      "arm_defence": 0.25,
+      "standoff_km": [
+        9.0,
+        -3.5
+      ],
+      "description_zh": "俄军后方的铠甲-SM 营：射程 20 公里、备弹 24 发，专治直升机与低空突入；但够不到在中空防区外投弹的喷气机。"
+    }
+  }
+}
