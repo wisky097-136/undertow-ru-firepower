@@ -1,0 +1,415 @@
+{
+	"format": "steel_wolverines_scenario",
+	"version": 1,
+	"meta": {
+		"title": "火力支援测试靶场",
+		"title_en": "Firepower Test Range",
+		"author": "undertow_ru_firepower",
+		"description": "独立靶场：测试俄军图外炮兵营、无人机照射、战机架次与温压三档对照。无战役进度与剧本事件。",
+		"description_en": "Standalone range for Russian off-map batteries, UAV designation, aircraft sorties and the thermobaric comparison lane. No campaign progression or scripted events.",
+		"source": {
+			"kind": "new",
+			"id": ""
+		}
+	},
+	"briefing": {
+		"situation": "北约两排分守三条靶道，后方设一个指挥节点。俄军特战组在观察高地上，炮兵营与战机在场外待命。",
+		"orders": "用支援栏里的炮营逐条靶道验证效果：先打软目标靶道，再打装甲纵队，最后用温压三档对照。注意低云、烟幕与电子战对激光照射的影响。",
+		"enemy": "北约：2 辆 M113A2、2 辆 Rosomak、4 个空中突击步枪班、2 个标枪小组。",
+		"friendly": "俄军：4 辆 T-72B3、指挥班、狙击组、侦察组与狙击组各一，7 类图外炮兵营可选。",
+		"operation_date": "2026-12-30",
+		"operation_hour": "09:00",
+		"operation_location": "火力靶场"
+	},
+	"objectives": [
+		{
+			"hex": [
+				11,
+				9
+			],
+			"name": "装甲纵队",
+			"name_en": "Armour Column"
+		},
+		{
+			"hex": [
+				18,
+				9
+			],
+			"name": "指挥节点",
+			"name_en": "Command Node"
+		},
+		{
+			"hex": [
+				25,
+				10
+			],
+			"name": "温压靶组",
+			"name_en": "Thermobaric Group"
+		}
+	],
+	"placements": [
+		{
+			"facing": null,
+			"hex": [
+				14,
+				25
+			],
+			"side": "player",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 0,
+				"type": "t_72b3"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				15,
+				25
+			],
+			"side": "player",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 1,
+				"type": "t_72b3"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				16,
+				25
+			],
+			"side": "player",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 2,
+				"type": "t_72b3"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				17,
+				25
+			],
+			"side": "player",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 3,
+				"type": "t_72b3"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				18,
+				23
+			],
+			"side": "player",
+			"unit": {
+				"kind": "infantry",
+				"nth": 0,
+				"type": "RU_COMMAND_SQUAD"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				12,
+				23
+			],
+			"side": "player",
+			"unit": {
+				"kind": "infantry",
+				"nth": 0,
+				"type": "RU_SNIPER_PAIR"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				15,
+				23
+			],
+			"side": "player",
+			"unit": {
+				"kind": "infantry",
+				"nth": 0,
+				"type": "RU_RECON_SQUAD"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				11,
+				22
+			],
+			"side": "player",
+			"unit": {
+				"kind": "infantry",
+				"nth": 1,
+				"type": "RU_SNIPER_PAIR"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				6,
+				9
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "infantry",
+				"nth": 0,
+				"type": "US_AIRBORNE_RIFLE_SQUAD"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				5,
+				8
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "infantry",
+				"nth": 1,
+				"type": "US_AIRBORNE_RIFLE_SQUAD"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				12,
+				9
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 0,
+				"type": "m113a2_lit"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				11,
+				8
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 1,
+				"type": "m113a2_lit"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				19,
+				9
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 0,
+				"type": "rosomak"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				18,
+				8
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "vehicle",
+				"nth": 1,
+				"type": "rosomak"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				5,
+				9
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "infantry",
+				"nth": 0,
+				"type": "US_JAVELIN_TEAM"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				5,
+				10
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "infantry",
+				"nth": 1,
+				"type": "US_JAVELIN_TEAM"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				26,
+				7
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "infantry",
+				"nth": 2,
+				"type": "US_AIRBORNE_RIFLE_SQUAD"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				26,
+				11
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "infantry",
+				"nth": 3,
+				"type": "US_AIRBORNE_RIFLE_SQUAD"
+			}
+		},
+		{
+			"facing": null,
+			"hex": [
+				26,
+				15
+			],
+			"side": "enemy",
+			"unit": {
+				"kind": "infantry",
+				"nth": 4,
+				"type": "US_AIRBORNE_RIFLE_SQUAD"
+			}
+		}
+	],
+	"reinforcements": [],
+	"deployment": {
+		"player": [
+			19,
+			26
+		],
+		"enemy": [
+			5,
+			15
+		]
+	},
+	"rules": {
+		"turn_limit": 12,
+		"objectives_held_by": null
+	},
+	"battle_config": {
+		"map_file": "user://mods/undertow_ru_firepower/maps/ru_firepower_range.json",
+		"player_side": "russia",
+		"enemy_side": "nato",
+		"mission": 1,
+		"time_of_day": "day",
+		"weather": "clear",
+		"platoon_tanks": [
+			"t_72b3",
+			"t_72b3",
+			"t_72b3",
+			"t_72b3"
+		],
+		"additional_slots": [
+			{
+				"vehicle": "",
+				"passenger": "RU_COMMAND_SQUAD",
+				"loadout": "",
+				"upgrade": ""
+			},
+			{
+				"vehicle": "",
+				"passenger": "RU_SNIPER_PAIR",
+				"loadout": "",
+				"upgrade": ""
+			},
+			{
+				"vehicle": "",
+				"passenger": "RU_RECON_SQUAD",
+				"loadout": "",
+				"upgrade": ""
+			},
+			{
+				"vehicle": "",
+				"passenger": "RU_SNIPER_PAIR",
+				"loadout": "",
+				"upgrade": ""
+			}
+		],
+		"artillery_support": [
+			"ru_2s41_drok",
+			"ru_2s43_malva",
+			"ru_2s35_koalitsiya",
+			"ru_tos_2",
+			"ru_tos_3",
+			"ru_tornado_s",
+			"ru_iskander_m"
+		],
+		"enemy_force_mode": "build",
+		"enemy_force_roster": [
+			{
+				"kind": "vehicle",
+				"vehicle_id": "m113a2_lit",
+				"name": "M113A2",
+				"count": 2,
+				"band": 1,
+				"grade": -1,
+				"upgrade": "",
+				"color": "apc"
+			},
+			{
+				"kind": "vehicle",
+				"vehicle_id": "rosomak",
+				"name": "Rosomak",
+				"count": 2,
+				"band": 1,
+				"grade": -1,
+				"upgrade": "",
+				"color": "ifv"
+			},
+			{
+				"kind": "infantry",
+				"infantry_id": "US_AIRBORNE_RIFLE_SQUAD",
+				"name": "US Airborne Rifle Squad",
+				"count": 5,
+				"band": 1,
+				"grade": -1,
+				"upgrade": "",
+				"color": "inf"
+			},
+			{
+				"kind": "infantry",
+				"infantry_id": "US_JAVELIN_TEAM",
+				"name": "US Javelin Team",
+				"count": 2,
+				"band": 1,
+				"grade": -1,
+				"upgrade": "",
+				"color": "atgm"
+			}
+		],
+		"player_deploy_rows": [
+			19,
+			26
+		],
+		"enemy_deploy_rows": [
+			5,
+			15
+		],
+		"turn_limit": 12
+	}
+}
