@@ -1,0 +1,242 @@
+{
+ "_comment": "undertow_ru_firepower: 精锐引导步兵。RU_RECON_SQUAD / RU_SNIPER_PAIR 为原版记录的整体替换（只补 laser_designator / designate_ap / cost，其余字段逐字节复制），RU_COMMAND_SQUAD 为新增（base_type 指向 RU_RECON_SQUAD，靠原版 squad_type 链解析）。",
+ "infantry": {
+  "RU_SNIPER_PAIR": {
+   "atgm_ammo": 0.0,
+   "base_concealment": 74.0,
+   "cluster_radius": 8.0,
+   "description": "Call sign \"Vympel\" (Pennant), the sniper pair of a Russian brigade sniper platoon: the sniper with the SV-98 in 7.62x54mmR and a spotter with an AK-12, spotting scope and thermal sight. Kills at 1,000 m, calls fire as a trained observer and is very hard to find.",
+   "description_pl": "Rosyjska para snajperska (snajpierskaja para) plutonu snajperów brygady: strzelec wyborowy z karabinem SW-98 kal. 7,62x54 mm R i obserwator z AK-12, lunetą obserwacyjną i celownikiem termowizyjnym. Razi na 1000 m, kieruje ogniem jak wyszkolony obserwator i jest bardzo trudna do wykrycia.",
+   "faction": "OPFOR",
+   "fire_source_override": {
+    "at": -1.0,
+    "atgm": -1.0,
+    "mg": -1.0,
+    "rifle": -1.0
+   },
+   "has_thermal_sight": true,
+   "id": "RU_SNIPER_PAIR",
+   "role": "sniper",
+   "identification_rating": 60.0,
+   "is_enemy_unit": true,
+   "max_action_points": 6.0,
+   "max_soldiers": 2.0,
+   "soldiers": [
+    "RU_SV98",
+    "RU_S1"
+   ],
+   "soldier_positions": [
+    {
+     "x": 5.0,
+     "y": -5.0
+    },
+    {
+     "x": -6.0,
+     "y": 3.0
+    }
+   ],
+   "movement_range": 8.0,
+   "name": "Vympel Sniper Pair",
+   "country": "Russia",
+   "quality": "elite",
+   "rpg_ammo": 0.0,
+   "rpg_count": 0.0,
+   "sight_model": "sniper_team",
+   "sight_range": 26.0,
+   "smoke_type": "visual",
+   "spotting_rating": 62.0,
+   "target_size_modifier": -18.0,
+   "weapons": {
+    "rifle": "AK-12",
+    "mg": "SV-98"
+   },
+   "has_night_vision": false,
+   "smoke_grenades": 2,
+   "kits": [
+    "isr_drone"
+   ],
+   "laser_designator": 80.0,
+   "designate_ap": 1,
+   "cost": 25,
+   "name_zh": "「信号旗」狙击双人组",
+   "description_zh": "代号「信号旗」，俄军旅属狙击排的双人狙击组：狙击手携 SV-98 7.62×54mmR 步枪，观察手配 AK-12、观瞄镜与热像仪。有效射程约 1000 米，观察手同时兼任训练有素的炮击观察员，可为制导弹提供 80 格以内的目标照射。双人组目标特征极小、隐蔽极好，是前沿最不容易被发现的一双眼睛；代价是近战生存力低，一旦被炮火或烟幕盖住就只能撤。"
+  },
+  "RU_RECON_SQUAD": {
+   "atgm_ammo": 0.0,
+   "base_concealment": 62.0,
+   "cluster_radius": 11.0,
+   "description": "Call sign \"GRU\", a six-man reconnaissance squad of a brigade reconnaissance company: AK-74Ms with thermal sights, a PKP Pecheneg, a GP-25 grenadier and disposable RPG-26s. Sees far, is hard to find and calls fire as a trained observer.",
+   "description_pl": "Sześcioosobowa drużyna rozpoznawcza (razwiedywatielnoje otdielenije) kompanii rozpoznawczej brygady: AK-74M z celownikami termowizyjnymi, PKP Pieczeniega, granatnik z GP-25 i jednorazowe RPG-26. Widzi daleko, trudno ją wykryć i kieruje ogniem jak wyszkolony obserwator.",
+   "faction": "OPFOR",
+   "id": "RU_RECON_SQUAD",
+   "role": "recon",
+   "identification_rating": 50.0,
+   "is_enemy_unit": true,
+   "max_action_points": 6.0,
+   "max_soldiers": 6.0,
+   "soldiers": [
+    "RU_S1",
+    "RU_PKM",
+    "RU_AK74_GP25",
+    "RU_RPG",
+    "RU_S2",
+    "RU_S3"
+   ],
+   "soldier_positions": [
+    {
+     "x": 0.0,
+     "y": -8.8
+    },
+    {
+     "x": -10.0,
+     "y": -2.0
+    },
+    {
+     "x": 10.0,
+     "y": -2.0
+    },
+    {
+     "x": -12.0,
+     "y": 9.0
+    },
+    {
+     "x": 12.0,
+     "y": 9.0
+    },
+    {
+     "x": 0.0,
+     "y": 14.0
+    }
+   ],
+   "movement_range": 8.0,
+   "name": "GRU Recon Squad",
+   "country": "Russia",
+   "quality": "elite",
+   "at_ammo_type": "RPG_26",
+   "rpg_ammo": 2.0,
+   "rpg_count": 1.0,
+   "sight_model": "rifle_squad",
+   "sight_range": 34.0,
+   "smoke_type": "visual",
+   "spotting_rating": 56.0,
+   "target_size_modifier": -12.0,
+   "weapons": {
+    "at": "RPG-26",
+    "mg": "PKP Pecheneg",
+    "rifle": "AK-74M",
+    "grenadier": "GP-25"
+   },
+   "cuas_shotgun": "MP-155",
+   "has_thermal_sight": true,
+   "grenadier_slots": [
+    2
+   ],
+   "cuas_shotgun_organic": true,
+   "fire_source_override": {
+    "at": -1.0,
+    "atgm": -1.0,
+    "mg": -1.0,
+    "rifle": -1.0
+   },
+   "has_night_vision": false,
+   "smoke_grenades": 2,
+   "kits": [
+    "isr_drone"
+   ],
+   "laser_designator": 120.0,
+   "designate_ap": 1,
+   "cost": 30,
+   "name_zh": "「格鲁乌」侦察班",
+   "description_zh": "代号「格鲁乌」，旅侦察连的六人侦察班：AK-74M 配热像仪、PKP 佩切涅格通用机枪、GP-25 榴弹发射器与一次性 RPG-26。它的价值不在火力而在“看得远、藏得住、能引导”——班组可为 120 格内的制导弹照目标，把一次炮击观察直接变成精确打击。人数少、阵地坚守能力弱，转移时容易被热像仪抓到。"
+  },
+  "RU_COMMAND_SQUAD": {
+   "atgm_ammo": 0.0,
+   "base_concealment": 65.0,
+   "cluster_radius": 11.0,
+   "description": "Call sign \"Mayak\" (Lighthouse), the brigade command and target-designation group: two observers with thermal optics and a laser designator, a radio operator and a small security element. Keeps the spot for Krasnopol and Kitolov shells while the battery answers; carries little firepower of its own and cannot survive a direct mortar correction.",
+   "description_pl": "Sześcioosobowy zespół rozpoznawczo-dowodzący (komandirskij otdielenije) kompanii rozpoznawczej brygady: AK-74M z celownikami termowizyjnymi, PKP Pieczeniega, granatnik GP-25 i jednorazowe RPG-26, z zapasem środków łączności i laserowym wskaźnikiem celu dla ognia artylerii. Widzi daleko, trudno ją wykryć i kieruje ogniem jak wyszkolony obserwator.",
+   "faction": "OPFOR",
+   "id": "RU_COMMAND_SQUAD",
+   "role": "recon",
+   "identification_rating": 50.0,
+   "is_enemy_unit": true,
+   "max_action_points": 6.0,
+   "max_soldiers": 6.0,
+   "soldiers": [
+    "RU_S1",
+    "RU_PKM",
+    "RU_AK74_GP25",
+    "RU_RPG",
+    "RU_S2",
+    "RU_S3"
+   ],
+   "soldier_positions": [
+    {
+     "x": 0.0,
+     "y": -8.8
+    },
+    {
+     "x": -10.0,
+     "y": -2.0
+    },
+    {
+     "x": 10.0,
+     "y": -2.0
+    },
+    {
+     "x": -12.0,
+     "y": 9.0
+    },
+    {
+     "x": 12.0,
+     "y": 9.0
+    },
+    {
+     "x": 0.0,
+     "y": 14.0
+    }
+   ],
+   "movement_range": 8.0,
+   "name": "Mayak Command Group",
+   "country": "Russia",
+   "quality": "elite",
+   "at_ammo_type": "RPG_26",
+   "rpg_ammo": 2.0,
+   "rpg_count": 1.0,
+   "sight_model": "rifle_squad",
+   "sight_range": 34.0,
+   "smoke_type": "visual",
+   "spotting_rating": 58.0,
+   "target_size_modifier": -12.0,
+   "weapons": {
+    "at": "RPG-26",
+    "mg": "PKP Pecheneg",
+    "rifle": "AK-74M",
+    "grenadier": "GP-25"
+   },
+   "cuas_shotgun": "MP-155",
+   "has_thermal_sight": true,
+   "grenadier_slots": [
+    2
+   ],
+   "cuas_shotgun_organic": true,
+   "fire_source_override": {
+    "at": -1.0,
+    "atgm": -1.0,
+    "mg": -1.0,
+    "rifle": -1.0
+   },
+   "has_night_vision": false,
+   "smoke_grenades": 2,
+   "kits": [
+    "isr_drone"
+   ],
+   "laser_designator": 120.0,
+   "designate_ap": 1,
+   "cost": 35,
+   "base_type": "RU_RECON_SQUAD",
+   "name_zh": "「灯塔」旅指挥指示组",
+   "description_zh": "代号「灯塔」，旅指挥部的六人指挥与目标指示组：人员与侦察班同源，但观瞄、通信与激光器材更好，专门为图外精确火力做末端照射。它能在 120 格距离维持激光光斑，是俄军精确打击链条上射程最远的一环；目标特征略大于侦察班，必须依托地形、烟幕或装甲掩护，否则一旦被反炮兵或无人机发现就会迅速失去照射能力。"
+  }
+ }
+}
