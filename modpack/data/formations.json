@@ -1,0 +1,36 @@
+{
+ "_comment": [
+  "Undertow: Russian Firepower — battle group packages for the DLC laser-designation teams.",
+  "ModContent merges this file's `packages` list on top of src/data/formations.json (core/mod_content.gd:18).",
+  "Only DLC-owned ids are appended here; vanilla package ids are never touched.",
+  "faction tag 'russia' matches the faction row in src/data/factions.json (formations: ['russia'])."
+ ],
+ "packages": [
+  {
+   "id": "ru_firepower_command_squad",
+   "name": "Command Designator Team",
+   "echelon": "SECTION",
+   "kind": "team",
+   "faction": "russia",
+   "count": 1,
+   "platforms": [
+    "RU_COMMAND_SQUAD"
+   ]
+  },
+  {
+   "id": "ru_firepower_laser_section",
+   "name": "Laser Designation Section",
+   "echelon": "SECTION",
+   "kind": "team",
+   "faction": "russia",
+   "count": 1,
+   "platforms": [
+    "RU_COMMAND_SQUAD"
+   ],
+   "composition": [
+    "RU_COMMAND_SQUAD",
+    "RU_RECON_SQUAD"
+   ]
+  }
+ ]
+}
