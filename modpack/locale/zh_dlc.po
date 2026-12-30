@@ -1,0 +1,394 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh\n"
+"X-Language-Name: 中文\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "2S41 Drok 82mm"
+msgstr "2S41 自行迫击炮营"
+
+msgid "A battery of 2S41 Drok 82 mm self-propelled mortars on the Typhoon-VDV chassis. The lightest indirect fire a Russian company has: fast to answer, cheap shells, little punch against armour."
+msgstr "82毫米轮式自行迫击炮营，配高爆弹与普通冷烟幕。射速稳定、转移迅速，适合遮蔽视野和压制露头步兵。局限：弹丸威力小，无法有效击穿装甲目标，且易遭反炮兵火力打击。"
+
+msgid "2S40 Floks 120mm"
+msgstr "2S40 迫榴炮营"
+
+msgid "A battery of 2S40 Floks 120 mm self-propelled gun-mortars on a Ural-4320 6x6 chassis. Semi-active laser projectiles give a Russian motor rifle battalion a precision round that answers in a couple of minutes."
+msgstr "120 毫米轮式迫榴炮营（Ural-4320 6×6 底盘），兼顾曲射压制与直瞄支援。机动部署快，适合伴随机械化纵队提供近距火力。局限：单发毁伤有限，持续射击后易暴露阵地，需防敌反炮兵还击。"
+
+msgid "2S42 Lotos 120mm"
+msgstr "2S42 空降迫榴炮营"
+
+msgid "A battery of 2S42 Lotos 120 mm air-droppable self-propelled gun-mortars for the VDV. Light, quick to answer and easy to displace, with a small load of laser projectiles for the airborne battalion."
+msgstr "120毫米履带式空降迫榴炮营，可发射激光引导炮弹打击点目标。通过性较好，适合林地边缘机动支援。局限：装甲防护薄弱，射程短于身管重炮，烟幕会切断激光锁目标。"
+
+msgid "2S43 Malva 152mm"
+msgstr "2S43 轮式自行火炮营"
+
+msgid "A battery of 2S43 Malva 152 mm wheeled self-propelled howitzers with a digital fire control set. Wheeled and quick to displace, with Krasnopol-M2 laser rounds carried in small numbers for high-value targets."
+msgstr "152毫米轮式自行火炮营，公路机动性好，支持高爆压制与克拉斯诺波尔激光引导。局限：底盘无厚重装甲，阵地暴露时易遭反炮兵摧毁；烟幕遮蔽或目标移位会中断引导。"
+
+msgid "2S44 Giatsint-K 152mm"
+msgstr "2S44 长管自行火炮营"
+
+msgid "A battery of 2S44 Giatsint-K 152 mm wheeled cannons, the long-range reach of Russian corps artillery. Heavy shells at extended range; slower to lay and less precise than the newest tracked guns."
+msgstr "长身管152毫米轮式自行火炮营，射程充裕，可支援纵深炮火压制与反炮兵任务。局限：再装填节奏较慢，射速低于履带重炮，车体防护薄，受制于敌远程侦察与反击。"
+
+msgid "2S35 Koalitsiya-SV 152mm"
+msgstr "2S35 自行火炮营"
+
+msgid "A battery of 2S35 Koalitsiya-SV 152 mm howitzers with uncrewed turrets and automated loading. The fastest firing Russian tube in the game, with a large signature for counter-battery radar."
+msgstr "152毫米履带式自行火炮营，具备持续齐射能力与激光引导炮弹适配，用于重点地段火力覆盖。局限：火炮特征明显、弹药消耗快，开火后极易成为敌反炮兵优先目标。"
+
+msgid "TOS-2 Tosochka"
+msgstr "TOS-2 轮式温压炮营"
+
+msgid "A battery of TOS-2 Tosochka wheeled heavy flamethrowers. Thermobaric rockets: almost nothing against armour roofs, devastating against troops in cover, and a heavy suppressive shock on everything in the burst."
+msgstr "轮式温压火箭炮营，对掩体及林地内步兵杀伤显著，爆炸后扬尘滞留影响观瞄。局限：射程较近，发射车需靠前部署，防护薄弱，易在撤离前遭反炮兵和无人机击毁。"
+
+msgid "TOS-3 Drakon"
+msgstr "TOS-3 履带温压炮营"
+
+msgid "A battery of TOS-3 Drakon heavy flamethrowers on a tracked chassis with longer-ranged rockets and better protection. Fewer reloads than the Tosochka, more shock per salvo."
+msgstr "履带式重型温压火箭炮营，对坚固工事和密集步兵覆盖效果突出，弹着后扬尘持久。局限：射程偏短、行军速度慢，再装填周期长，暴露后难以及时规避敌反炮兵打击。"
+
+msgid "Tornado-S 9M544"
+msgstr "旋风-S 火箭炮营"
+
+msgid "A battery of BM-30 Smerch launchers with the Tornado-S upgrade and 9M544 satellite-corrected rockets. Wide area fire with a guided rocket reserved for a single high-value grid."
+msgstr "300毫米制导火箭炮营，覆盖面广，适合打击集结区与后勤节点。局限：制导火箭锁定呼叫坐标而非持续跟踪机动目标，对高速转移装甲效果有限，且再装填时间较长。"
+
+msgid "9K720 Iskander-M"
+msgstr "伊斯坎德尔-M 导弹营"
+
+msgid "Three 9M723 rounds per battle — the widest single strike in the package. Ballistic, GPS-referenced: it erases one grid where it was called, never chases a moving vehicle."
+msgstr "每场三发 9M723，是本包覆盖面最大的一击。弹道、GPS 坐标式：在呼叫时的格里清场，不会追移动车辆。"
+
+msgid "82mm HE"
+msgstr "82毫米高爆迫击炮弹"
+
+msgid "Krasnopol-M2"
+msgstr "红土地-M2 激光制导炮弹"
+
+msgid "Multispectral smoke"
+msgstr "多光谱烟幕弹"
+
+msgid "Thermobaric rocket"
+msgstr "温压火箭弹"
+
+msgid "9M544 guided rocket"
+msgstr "9M544 制导火箭弹"
+
+msgid "9M723 missile"
+msgstr "9M723 弹道导弹"
+
+msgid "Su-35SM Flanker-E+"
+msgstr "Su-35SM 多用途战机"
+
+msgid "Russian Air Force multirole fighter for CAP, CAS, and SEAD. Slightly sharper beyond-visual-range reach than standard peers, but retains full radar and IR signatures without low-observable traits. Cannot act as a laser designator; exposed to dense SAM networks."
+msgstr "空天军多用途战机，可执行制空、对地支援与压制防空任务。超视距截击略具优势，但无低可探测特征，雷达与红外信号完整暴露。不能充当激光照射器，进入严密防空圈易遭拦截。"
+
+msgid "Russian Air Force · flight of two\nPick the loadout: CAP, CAS or SEAD"
+msgstr "俄罗斯空天军 · 双机编队\n可选挂载：制空、近距空中支援或防空压制"
+
+msgid "Su-57 Felon"
+msgstr "Su-57 多用途战机"
+
+msgid "Low-observable multirole fighter covering CAP, strike, and SEAD roles. Reduced signature lowers incoming hit probability and buys the first shot, not radar invisibility. Internal weapon bay restricts total payload. Cannot act as a laser designator."
+msgstr "低可探测多用途战机，覆盖制空、对地与压制防空。低特征可降低被命中率并争取先手开火，并非雷达不可见。内埋弹舱限制载弹总量，且不能充当激光照射器。"
+
+msgid "Low-observable flight · two aircraft\nPick the loadout: CAP, strike or SEAD"
+msgstr "低可探测编队 · 双机\n可选挂载：制空、精确打击或防空压制"
+
+msgid "S-70 Okhotnik-B"
+msgstr "S-70 猎人无人僚机"
+
+msgid "Unmanned low-observable wingman for CAP and strike. Reduced signature lowers hit probability and buys the first shot, not radar invisibility. No cockpit crew enters high-threat airspace, though loss penalties still apply. Lacks SEAD loadouts and cannot lase targets."
+msgstr "无人低可探测僚机，执行制空与打击任务。低特征降低被命中率并争取先手，并非雷达不可见。无飞行员进入高危空域，但损失仍计入战损。无反辐射挂载，不能照射目标。"
+
+msgid "Unmanned low-observable wingman · pair\nCAP or strike; cannot designate targets"
+msgstr "无人低可探测僚机 · 双机编队\n可执行制空或对地打击，无法提供激光引导"
+
+msgid "Su-34M Fullback (UMPK)"
+msgstr "Su-34M（UMPK/UMPB 滑翔炸弹）"
+
+msgid "Su-34M strike variant working the UMPK glide-bomb corridor: two FAB-500 with planning kits, released from stand-off and corrected by GLONASS. Wide stocking with little anti-armour bite; a pair of Kh-31P is carried when the corridor has to be opened first."
+msgstr "Su-34M 的 UMPK 滑翔炸弹构型：两枚挂滑翔套件的 FAB-500，防区外投放、卫星修正。覆盖面广但反装甲穿透有限；需要先开走廊时换挂两枚 Kh-31P。"
+
+msgid "Russian strike aircraft · flight of 2\nPick the loadout: CAS or SEAD"
+msgstr "俄罗斯打击航空兵 · 双机\n可选挂载：近距空中支援或防空压制"
+
+msgid "Mi-28NM Night Hunter"
+msgstr "Mi-28NM 夜间猎手"
+
+msgid "Mi-28NM attack-helicopter pair with the LMUR heavy missile: one guided hit can finish a tank, but the pair must hold a position with sight lines and stays exposed while it works. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call."
+msgstr "Mi-28NM 武装直升机双机，挂产品-305 重型导弹：一次命中即可解决坦克，但双机必须停在有视线的位置，且作业期间持续暴露。 可用性：每场 2 个架次，架次之间 2 回合周转，从呼叫到到场 2 回合。"
+
+msgid "Russian attack helicopters · pair\nHold a battle position for several turns"
+msgstr "俄罗斯攻击直升机 · 双机\n需在阵位上停留数回合"
+
+msgid "Ka-52M Alligator (all-LMUR)"
+msgstr "Ka-52M 短吻鳄（全 LMUR）"
+
+msgid "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe, no Vikhr. The heaviest helicopter punch in the pack, and the least forgiving position to hold. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call."
+msgstr "Ka-52M 的 LMUR 全挂载双机：每架八枚产品-305、不挂 Vikhr。本包最重的直升机火力，也是最难守的阵地。 可用性：每场 2 个架次，架次之间 2 回合周转，从呼叫到到场 2 回合。"
+
+msgid "Russian attack helicopters · Ka-52M (all-LMUR) · pair\nLMUR beyond line of sight; hold a battle position for several turns"
+msgstr "俄罗斯攻击直升机 · Ka-52M（全 LMUR） · 双机\n可超视距发射 LMUR；需在阵位上停留数回合"
+
+msgid "Pantsir-SM battery behind Russian lines: the longer-ranged Pantsir variant, 20 km reach and a 24-missile load. It punishes helicopters and low-level strike runs, and still cannot reach a medium-altitude jet releasing glide bombs from stand-off."
+msgstr "俄军后方的铠甲-SM 营：射程 20 公里、备弹 24 发，专治直升机与低空突入；但够不到在中空防区外投弹的喷气机。"
+
+msgid "Long-range air-to-air loadout in internal bay; limited count reduces sustained CAP endurance."
+msgstr "内埋弹舱远程空空导弹；携弹量少，持续制空能力有限。"
+
+msgid "Close-range dogfight missiles; closing for IR lock forfeits the low-observable standoff advantage."
+msgstr "近距格斗导弹；抵近交战会丧失低可探测距离优势。"
+
+msgid "Precision air-to-ground missiles for hardened points; bay capacity caps missiles per sortie."
+msgstr "精确对地导弹打坚固目标；受内埋弹舱容量限制。"
+
+msgid "BVR air-to-air missiles for CAP; full airframe signature invites enemy SAM or fighter response."
+msgstr "超视距空空导弹用于制空；机体特征明显，易遭反制。"
+
+msgid "Laser-guided bombs for point armor; requires external designation, and smoke breaks laser lock."
+msgstr "激光制导炸弹打点目标；需外部照射，烟幕会断锁。"
+
+msgid "Unguided high-explosive bombs for area suppression; wide scatter limits effect against moving armor."
+msgstr "非制导高爆炸弹面压制；散布偏大，难击中机动装甲。"
+
+msgid "Anti-radiation missiles for SEAD; requires active radar emissions, ineffective against silent launchers."
+msgstr "反辐射导弹用于压制防空；对方关机沉默即失去目标。"
+
+msgid "Unmanned CAP intercept missiles; limited bay load and cannot perform laser target designation."
+msgstr "无人制空截击导弹；内埋载弹有限，不能激光照射。"
+
+msgid "Guided bombs for fixed or lased targets; needs external designator, smoke breaks lock."
+msgstr "制导炸弹打固定或照射目标；需外部引导，烟幕断锁。"
+
+msgid "Anti-radiation SEAD missiles; targets active emitters only, loses track if radar shuts down."
+msgstr "反辐射压制防空导弹；仅锁开机雷达，对方关机易偏离。"
+
+msgid "Two 500 kg bombs with UMPK planning kits, released from stand-off and corrected by GLONASS. One grid, wide blast, thin anti-armour effect; the release point keeps the aircraft outside most short-range SAM."
+msgstr "两枚 500 公斤滑翔套件炸弹，防区外投放、卫星修正。覆盖广、后劲足但穿甲弱；投放点能让飞机避开多数近程防空。"
+
+msgid "An anti-radiation load for attacking radar-based air defences. It is best used as preparation for other air strikes, especially when a known radar site threatens their approach. It gives up the aircraft's bomb load, so use another flight for direct attacks on troops and vehicles."
+msgstr "两枚 Kh-31P 反辐射导弹，压掉开机的搜索雷达。"
+
+msgid "Eight izdeliye-305 LMUR rounds per aircraft — a full magazine, no mixed Vikhr rack — plus the 2A42 30 mm cannon. LMUR is a fire-and-forget top-attack missile with a 14 km reach; the pair carries sixteen rounds in total."
+msgstr "每架挂满八枚产品-305 LMUR（不混挂 Vikhr），外加 2A42 30 mm 机炮。305 是发射后不管的攻顶弹，射程 14 km；双机编队共十六枚。"
+
+msgid "A missile-only anti-armour load: 8 tandem-HEAT guided missiles per aircraft, plus the 2A42 cannon. Built for repeated kills on armoured vehicles rather than area suppression. Smoke and terrain can still break the firing solution, so pick the approach and the moment."
+msgstr "纯反装甲挂载：每架 8 枚反坦克制导弹，外加 2A42 机炮。用来反复点名装甲目标，而不是面杀伤。烟幕和地形仍可能打断瞄准，要挑进场时机。"
+
+msgid "A missile-only anti-armour load: 12 tandem-HEAT guided missiles per aircraft, plus the 2A42 cannon. Built for repeated kills on armoured vehicles rather than area suppression. Smoke and terrain can still break the firing solution, so pick the approach and the moment."
+msgstr "纯反装甲挂载：每架 12 枚串列破甲制导弹，外加 2A42 机炮。用来反复点名装甲目标，而不是面杀伤。烟幕和地形仍可能打断瞄准，要挑进场时机。"
+
+msgid "A stealth-clean strike load: eight 500 kg general-purpose bombs from the internal bay and no cannon at all. Nothing hangs on the wings, so the airframe keeps its low signature on the way in; the trade is that everything must be delivered from the bay and the aircraft cannot strafe."
+msgstr "低可探测对地挂载：内置弹仓 8 枚 500 公斤常规炸弹，完全不挂航炮。翼下不挂任何东西，进场全程保持低信号；代价是所有弹药只能从弹仓投放，也无法扫射。"
+
+msgid "Fixed-wing ISR airframe with no rotors and a basic laser designator. Vulnerable to single-shot SAM destruction; smoke breaks laser lock. Arrival: on station on turn 1 of the battle (press TAB to take control)."
+msgstr "固定翼侦察机体，无旋翼，配基础激光照射器。抗打击极弱，防空导弹单发即可摧毁；烟幕会切断激光引导。 到场：开战后第 1 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Fixed-wing artillery spotter with no rotors and a standard laser designator. Single-shot destroyed by SAMs; smoke or cover breaks target lock. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "固定翼炮兵校射机，无旋翼，配标准激光照射器。防空火力单发可击毁；烟幕或遮蔽物会中断锁定。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Fixed-wing ISR platform with no rotors and enhanced dual-target optical/laser optics. Large profile draws SAM fire; destroyed by a single hit. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "固定翼长航时侦察机，无旋翼，配增强型双目标光电与激光引导。目标明显易招防空，单发命中即毁。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Twin-ship Orion UCAV flight on a long-endurance station, each airframe carrying one KAB-50 laser-guided bomb. They strike from stand-off altitude and are taken by the pair in turn; a single loss leaves one airframe with its bomb. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "猎户座双机编队长航时警戒，每架挂 1 枚 KAB-50 激光制导炸弹，自高空站外投弹；两架依次出动，损失一架仍有另一架带着炸弹。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Expendable FPV strike drone for soft targets and attrition. Its RPG-derived shaped charge can crack hull roofs; ERA and composite arrays blunt it, and the commercial-grade control link falls apart under jamming or rifle fire. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "战斗部可击穿车体顶甲，但反应装甲与复合装甲会削弱效果。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Compact electric loitering munition against exposed infantry, crew-served weapons and thin-skinned trucks. Its shaped charge can crack hull roofs, but the front-arc composite arrays and reinforced bunkers shrug it off; the slow loiter exposes it to point defence. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "小型电动巡飞弹，打暴露步兵、班组武器与薄皮卡车。战斗部可击穿车体顶甲，但正面复合装甲与加固掩体难以打穿；慢速盘旋易被近防火力拦截。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Precision loitering munition with shaped charge for top attack. Near miss fails to pierce hull roof; stopped by screens or jamming. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "破甲型巡飞弹，可执行攻顶打击。近失弹难以击穿顶甲，且易受防护网与电子干扰影响。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Long-range piston loitering munition for rear artillery and depots. Slow flight speed exposes it to SHORAD; near miss spares armored hulls. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "长航程巡飞弹，袭扰后方炮兵与节点。飞行速度慢，易被近程防空拦截；近失弹难伤重装甲。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Tube-launched compact loitering munition for rapid tactical strikes. Modest warhead loses effect in dense cover; weak against composite armor. Arrival: on station on turn 2 of the battle (press TAB to take control)."
+msgstr "筒射小型巡飞弹，适合快速战术打击。战斗部威力有限，受密林掩体削弱，难破复合装甲。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+
+msgid "Vympel Sniper Pair"
+msgstr "「信号旗」狙击双人组"
+
+msgid "Call sign \"Vympel\" (Pennant), the sniper pair of a Russian brigade sniper platoon: the sniper with the SV-98 in 7.62x54mmR and a spotter with an AK-12, spotting scope and thermal sight. Kills at 1,000 m, calls fire as a trained observer and is very hard to find."
+msgstr "代号「信号旗」，俄军旅属狙击排的双人狙击组：狙击手携 SV-98 7.62×54mmR 步枪，观察手配 AK-12、观瞄镜与热像仪。有效射程约 1000 米，观察手同时兼任训练有素的炮击观察员，可为制导弹提供 80 格以内的目标照射。双人组目标特征极小、隐蔽极好，是前沿最不容易被发现的一双眼睛；代价是近战生存力低，一旦被炮火或烟幕盖住就只能撤。"
+
+msgid "GRU Recon Squad"
+msgstr "「格鲁乌」侦察班"
+
+msgid "Call sign \"GRU\", a six-man reconnaissance squad of a brigade reconnaissance company: AK-74Ms with thermal sights, a PKP Pecheneg, a GP-25 grenadier and disposable RPG-26s. Sees far, is hard to find and calls fire as a trained observer."
+msgstr "代号「格鲁乌」，旅侦察连的六人侦察班：AK-74M 配热像仪、PKP 佩切涅格通用机枪、GP-25 榴弹发射器与一次性 RPG-26。它的价值不在火力而在“看得远、藏得住、能引导”——班组可为 120 格内的制导弹照目标，把一次炮击观察直接变成精确打击。人数少、阵地坚守能力弱，转移时容易被热像仪抓到。"
+
+msgid "Mayak Command Group"
+msgstr "「灯塔」旅指挥指示组"
+
+msgid "Call sign \"Mayak\" (Lighthouse), the brigade command and target-designation group: two observers with thermal optics and a laser designator, a radio operator and a small security element. Keeps the spot for Krasnopol and Kitolov shells while the battery answers; carries little firepower of its own and cannot survive a direct mortar correction."
+msgstr "代号「灯塔」，旅指挥部的六人指挥与目标指示组：人员与侦察班同源，但观瞄、通信与激光器材更好，专门为图外精确火力做末端照射。它能在 120 格距离维持激光光斑，是俄军精确打击链条上射程最远的一环；目标特征略大于侦察班，必须依托地形、烟幕或装甲掩护，否则一旦被反炮兵或无人机发现就会迅速失去照射能力。"
+
+msgid "Two-man sniper pair with thermal optics and a heavy anti-materiel rifle; hides in cover and kills crew-served weapons and officers."
+msgstr "双人狙击组，配热像与反器材步枪；隐蔽接敌，专打班组武器与指挥官。"
+
+msgid "Four-man recon team with a laser designator for Krasnopol and Kitolov; finds the target and keeps the spot while the battery answers."
+msgstr "四人侦察组，带激光指示器，为红土地/基托洛夫制导炮弹持续照射；发现目标后为炮兵保持引导。"
+
+msgid "Six-man forward air controller and designator team from the brigade signals service; calls precision fires and survives by not being seen."
+msgstr "旅指挥部直属六人目标指示组，负责呼叫精确火力；靠不被发现活下来。"
+
+msgid "Strike drone whose shaped-charge warhead can penetrate a hull roof, though ERA/composite degrades it; thin drone, no armour."
+msgstr "战斗部可击穿车体顶甲，但反应装甲与复合装甲会削弱效果；机体无装甲。"
+
+msgid "Fixed-wing ISR UAV with basic laser designator; single-shot SAM target."
+msgstr "固定翼侦察无人机，配基础激光照射；遇防空即毁。"
+
+msgid "82mm wheeled self-propelled mortar; quick smoke, weak against armor."
+msgstr "82毫米轮式自行迫击炮；烟幕快，难破装甲。"
+
+msgid "Long-range loitering munition; slow transit, vulnerable to point defense."
+msgstr "长航程巡飞弹；航速较慢，易遭近防拦截。"
+
+msgid "Compact loitering munition for soft targets; weak against tank armor."
+msgstr "小型电动巡飞弹：打暴露步兵、班组武器与薄皮车辆；顶甲可穿，正面复合装甲与加固掩体打不穿，慢速盘旋易被近防火力拦截。"
+
+msgid "Shaped-charge loitering munition; near miss fails against roof armor."
+msgstr "破甲型巡飞弹；近失弹难以击穿坦克顶甲。"
+
+msgid "120mm wheeled gun-mortar battery; rapid shift, limited shell weight."
+msgstr "120毫米轮式迫榴炮营；转移快，弹重偏小。"
+
+msgid "Fixed-wing artillery spotter UAV; standard laser, vulnerable to SAMs."
+msgstr "固定翼校射无人机，配标准激光照射；怕防空。"
+
+msgid "120mm airborne gun-mortar battery; thin armor, short effective range."
+msgstr "120毫米空降迫榴炮营；装甲薄，射程偏近。"
+
+msgid "Fixed-wing ISR UAV with dual laser lock; slow, fragile under SAMs."
+msgstr "固定翼侦察无人机，双目标激光引导；惧防空。"
+
+msgid "152mm wheeled SPG battery; mobile fire, exposed to counter-battery."
+msgstr "152毫米轮式自行火炮营；机动快，防反炮兵弱。"
+
+msgid "Wheeled thermobaric rocket battery; heavy dust, short firing range."
+msgstr "轮式温压火箭炮营；扬尘持久，射程偏近。"
+
+msgid "Long-barrel 152mm wheeled SPG battery; extended range, slow reload."
+msgstr "长身管152毫米轮式自行火炮营；射程远装填慢。"
+
+msgid "Glide-bomb strike sortie; fixed coordinates, ineffective vs moving armor."
+msgstr "滑翔炸弹打击架次；锁死坐标，难追机动目标。"
+
+msgid "Short-range SAM-gun defense; stops drones, vulnerable to SEAD strikes."
+msgstr "近程弹炮防空；擅拦无人机，惧怕反辐射打击。"
+
+msgid "Tube-launched loitering munition; light warhead, stopped by dense cover."
+msgstr "筒射巡飞弹；战斗部较轻，受密林遮挡影响。"
+
+msgid "Tracked thermobaric launcher battery; clears cover, slow and short-ranged."
+msgstr "履带温压火箭炮营；擅清掩体，机动慢射程近。"
+
+msgid "Fixed-wing medium-altitude UAV; strong laser, lost to one SAM hit."
+msgstr "双机编队长航时察打一体，每架 1 枚 KAB-50 激光制导炸弹；损失一架仍有一架可用，遇防空即毁。"
+
+msgid "Attack helicopter sortie; anti-armor punch, exposed to SHORAD fire."
+msgstr "武装直升机支援；反装甲可靠，怕近程防空。"
+
+msgid "Tracked 152mm SPG battery; sustained salvo, prime counter-battery target."
+msgstr "履带152毫米自行火炮营；持续齐射，易招反击。"
+
+msgid "All-LMUR Ka-52M pair: 8x izd. 305 per airframe, no Vikhr; stands off, vulnerable to air cover."
+msgstr "Ka-52M 的 LMUR 全挂载型（每架 8 枚产品-305、不挂 Vikhr）；防区外射，怕制空拦截。"
+
+msgid "300mm guided MLRS battery; wide footprint, fixed call coordinates."
+msgstr "300毫米制导火箭炮营；面杀伤广，锁死坐标。"
+
+msgid "Ballistic missile battery; narrow impact, cannot track moving units."
+msgstr "战役战术导弹营；窄区精确，难追机动目标。"
+
+msgid "Unmanned low-observable wingman; no SEAD load, cannot lase targets."
+msgstr "无人低可探测僚机；无反辐射挂载，不能照射。"
+
+msgid "Low-observable multirole jet; bay limits load, cannot lase targets."
+msgstr "低可探测多用途战机；弹舱限载，不能照射。"
+
+msgid "Non-stealth multirole fighter; full signature, cannot act as designator."
+msgstr "非低可探测多用途战机；特征明显，不能照射。"
+
+msgid "6× R-77M"
+msgstr "6× R-77M（中距空空导弹）"
+
+msgid "6× R-73"
+msgstr "6× R-73（近距格斗弹）"
+
+msgid "4× Kh-38ME"
+msgstr "4× Kh-38ME（空地导弹）"
+
+msgid "4× R-77-1"
+msgstr "4× R-77-1（中距空空导弹）"
+
+msgid "2× KAB-500L"
+msgstr "2× KAB-500L（激光制导炸弹）"
+
+msgid "4× OFAB-500"
+msgstr "4× OFAB-500（常规炸弹）"
+
+msgid "2× Kh-31P"
+msgstr "2× Kh-31P（反辐射导弹）"
+
+msgid "4× R-77M"
+msgstr "4× R-77M（中距空空导弹）"
+
+msgid "4× KAB-500Kr"
+msgstr "4× KAB-500Kr（电视制导炸弹）"
+
+msgid "2× Kh-58UShK"
+msgstr "2× Kh-58UShK（反辐射导弹）"
+
+msgid "2× FAB-500 UMPK"
+msgstr "2× FAB-500 UMPK（滑翔制导炸弹）"
+
+msgid "8× LMUR (izd. 305) + 2A42 30 mm"
+msgstr "8× LMUR（产品305）+ 2A42 30mm 机炮"
+
+msgid "8× 9M120 Ataka + 2A42 30 mm"
+msgstr "8× 9M120 阿塔卡 + 2A42 30mm 机炮"
+
+msgid "12× 9K121 Vikhr + 2A42 30 mm"
+msgstr "12× 9K121 旋风 + 2A42 30mm 机炮"
+
+msgid "8× OFAB-500 (no cannon)"
+msgstr "8× OFAB-500（无航炮）"
+
+msgid "Supercam S350 Recon UAV"
+msgstr "超级相机 S350 侦察无人机"
+
+msgid "Orlan-30 Recon UAV (DLC)"
+msgstr "海雕-30 侦察无人机（DLC）"
+
+msgid "Forpost-RU Recon/Strike UAV"
+msgstr "前哨-RU 侦察/打击无人机"
+
+msgid "Orion (Inokhodets) UCAV"
+msgstr "猎户座（步行者）察打一体无人机"
+
+msgid "Molniya-2 FPV"
+msgstr "闪电-2 FPV"
+
+msgid "Kub-2E Loitering Munition"
+msgstr "立方体-2E 巡飞弹"
+
+msgid "Lancet-3 (Izdeliye-52)"
+msgstr "柳叶刀-3（产品52）"
+
+msgid "Italmas (Izdeliye-54)"
+msgstr "伊塔尔马斯（产品54）"
+
+msgid "Izdeliye-53 Folding-Wing Lancet"
+msgstr "产品53 折叠翼柳叶刀"
