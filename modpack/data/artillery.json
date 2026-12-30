@@ -1,0 +1,424 @@
+{
+ "batteries": {
+  "ru_2s41_drok": {
+   "id": "ru_2s41_drok",
+   "caliber_mm": 82,
+   "name": "2S41 Drok 82mm",
+   "description": "A battery of 2S41 Drok 82 mm self-propelled mortars on the Typhoon-VDV chassis. The lightest indirect fire a Russian company has: fast to answer, cheap shells, little punch against armour.",
+   "side": "OPFOR",
+   "guns": 4,
+   "base_response_turns": 2,
+   "quick_guns": 4,
+   "dispersion_cep_m": 40,
+   "signature": 0.4,
+   "shoot_and_scoot": 0.15,
+   "cb_fix_bonus": 0.0,
+   "relocate_turns": 1,
+   "ammo": {
+    "HE_82": 40,
+    "SMOKE": 6
+   },
+   "cost": 20,
+   "support_faction": "russia",
+   "type": "SP MORTAR",
+   "name_zh": "2S41 自行迫击炮营",
+   "description_zh": "82毫米轮式自行迫击炮营，配高爆弹与普通冷烟幕。射速稳定、转移迅速，适合遮蔽视野和压制露头步兵。局限：弹丸威力小，无法有效击穿装甲目标，且易遭反炮兵火力打击。"
+  },
+  "ru_2s40_floks": {
+   "id": "ru_2s40_floks",
+   "caliber_mm": 120,
+   "name": "2S40 Floks 120mm",
+   "description": "A battery of 2S40 Floks 120 mm self-propelled gun-mortars on a Ural-4320 6x6 chassis. Semi-active laser projectiles give a Russian motor rifle battalion a precision round that answers in a couple of minutes.",
+   "side": "OPFOR",
+   "guns": 4,
+   "base_response_turns": 2,
+   "quick_guns": 4,
+   "dispersion_cep_m": 35,
+   "signature": 0.45,
+   "shoot_and_scoot": 0.18,
+   "cb_fix_bonus": 0.0,
+   "relocate_turns": 1,
+   "ammo": {
+    "HE": 18,
+    "SMOKE": 8,
+    "KITOLOV_2": 10,
+    "RU_THERMAL_SMOKE": 2
+   },
+   "cost": 35,
+   "support_faction": "russia",
+   "type": "SP MORTAR",
+   "name_zh": "2S40 迫榴炮营",
+   "description_zh": "120 毫米轮式迫榴炮营（Ural-4320 6×6 底盘），兼顾曲射压制与直瞄支援。机动部署快，适合伴随机械化纵队提供近距火力。局限：单发毁伤有限，持续射击后易暴露阵地，需防敌反炮兵还击。"
+  },
+  "ru_2s42_lotos": {
+   "id": "ru_2s42_lotos",
+   "caliber_mm": 120,
+   "name": "2S42 Lotos 120mm",
+   "description": "A battery of 2S42 Lotos 120 mm air-droppable self-propelled gun-mortars for the VDV. Light, quick to answer and easy to displace, with a small load of laser projectiles for the airborne battalion.",
+   "side": "OPFOR",
+   "guns": 4,
+   "base_response_turns": 2,
+   "quick_guns": 4,
+   "dispersion_cep_m": 35,
+   "signature": 0.48,
+   "shoot_and_scoot": 0.2,
+   "cb_fix_bonus": 0.0,
+   "relocate_turns": 1,
+   "ammo": {
+    "HE": 20,
+    "SMOKE": 8,
+    "KITOLOV_2": 10,
+    "RU_THERMAL_SMOKE": 2
+   },
+   "cost": 45,
+   "support_faction": "russia",
+   "type": "SP MORTAR",
+   "name_zh": "2S42 空降迫榴炮营",
+   "description_zh": "120毫米履带式空降迫榴炮营，可发射激光引导炮弹打击点目标。通过性较好，适合林地边缘机动支援。局限：装甲防护薄弱，射程短于身管重炮，烟幕会切断激光锁目标。"
+  },
+  "ru_2s43_malva": {
+   "id": "ru_2s43_malva",
+   "caliber_mm": 152,
+   "name": "2S43 Malva 152mm",
+   "description": "A battery of 2S43 Malva 152 mm wheeled self-propelled howitzers with a digital fire control set. Wheeled and quick to displace, with Krasnopol-M2 laser rounds carried in small numbers for high-value targets.",
+   "side": "OPFOR",
+   "guns": 6,
+   "base_response_turns": 2,
+   "quick_guns": 5,
+   "dispersion_cep_m": 45,
+   "signature": 0.72,
+   "shoot_and_scoot": 0.28,
+   "cb_fix_bonus": 0.03,
+   "relocate_turns": 1,
+   "digital_fire_control": true,
+   "ammo": {
+    "HE": 28,
+    "SMOKE": 8,
+    "DPICM": 8,
+    "KRASNOPOL_M2": 16,
+    "RU_THERMAL_SMOKE": 2
+   },
+   "cost": 50,
+   "support_faction": "russia",
+   "type": "SPG",
+   "name_zh": "2S43 轮式自行火炮营",
+   "description_zh": "152毫米轮式自行火炮营，公路机动性好，支持高爆压制与克拉斯诺波尔激光引导。局限：底盘无厚重装甲，阵地暴露时易遭反炮兵摧毁；烟幕遮蔽或目标移位会中断引导。"
+  },
+  "ru_2s44_giatsint_k": {
+   "id": "ru_2s44_giatsint_k",
+   "caliber_mm": 152,
+   "name": "2S44 Giatsint-K 152mm",
+   "description": "A battery of 2S44 Giatsint-K 152 mm wheeled cannons, the long-range reach of Russian corps artillery. Heavy shells at extended range; slower to lay and less precise than the newest tracked guns.",
+   "side": "OPFOR",
+   "guns": 6,
+   "base_response_turns": 3,
+   "quick_guns": 4,
+   "dispersion_cep_m": 50,
+   "signature": 0.8,
+   "shoot_and_scoot": 0.2,
+   "cb_fix_bonus": 0.03,
+   "relocate_turns": 1,
+   "ammo": {
+    "HE": 30,
+    "SMOKE": 8,
+    "DPICM": 8,
+    "KRASNOPOL_M2": 16,
+    "RU_THERMAL_SMOKE": 2
+   },
+   "cost": 60,
+   "support_faction": "russia",
+   "type": "SPG",
+   "name_zh": "2S44 长管自行火炮营",
+   "description_zh": "长身管152毫米轮式自行火炮营，射程充裕，可支援纵深炮火压制与反炮兵任务。局限：再装填节奏较慢，射速低于履带重炮，车体防护薄，受制于敌远程侦察与反击。"
+  },
+  "ru_2s35_koalitsiya": {
+   "id": "ru_2s35_koalitsiya",
+   "caliber_mm": 152,
+   "name": "2S35 Koalitsiya-SV 152mm",
+   "description": "A battery of 2S35 Koalitsiya-SV 152 mm howitzers with uncrewed turrets and automated loading. The fastest firing Russian tube in the game, with a large signature for counter-battery radar.",
+   "side": "OPFOR",
+   "guns": 6,
+   "base_response_turns": 2,
+   "quick_guns": 6,
+   "dispersion_cep_m": 35,
+   "signature": 0.86,
+   "shoot_and_scoot": 0.3,
+   "cb_fix_bonus": 0.06,
+   "relocate_turns": 1,
+   "digital_fire_control": true,
+   "ammo": {
+    "HE": 24,
+    "SMOKE": 6,
+    "DPICM": 10,
+    "KRASNOPOL_M2": 12,
+    "RU_THERMAL_SMOKE": 2
+   },
+   "cost": 75,
+   "support_faction": "russia",
+   "type": "SPG",
+   "name_zh": "2S35 自行火炮营",
+   "description_zh": "152毫米履带式自行火炮营，具备持续齐射能力与激光引导炮弹适配，用于重点地段火力覆盖。局限：火炮特征明显、弹药消耗快，开火后极易成为敌反炮兵优先目标。"
+  },
+  "ru_tos_2": {
+   "id": "ru_tos_2",
+   "caliber_mm": 220,
+   "name": "TOS-2 Tosochka",
+   "description": "A battery of TOS-2 Tosochka wheeled heavy flamethrowers. Thermobaric rockets: almost nothing against armour roofs, devastating against troops in cover, and a heavy suppressive shock on everything in the burst.",
+   "side": "OPFOR",
+   "guns": 3,
+   "base_response_turns": 3,
+   "quick_guns": 3,
+   "dispersion_cep_m": 60,
+   "signature": 0.9,
+   "shoot_and_scoot": 0.25,
+   "cb_fix_bonus": 0.02,
+   "relocate_turns": 1,
+   "ammo": {
+    "TOS_THERMOBARIC": 8
+   },
+   "cost": 55,
+   "support_faction": "russia",
+   "type": "SPG",
+   "name_zh": "TOS-2 轮式温压炮营",
+   "description_zh": "轮式温压火箭炮营，对掩体及林地内步兵杀伤显著，爆炸后扬尘滞留影响观瞄。局限：射程较近，发射车需靠前部署，防护薄弱，易在撤离前遭反炮兵和无人机击毁。"
+  },
+  "ru_tos_3": {
+   "id": "ru_tos_3",
+   "caliber_mm": 220,
+   "name": "TOS-3 Drakon",
+   "description": "A battery of TOS-3 Drakon heavy flamethrowers on a tracked chassis with longer-ranged rockets and better protection. Fewer reloads than the Tosochka, more shock per salvo.",
+   "side": "OPFOR",
+   "guns": 3,
+   "base_response_turns": 3,
+   "quick_guns": 3,
+   "dispersion_cep_m": 55,
+   "signature": 0.92,
+   "shoot_and_scoot": 0.3,
+   "cb_fix_bonus": 0.04,
+   "relocate_turns": 1,
+   "ammo": {
+    "TOS_THERMOBARIC": 6
+   },
+   "cost": 60,
+   "support_faction": "russia",
+   "type": "SPG",
+   "name_zh": "TOS-3 履带温压炮营",
+   "description_zh": "履带式重型温压火箭炮营，对坚固工事和密集步兵覆盖效果突出，弹着后扬尘持久。局限：射程偏短、行军速度慢，再装填周期长，暴露后难以及时规避敌反炮兵打击。"
+  },
+  "ru_tornado_s": {
+   "id": "ru_tornado_s",
+   "caliber_mm": 300,
+   "name": "Tornado-S 9M544",
+   "description": "A battery of BM-30 Smerch launchers with the Tornado-S upgrade and 9M544 satellite-corrected rockets. Wide area fire with a guided rocket reserved for a single high-value grid.",
+   "side": "OPFOR",
+   "guns": 3,
+   "base_response_turns": 3,
+   "quick_guns": 3,
+   "dispersion_cep_m": 50,
+   "signature": 0.95,
+   "shoot_and_scoot": 0.35,
+   "cb_fix_bonus": 0.06,
+   "relocate_turns": 1,
+   "ammo": {
+    "HE": 12,
+    "9M544": 8
+   },
+   "cost": 75,
+   "support_faction": "russia",
+   "type": "SPG",
+   "name_zh": "旋风-S 火箭炮营",
+   "description_zh": "300毫米制导火箭炮营，覆盖面广，适合打击集结区与后勤节点。局限：制导火箭锁定呼叫坐标而非持续跟踪机动目标，对高速转移装甲效果有限，且再装填时间较长。"
+  },
+  "ru_iskander_m": {
+   "id": "ru_iskander_m",
+   "caliber_mm": 300,
+   "name": "9K720 Iskander-M",
+   "description": "Three 9M723 rounds per battle — the widest single strike in the package. Ballistic, GPS-referenced: it erases one grid where it was called, never chases a moving vehicle.",
+   "side": "OPFOR",
+   "guns": 1,
+   "base_response_turns": 5,
+   "quick_guns": 1,
+   "dispersion_cep_m": 10,
+   "signature": 1.0,
+   "shoot_and_scoot": 0.1,
+   "cb_fix_bonus": 0.1,
+   "relocate_turns": 3,
+   "ammo": {
+    "ISKANDER_M": 3
+   },
+   "cost": 100,
+   "support_faction": "russia",
+   "type": "SPG",
+   "name_zh": "伊斯坎德尔-M 导弹营",
+   "description_zh": "每场三发 9M723，是本包覆盖面最大的一击。弹道、GPS 坐标式：在呼叫时的格里清场，不会追移动车辆。"
+  }
+ },
+ "rounds": {
+  "HE_82": {
+   "id": "HE_82",
+   "code": "HE-82",
+   "name": "82mm HE",
+   "blast_rings": [
+    {
+     "vehicle_hit": 0.45,
+     "fragment_penetration": 10,
+     "vehicle_damage": 18,
+     "infantry_hit": 0.75,
+     "infantry_damage": 30,
+     "roof_hit": 0.02
+    },
+    {
+     "vehicle_hit": 0.18,
+     "fragment_penetration": 4,
+     "vehicle_damage": 8,
+     "infantry_hit": 0.35,
+     "infantry_damage": 18
+    },
+    {
+     "vehicle_hit": 0.05,
+     "fragment_penetration": 2,
+     "vehicle_damage": 4,
+     "infantry_hit": 0.1,
+     "infantry_damage": 8
+    }
+   ],
+   "vehicle_penetration": 18,
+   "vehicle_damage": 30,
+   "suppression": 26,
+   "shells_per_gun": 1,
+   "dust_turns": 2,
+   "signature": 0.9,
+   "name_zh": "82毫米高爆迫击炮弹",
+   "description_zh": "基础迫击炮杀伤弹，用于压制开阔地步兵与轻型火点。局限：破片无法击穿坦克装甲，面对坚固掩体时效果明显下降。"
+  },
+  "KRASNOPOL_M2": {
+   "id": "KRASNOPOL_M2",
+   "code": "KM-2M",
+   "name": "Krasnopol-M2",
+   "short": "Krasnopol-M2",
+   "guidance": "LASER",
+   "blast_as": "HE",
+   "guided_hit_chance": 0.82,
+   "vehicle_penetration": 105,
+   "vehicle_damage": 85,
+   "suppression": 30,
+   "shells_per_gun": 1,
+   "signature": 1.0,
+   "name_zh": "红土地-M2 激光制导炮弹",
+   "description_zh": "末端激光引导炮弹，需地面或无人机激光照射器持续指示，精度高。局限：多光谱烟幕会直接打断锁定，照射中断或目标躲入掩体即偏离。"
+  },
+  "RU_THERMAL_SMOKE": {
+   "id": "RU_THERMAL_SMOKE",
+   "code": "SMOKE-T",
+   "name": "Multispectral smoke",
+   "short": "Thermal smoke",
+   "blast_radius_hexes": 0,
+   "smoke_radius_hexes": 2,
+   "smoke_turns": 2,
+   "smoke_type": "multispectral",
+   "shells_per_gun": 1,
+   "signature": 0.65,
+   "name_zh": "多光谱烟幕弹",
+   "description_zh": "形成多光谱烟幕，同时阻断光学与热成像通道，可打断激光引导锁目标并掩护机动。局限：烟幕持续时间短，炮兵营携弹量有限。"
+  },
+  "TOS_THERMOBARIC": {
+   "id": "TOS_THERMOBARIC",
+   "code": "MO-220",
+   "name": "Thermobaric rocket",
+   "fill": "thermobaric",
+   "explosive_kg": 45,
+   "blast_rings": [
+    {
+     "vehicle_hit": 0.3,
+     "fragment_penetration": 30,
+     "vehicle_damage": 24,
+     "infantry_hit": 0.98,
+     "infantry_damage": 75
+    },
+    {
+     "vehicle_hit": 0.16,
+     "fragment_penetration": 18,
+     "vehicle_damage": 12,
+     "infantry_hit": 0.8,
+     "infantry_damage": 50
+    },
+    {
+     "vehicle_hit": 0.06,
+     "fragment_penetration": 8,
+     "vehicle_damage": 6,
+     "infantry_hit": 0.4,
+     "infantry_damage": 25
+    }
+   ],
+   "vehicle_penetration": 30,
+   "vehicle_damage": 24,
+   "suppression": 85,
+   "shells_per_gun": 2,
+   "dust_turns": 3,
+   "signature": 1.3,
+   "name_zh": "温压火箭弹",
+   "description_zh": "温压爆轰弹药，对掩体、战壕及林地内步兵造成严重杀伤，爆炸后扬尘滞留阻挡观瞄。局限：对完整重装甲防护效果有限，且易误遮己方视野。"
+  },
+  "9M544": {
+   "id": "9M544",
+   "code": "9M544",
+   "name": "9M544 guided rocket",
+   "short": "9M544",
+   "guidance": "GPS",
+   "blast_as": "HE",
+   "cep_m": 8,
+   "ring_overrides": [
+    {
+     "roof_hit": 0.18
+    }
+   ],
+   "vehicle_penetration": 110,
+   "vehicle_damage": 95,
+   "suppression": 40,
+   "shells_per_gun": 1,
+   "signature": 1.1,
+   "name_zh": "9M544 制导火箭弹",
+   "description_zh": "卫星与惯性制导火箭弹，按呼叫坐标实施面覆盖打击，覆盖面积大。局限：锁定固定坐标而非跟踪机动单位，目标提前转移后容易落空。"
+  },
+  "ISKANDER_M": {
+   "id": "ISKANDER_M",
+   "code": "9M723",
+   "name": "9M723 missile",
+   "short": "9M723",
+   "guidance": "GPS",
+   "cep_m": 5,
+   "blast_rings": [
+    {
+     "vehicle_hit": 0.85,
+     "fragment_penetration": 110,
+     "vehicle_damage": 120,
+     "infantry_hit": 0.95,
+     "infantry_damage": 60,
+     "hit_location": "hull_roof"
+    },
+    {
+     "vehicle_hit": 0.6,
+     "fragment_penetration": 110,
+     "vehicle_damage": 90,
+     "infantry_hit": 0.85,
+     "infantry_damage": 45,
+     "hit_location": "hull_roof"
+    },
+    {
+     "vehicle_hit": 0.35,
+     "fragment_penetration": 60,
+     "vehicle_damage": 45,
+     "infantry_hit": 0.55,
+     "infantry_damage": 30
+    }
+   ],
+   "vehicle_penetration": 110,
+   "vehicle_damage": 120,
+   "suppression": 55,
+   "shells_per_gun": 1,
+   "signature": 1.4,
+   "name_zh": "9M723 弹道导弹",
+   "description_zh": "单发高能战术导弹，依赖卫星与惯性制导精确命中呼叫坐标，毁伤范围集中。局限：不具备动态追瞄移动目标能力，备弹少、重装填慢。"
+  }
+ }
+}
