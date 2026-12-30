@@ -1,0 +1,75 @@
+{
+ "schema_version": "0.2",
+ "_comment": [
+  "DLC registry for the three laser-designation infantry teams.",
+  "Numbers here mirror data/infantry.json — that file is what the engine reads; this one is the design record.",
+  "Kept out of MERGED_COLLECTIONS on purpose: the engine has no reader for it (see docs/DECISIONS.md D-006)."
+ ],
+ "mod_id": "undertow_ru_firepower",
+ "placement_note": "地面步兵配属池（battle group roster），不放入 ARTILLERY_ORDER 场外支援栏。",
+ "items": [
+  {
+   "unit_id": "ru_sniper_pair",
+   "data_id": "RU_SNIPER_PAIR",
+   "name_zh": "狙击双人组",
+   "status": "vanilla_existing_overridden",
+   "cost_lp": 25,
+   "role": "反步兵/反器材/前出观察",
+   "base_concealment": 74.0,
+   "spotting_rating": 62.0,
+   "laser_designation": {
+    "enabled": true,
+    "tier": "basic",
+    "range_hexes": 80,
+    "max_targets": 1,
+    "duration_turns_delta": 0,
+    "note": "轻装前出观察/照射；射程 80 格，单目标。"
+   },
+   "portrait": "assets/portraits/ru_sniper_pair.png",
+   "desc_short": "Two-man sniper pair with thermal optics and a heavy anti-materiel rifle; hides in cover and kills crew-served weapons and officers.",
+   "desc_short_zh": "双人狙击组，配热像与反器材步枪；隐蔽接敌，专打班组武器与指挥官。"
+  },
+  {
+   "unit_id": "ru_recon_squad",
+   "data_id": "RU_RECON_SQUAD",
+   "name_zh": "侦察班",
+   "status": "vanilla_existing_overridden",
+   "cost_lp": 30,
+   "role": "前出侦察/目标指示",
+   "base_concealment": 62.0,
+   "spotting_rating": 56.0,
+   "laser_designation": {
+    "enabled": true,
+    "tier": "standard",
+    "range_hexes": 120,
+    "max_targets": 1,
+    "duration_turns_delta": 1,
+    "note": "主力前出照射：120 格，单目标，入射窗口比狙击组更宽。"
+   },
+   "portrait": "assets/portraits/ru_recon_squad.png",
+   "desc_short": "Four-man recon team with a laser designator for Krasnopol and Kitolov; finds the target and keeps the spot while the battery answers.",
+   "desc_short_zh": "四人侦察组，带激光指示器，为红土地/基托洛夫制导炮弹持续照射；发现目标后为炮兵保持引导。"
+  },
+  {
+   "unit_id": "ru_command_squad",
+   "data_id": "RU_COMMAND_SQUAD",
+   "name_zh": "指挥指示组",
+   "status": "dlc_new_unit",
+   "cost_lp": 35,
+   "role": "远端照射/指挥协同",
+   "base_concealment": 65.0,
+   "spotting_rating": 58.0,
+   "laser_designation": {
+    "enabled": true,
+    "tier": "advanced",
+    "range_hexes": 120,
+    "max_targets": 2,
+    "duration_turns_delta": 2,
+    "note": "精确打击链最远一环：120 格，可同时照顾两个目标，窗口最长。"
+   },
+   "portrait": "assets/portraits/ru_command_squad.png",
+   "desc_short": "Six-man forward air controller and designator team from the brigade signals service; calls precision fires and survives by not being seen.",
+   "desc_short_zh": "旅指挥部直属六人目标指示组，负责呼叫精确火力；靠不被发现活下来。"
+  }
+ ]
+}
