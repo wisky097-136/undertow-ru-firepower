@@ -1,470 +1,470 @@
 {
-  "_comment": "undertow_ru_firepower v0.2 encyclopedia overlay (26 off-map support + 3 elite infantry = 29 entries). All keys match engine data_id exactly.",
-  "entries": {
-    "molniya_2": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/molniya_2.png",
-        "caption": "Molniya-2 FPV",
-        "caption_zh": "闪电-2 廉价固定翼 FPV",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Molniya-2 FPV — reference photograph"
-      },
-      "description": "Low-cost, catapult-launched fixed-wing FPV munition built for harassment and attrition strikes against soft-skinned vehicles, exposed crews, and field logistics. Its modest warhead can crack hull roofs, though ERA and composite arrays blunt it, and its commercial-grade control link degrades rapidly under electronic jamming or small-arms fire.",
-      "description_zh": "低成本固定翼 FPV 巡飞弹药，主要用于袭扰轻装甲车辆、暴露人员及野战后勤节点。装药规模有限，可击穿车体顶甲，但反应装甲与复合装甲会削弱效果；数据链抗干扰能力较弱，抵近时易受电子压制和轻武器拦截。",
-      "page": "",
-      "id": "molniya_2"
-    },
-    "supercam_s350": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/supercam_s350.png",
-        "caption": "Supercam S350 Recon UAV",
-        "caption_zh": "Supercam S350 侦察无人机",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Supercam S350 Recon UAV — reference photograph"
-      },
-      "description": "Battery-powered fixed-wing reconnaissance UAV optimized for quiet day-and-night tactical surveillance and baseline artillery spotting. Its electro-optical payload maintains steady observation at moderate range with low acoustic cues, though sensor reach and laser-designation endurance remain modest compared with larger operational platforms.",
-      "description_zh": "电动固定翼战术侦察无人机，以低声学特征执行昼夜监视与基础炮兵校射任务。光电载荷在中近距离内画面稳定，适合承担前沿持续巡逻，但侦察半径与激光照射持续时间均低于大型察打平台。",
-      "page": "",
-      "id": "supercam_s350"
-    },
-    "ru_2s41_drok": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/2s41_drok.png",
-        "caption": "2S41 Drok 82mm",
-        "caption_zh": "2S41 德洛克自行迫击炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "2S41 Drok 82mm — reference photograph"
-      },
-      "description": "Wheeled 82 mm self-propelled mortar battery mounted on an armored utility chassis for rapid shoot-and-scoot support. Carrying high-explosive rounds and standard cold-smoke shells, it screens advancing infantry and suppresses exposed positions quickly, though its light caliber cannot defeat vehicle armor.",
-      "description_zh": "82 毫米轮式自行迫击炮营，依托装甲越野底盘实现快速进出阵地。配发高爆弹与普通冷烟幕弹，适合伴随步兵提供近距压制与光学遮蔽，但口径较小，无法击穿装甲目标。",
-      "page": "",
-      "id": "ru_2s41_drok"
-    },
-    "italmas_54": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/italmas_54.png",
-        "caption": "Italmas (Izdeliye-54)",
-        "caption_zh": "伊塔尔马斯 (Izdeliye-54)",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Italmas (Izdeliye-54) — reference photograph"
-      },
-      "description": "Piston-powered delta-wing loitering munition offering extended endurance for depth interdiction against static firing positions, supply depots, and unarmored convoys. Acoustic signature and modest terminal speed make it vulnerable to point air defences when operating inside contested airspace without suppression support.",
-      "description_zh": "活塞动力三角翼远程巡飞弹，留空时间长，适用于纵深打击固定炮阵地、补给点与无装甲车队。螺旋桨声学特征明显且末端速度有限，在缺乏防空压制时容易被近程防空系统拦截。",
-      "page": "",
-      "id": "italmas_54"
-    },
-    "kub_2e": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/kub_2e.png",
-        "caption": "Kub-2E Loitering Munition",
-        "caption_zh": "立方体-2E (Kub-2E)",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Kub-2E Loitering Munition — reference photograph"
-      },
-      "description": "Compact electric loitering munition engineered for rapid platoon-level employment against light armor, crew-served weapons, and forward observation posts. Its quiet airframe complicates early acoustic warning, though limited warhead mass restricts effectiveness against frontal composite armor and reinforced bunkers.",
-      "description_zh": "小型电动巡飞弹，适合营连级快速放飞，用于清除轻型装甲、重武器火力点及前沿观察哨。飞行噪声较低，有助于缩短敌方预警窗口，但战斗部威力有限，面对复合前甲和加固工事时效果受限。",
-      "page": "",
-      "id": "kub_2e"
-    },
-    "lancet_3m": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/lancet_3m.png",
-        "caption": "Lancet-3 (Izdeliye-52)",
-        "caption_zh": "柳叶刀-3M (Izdeliye-52)",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Lancet-3 (Izdeliye-52) — reference photograph"
-      },
-      "description": "Twin-cruciform-wing loitering munition guided via relay-supported electro-optical link for precision top-down strikes on towed artillery, radars, and armored vehicles caught in open ground. It relies on an accompanying reconnaissance UAV for extended-range control and loses lock if thermal smoke obscures the target during the terminal dive.",
-      "description_zh": "双 X 型气动布局巡飞弹，依托中继光电链路实施末端俯冲攻击，专用于点杀牵引火炮、雷达及开阔地装甲目标。远距引导依赖伴随侦察无人机中继，末端若遭多光谱烟幕遮蔽则易丢失目标。",
-      "page": "",
-      "id": "lancet_3m"
-    },
-    "ru_2s40_floks": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/2s40_floks.png",
-        "caption": "2S40 Floks 120mm",
-        "caption_zh": "2S40 弗洛克斯迫榴炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "2S40 Floks 120mm — reference photograph"
-      },
-      "description": "Truck-mounted 120 mm gun-mortar battery balancing indirect plunging fire with rapid road redeployment. In addition to standard HE and smoke, it fires Kitolov-2 laser-guided shells and carries a scarce reserve of multispectral smoke to disrupt enemy thermal observation.",
-      "description_zh": "120 毫米轮式自行迫榴炮营，兼顾高仰角曲射压制与公路快速转移能力。除常规高爆与普通烟幕外，可配发基托洛夫-2 激光制导炮弹及少量多光谱烟幕弹，用于掩护机动并阻断敌热成像观瞄。",
-      "page": "",
-      "id": "ru_2s40_floks"
-    },
-    "orlan_30_dlc": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/orlan_30_dlc.png",
-        "caption": "Orlan-30 Recon UAV (DLC)",
-        "caption_zh": "海雕-30 (Orlan-30)",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Orlan-30 Recon UAV (DLC) — reference photograph"
-      },
-      "description": "Extended-range reconnaissance and target-designation derivative of the Orlan family equipped with a dedicated laser designator for Krasnopol and Kitolov guided shells. Its high endurance lets artillery batteries hold persistent overwatch, but dense foliage, low cloud ceilings, or multispectral smoke can break the laser beam.",
-      "description_zh": "海雕系列远程激光照射改进型，搭载专用目标指示器，可为红土地与基托洛夫制导炮弹提供稳定引导。长航时便于炮兵群维持持续监视，但茂密林冠、低云或多光谱烟幕均会中断激光照射链。",
-      "page": "",
-      "id": "orlan_30_dlc"
-    },
-    "ru_2s42_lotos": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/2s42_lotos.png",
-        "caption": "2S42 Lotos 120mm",
-        "caption_zh": "2S42 莲花空降迫榴炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "2S42 Lotos 120mm — reference photograph"
-      },
-      "description": "Tracked amphibious 120 mm gun-mortar battery tailored for airborne and rough-terrain formations. It pairs cross-country mobility along forest tracks with Kitolov-2 precision rounds and limited multispectral smoke, trading thin chassis armor and shorter reach for agile close support.",
-      "description_zh": "120 毫米履带式空降迫榴炮营，面向复杂地形与快速反应部队优化。越野通过性优于轮式火炮，支持发射基托洛夫-2 精确弹药与有限多光谱烟幕，但车体装甲薄弱、射程不及重型身管火炮。",
-      "page": "",
-      "id": "ru_2s42_lotos"
-    },
-    "forpost_ru": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/forpost_ru.png",
-        "caption": "Forpost-RU Recon/Strike UAV",
-        "caption_zh": "前哨-RU 察打一体无人机",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Forpost-RU Recon/Strike UAV — reference photograph"
-      },
-      "description": "Medium-altitude piston-driven UAV combining wide-area electro-optical and thermal reconnaissance with multi-target laser designation. Designed to link brigade sensors with tube artillery and glide-bomb strikes, its larger airframe presents a more distinct radar and infrared signature to medium-range air defences.",
-      "description_zh": "中空长航时活塞动力无人机，集广域光电/热成像侦察与多目标激光指示于一体，承担旅级火力链中枢角色。机体尺寸明显大于轻型侦察机，在中程防空系统雷达与红外探测下暴露概率随之上升。",
-      "page": "",
-      "id": "forpost_ru"
-    },
-    "ru_2s43_malva": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/2s43_malva.png",
-        "caption": "2S43 Malva 152mm",
-        "caption_zh": "2S43 锦葵轮式自行火炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "2S43 Malva 152mm — reference photograph"
-      },
-      "description": "152 mm wheeled howitzer battery configured for rapid highway repositioning between firing points to evade counter-battery radar. It delivers standard HE, cluster munitions, Krasnopol-M2 laser-guided shells, and scarce multispectral smoke, though its open mounting leaves crews exposed if caught before displaced.",
-      "description_zh": "152 毫米轮式自行榴弹炮营，强调依托公路网高频转移以规避反炮兵雷达锁定。弹药覆盖高爆、子母弹、红土地-M2 激光制导炮弹及少量多光谱烟幕，但敞开式炮位在未撤离时防护薄弱。",
-      "page": "",
-      "id": "ru_2s43_malva"
-    },
-    "ru_tos_2": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/tos_2_tosochka.png",
-        "caption": "TOS-2 Tosochka",
-        "caption_zh": "TOS-2 托索奇卡轮式温压炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "TOS-2 Tosochka — reference photograph"
-      },
-      "description": "Wheeled heavy thermobaric rocket battery engineered to clear entrenched infantry, tree lines, and fortified basements with sustained blast overpressure and lingering dust clouds. Its relatively short range forces forward deployment, exposing lightly armored launcher trucks to counter-battery and FPV strikes.",
-      "description_zh": "轮式重型温压火箭炮营，利用持续超压与滞留扬尘清理战壕、林缘及加固地下工事内步兵。射程偏近导致发射车须靠前展开，轻装甲底盘在反炮兵与巡飞弹威胁下生存压力较大。",
-      "page": "",
-      "id": "ru_tos_2"
-    },
-    "ru_2s44_giatsint_k": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/2s44_giatsint_k.png",
-        "caption": "2S44 Giatsint-K 152mm",
-        "caption_zh": "2S44 风信子-K 自行火炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "2S44 Giatsint-K 152mm — reference photograph"
-      },
-      "description": "Long-barreled 152 mm wheeled gun battery built for deep counter-battery fire and extended-range interdiction. It supports HE, cluster, Krasnopol-M2 precision shells, and limited multispectral smoke screens, offsetting slower cyclic rate and light protection with stand-off reach.",
-      "description_zh": "长身管 152 毫米轮式加农炮营，侧重纵深压制与远程反炮兵交战。配备高爆、子母弹、红土地-M2 精确制导炮弹及有限多光谱烟幕，以射程优势弥补射速较慢和车体防护偏薄的不足。",
-      "page": "",
-      "id": "ru_2s44_giatsint_k"
-    },
-    "su_34m_umpk": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/su_34m_umpk.png",
-        "caption": "Su-34M Fullback (UMPK)",
-        "caption_zh": "Su-34M（UMPK/UMPB 滑翔炸弹）",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Su-34M Fullback (UMPK) — reference photograph"
-      },
-      "description": "Upgraded tactical strike aircraft flying stand-off missions with wing-kit guided FAB-500 UMPK glide bombs and optional Kh-31P anti-radiation missiles. High-altitude release keeps the airframe clear of most short-range SAMs, though satellite-guided bombs remain fixed-coordinate weapons best suited to static targets.",
-      "description_zh": "现代化前线轰炸机编队，主要挂载 FAB-500 UMPK 滑翔套件炸弹执行防区外打击，亦可选配 Kh-31P 反辐射导弹。中高空投放有助于避开多数近程防空火力，但卫星制导炸弹锁定固定坐标，更适合打击静止目标与工事。",
-      "page": "",
-      "id": "su_34m_umpk"
-    },
-    "pantsir_sm": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/pantsir_sm.png",
-        "caption": "Pantsir-SM",
-        "caption_zh": "铠甲-SM (Pantsir-SM)",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Pantsir-SM — reference photograph"
-      },
-      "description": "Modernized short-to-medium-range gun-missile air-defence battery offering area protection against low-flying aircraft, cruise missiles, and loitering munitions. Improved search radar extends engagement envelopes over key maneuver assets, though saturation salvos and anti-radiation missiles can force it to displace.",
-      "description_zh": "改进型中近程弹炮合一防空系统，为机动部队与关键阵地提供区域防空屏障，有效拦截低空战机、巡航导弹及巡飞弹。搜索雷达性能提升扩大了有效拦截范围，但在饱和齐射与反辐射打击下仍需适时机动转移。",
-      "page": "",
-      "id": "pantsir_sm"
-    },
-    "izdeliye_53": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/izdeliye_53.png",
-        "caption": "Izdeliye-53 Folding-Wing Lancet",
-        "caption_zh": "产品-53 折叠翼巡飞弹",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Izdeliye-53 Folding-Wing Lancet — reference photograph"
-      },
-      "description": "Tube-launched folding-wing evolution of the Lancet family designed for rapid salvo deployment from mobile carriers. Higher unit cost reflects automated launch integration and improved terminal targeting against dispersed artillery batteries, while leaving it susceptible to active counter-UAS fire and thick electronic warfare screens.",
-      "description_zh": "柳叶刀系列折叠翼管射改进型，可由机动发射架实施多发齐射，压缩从发现到命中的反应时间。单弹成本较高，更适合集中打击分散部署的炮兵与防空节点，但仍受反无人机火力及强电磁干扰制约。",
-      "page": "",
-      "id": "izdeliye_53"
-    },
-    "ru_tos_3": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/tos_3_drakon.png",
-        "caption": "TOS-3 Drakon",
-        "caption_zh": "TOS-3 龙式履带温压炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "TOS-3 Drakon — reference photograph"
-      },
-      "description": "Tracked heavy thermobaric launcher battery derived from a tank hull for improved survivability closer to the forward edge. Its concentrated salvos devastate dense infantry positions and raise dense screening dust, at the cost of slow road movement, short range, and lengthy reload cycles.",
-      "description_zh": "履带式重型温压火箭炮营，依托坦克底盘强化接近前沿时的生存能力。密集齐射可有效压制坚固工事与聚集步兵并形成滞留扬尘，但机动速度慢、射程短且再装填耗时较长。",
-      "page": "",
-      "id": "ru_tos_3"
-    },
-    "orion_ucav": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/orion_ucav.png",
-        "caption": "Orion (Inokhodets) UCAV",
-        "caption_zh": "猎户座 (Orion / Inokhodets)",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Orion (Inokhodets) UCAV — reference photograph"
-      },
-      "description": "Operational-tier unmanned combat aerial vehicle capable of persistent all-weather ISR, dual-target laser designation, and precision light-munition strikes. While it extends sensor-to-shooter reach across the entire battle area, its slow cruise profile requires standoff routing outside surviving enemy SAM engagement zones.",
-      "description_zh": "战役战术级察打一体无人机，具备全天候持续侦察、双目标激光指示及轻型精确弹药打击能力。可显著拉长侦打链路，但巡航速度较慢，在敌方防空网尚存时须沿防区外航线活动。",
-      "page": "",
-      "id": "orion_ucav"
-    },
-    "mi_28nm": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/mi_28nm.png",
-        "caption": "Mi-28NM Night Hunter",
-        "caption_zh": "Mi-28NM 夜间猎手",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Mi-28NM Night Hunter — reference photograph"
-      },
-      "description": "Modernized single-rotor attack helicopter pair configured for sustained battle-position overwatch and beyond-line-of-sight anti-armor strikes. Each airframe flies a full magazine of eight Izdeliye-305 LMUR electro-optical missiles with no mixed 9K121 Vikhr rack, backed by the 30 mm cannon; the pair therefore brings sixteen standoff rounds. Hovering ambush tactics reduce radar exposure, though low-altitude MANPADS remain a constant threat.",
-      "description_zh": "改进型单旋翼武装直升机双机编队，具备长时间阵位待机与视距外反装甲能力。每架挂满八枚产品-305 LMUR 光电制导导弹、不再混挂9K121 涡流，辅以 30 毫米机炮，双机共十六枚防区外弹药；树梢高度伏击可降低被雷达发现概率，但仍需防备便携式防空导弹。",
-      "page": "",
-      "id": "mi_28nm"
-    },
-    "ru_2s35_koalitsiya": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/2s35_koalitsiya.png",
-        "caption": "2S35 Koalitsiya-SV 152mm",
-        "caption_zh": "2S35 联盟-SV 自行火炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "2S35 Koalitsiya-SV 152mm — reference photograph"
-      },
-      "description": "Heavy tracked 152 mm self-propelled howitzer battery featuring automated ammunition handling for rapid, sustained fire missions. Capable of firing HE, cluster rounds, Krasnopol-M2 guided shells, and scarce multispectral smoke, its high rate of fire draws immediate counter-battery priority once located.",
-      "description_zh": "重型履带式 152 毫米自行榴弹炮营，采用自动化装填以维持高射速与密集火力倾泻。适配高爆、子母弹、红土地-M2 激光制导炮弹及少量多光谱烟幕，但开火特征明显，暴露后易遭优先反击。",
-      "page": "",
-      "id": "ru_2s35_koalitsiya"
-    },
-    "ka_52m_305": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/ka_52m_305.png",
-        "caption": "Ka-52M Alligator (all-LMUR)",
-        "caption_zh": "Ka-52M 短吻鳄（全 LMUR）",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Ka-52M Alligator (all-LMUR) — reference photograph"
-      },
-      "description": "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe and no Vikhr at all. The pack's heaviest helicopter punch, and the position it holds is the least forgiving one you can pick.",
-      "description_zh": "Ka-52M 的 LMUR 全挂载双机编队：每架挂满八枚产品-305、完全不挂 Vikhr，这是本包最重的直升机火力，所守阵位也是全场最难守的一个。与原版混挂型（2 枚 LMUR + 6 枚 Vikhr）一眼可辨。",
-      "page": "",
-      "id": "ka_52m_305",
-      "title": "Ka-52M Alligator (all-LMUR)"
-    },
-    "ru_tornado_s": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/tornado_s.png",
-        "caption": "Tornado-S 9M544",
-        "caption_zh": "旋风-S 300 毫米火箭炮营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Tornado-S 9M544 — reference photograph"
-      },
-      "description": "Long-range 300 mm multiple rocket launcher battery pairing wide-area HE salvos with satellite-corrected 9M544 guided rockets. Effective against staging areas, headquarters, and logistics hubs, its guided munitions lock onto fixed call-in coordinates rather than actively tracking moving armor.",
-      "description_zh": "300 毫米远程制导火箭炮营，兼顾广域高爆覆盖与 9M544 卫星修正火箭弹精确打击。适合摧毁集结区、指挥所及后勤节点，但制导火箭仅锁定呼叫坐标，无法持续跟踪高速机动装甲。",
-      "page": "",
-      "id": "ru_tornado_s"
-    },
-    "ru_iskander_m": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/iskander_m.png",
-        "caption": "9K720 Iskander-M",
-        "caption_zh": "伊斯坎德尔-M 导弹营",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "9K720 Iskander-M — reference photograph"
-      },
-      "description": "Operational-tactical quasi-ballistic missile battery armed with 9M723 missiles for concentrated strikes against high-value fixed installations, command bunkers, and air-defence sites. Relying on autonomous inertial and satellite guidance without mid-flight target updates, it carries very few rounds and demands a long turn cycle between launches.",
-      "description_zh": "战役战术准弹道导弹营，装备 9M723 导弹，专用于集中毁伤高价值固定设施、指挥掩体与防空阵地。依赖惯性与卫星复合制导，不具备飞行中追瞄移动目标的能力；备弹极少，两次发射间隔周期较长。",
-      "page": "",
-      "id": "ru_iskander_m"
-    },
-    "s70_okhotnik": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/s70_okhotnik.png",
-        "caption": "S-70 Okhotnik-B",
-        "caption_zh": "S-70 猎人无人低可探测僚机",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "S-70 Okhotnik-B — reference photograph"
-      },
-      "description": "Heavy unmanned low-observable wingman operated in pairs for high-risk air-to-air and strike sorties. Reduced radar and infrared signatures lower enemy hit probability and help secure first-shot opportunities, yet do not render the airframe invisible; it carries no anti-radiation ordnance and cannot lase for artillery.",
-      "description_zh": "重型无人低可探测僚机双机编队，用于执行高风险制空与对地打击任务。低可探测外形有助于降低被探测与命中概率并争取先手，但并非不可见；无反辐射挂载，亦不具备为炮兵提供激光照射的能力。",
-      "page": "",
-      "id": "s70_okhotnik"
-    },
-    "su57": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/su_57.png",
-        "caption": "Su-57 Felon",
-        "caption_zh": "Su-57 低可探测多用途战机",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Su-57 Felon — reference photograph"
-      },
-      "description": "Fifth-generation low-observable multirole fighter flight assigned to contested air superiority, deep strike, and SEAD roles. Low-observable shaping trims detection distance and supports early missile shots, though internal weapons bays cap total ordnance load and the aircraft cannot act as an artillery laser designator.",
-      "description_zh": "低可探测多用途战斗机双机编队，覆盖夺取制空权、纵深打击与压制敌方防空任务。低可探测设计可缩短敌方雷达发现距离并争取先手开火，并非雷达不可见；内埋弹舱限制了单架次载弹总量，且不能充当炮兵激光照射器。",
-      "page": "",
-      "id": "su57"
-    },
-    "su35sm": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/su_35sm.png",
-        "caption": "Su-35SM Flanker-E+",
-        "caption_zh": "Su-35SM 多用途战机",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Su-35SM Flanker-E+ — reference photograph"
-      },
-      "description": "Fourth-generation-plus heavy multirole fighter pair emphasizing kinematic energy, radar reach, and flexible external payloads across CAP, CAS, and SEAD missions. Lacking low-observable shaping, it presents a full radar and infrared signature when pushing into intact integrated air defences.",
-      "description_zh": "重型多用途战斗机双机编队，侧重超视距截击、高机动性及外挂灵活性，可执行制空、近距空中支援与反辐射任务。不具备低可探测外形，在完整雷达与红外特征暴露下强闯严密防空网时拦截风险显著上升。",
-      "page": "",
-      "id": "su35sm"
-    },
-    "RU_SNIPER_PAIR": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/ru_sniper_pair.png",
-        "caption": "Alpha Sniper Pair",
-        "caption_zh": "阿尔法特勤中心狙击组",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Alpha Sniper Pair — reference photograph"
-      },
-      "description": "Two-man special-operations sniper element pairing a precision rifleman with a thermally equipped spotter and compact laser designator. Designed to infiltrate quietly ahead of friendly armor, it prioritizes concealment and accurate short-range target designation while avoiding sustained close-quarters firefights.",
-      "description_zh": "双人特种狙击小组，由精确射手与配备热成像仪、便携式激光指示器的观察手组成。主打隐蔽前出与前沿观察，可为制导炮弹提供近距单目标激光指示；自卫火力单薄，一旦暴露须立即脱离近战。",
-      "page": "",
-      "id": "RU_SNIPER_PAIR"
-    },
-    "RU_RECON_SQUAD": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/ru_recon_squad.png",
-        "caption": "Guards Recon Squad",
-        "caption_zh": "第 45 近卫特种旅侦察组",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Guards Recon Squad — reference photograph"
-      },
-      "description": "Six-man brigade reconnaissance squad equipped with thermal optics, light support weapons, disposable anti-tank rockets, and a portable artillery laser designator. It serves as the primary forward eyes for mechanized battle groups, trading light armor protection for stealthy movement and continuous fire-correction links.",
-      "description_zh": "六人旅属特种侦察小组，配备热成像观瞄、班用轻重武器、一次性反坦克火箭及便携激光目标指示器。作为机械化战斗群的主力前沿耳目，负责在复杂地形中维持目标发现与激光照射引导，但难以承受正面重火力覆盖。",
-      "page": "",
-      "id": "RU_RECON_SQUAD"
-    },
-    "RU_COMMAND_SQUAD": {
-      "photo": {
-        "file": "user://mods/undertow_ru_firepower/assets/portraits/ru_command_squad.png",
-        "caption": "Vympel Designator Team",
-        "caption_zh": "信号旗特勤中心引导组",
-        "caption_pl": "",
-        "credit": "UNDERTOW DEMO russia pack",
-        "license": "used with permission",
-        "source": "reference screenshot",
-        "title": "Vympel Designator Team — reference photograph"
-      },
-      "description": "Forward air-ground liaison and artillery-designation team equipped with redundant radio communications, thermal sights, and a laser target designator. Built to coordinate Krasnopol and Kitolov precision strikes onto high-priority targets, it relies on escort units and concealment rather than organic firepower to survive.",
-      "description_zh": "前沿空地联络与炮兵引导小组，编配有备份电台、热成像观瞄及激光目标指示器。专责协同指挥链引导红土地、基托洛夫等制导炮弹精确打击重点目标，自身火力与防护有限，须依托隐蔽地形或友军掩护作业。",
-      "page": "",
-      "id": "RU_COMMAND_SQUAD"
-    }
+ "_comment": "undertow_ru_firepower v0.2 encyclopedia overlay (26 off-map support + 3 elite infantry = 29 entries). All keys match engine data_id exactly.",
+ "entries": {
+  "molniya_2": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/molniya_2.png",
+    "caption": "Molniya-2 FPV",
+    "caption_zh": "闪电-2 廉价固定翼 FPV",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Molniya-2 FPV"
+   },
+   "description": "Low-cost, catapult-launched fixed-wing FPV munition built for harassment and attrition strikes against soft-skinned vehicles, exposed crews, and field logistics. Its modest warhead can crack hull roofs, though ERA and composite arrays blunt it, and its commercial-grade control link degrades rapidly under electronic jamming or small-arms fire.",
+   "description_zh": "低成本固定翼 FPV 巡飞弹药，主要用于袭扰轻装甲车辆、暴露人员及野战后勤节点。装药规模有限，可击穿车体顶甲，但反应装甲与复合装甲会削弱效果；数据链抗干扰能力较弱，抵近时易受电子压制和轻武器拦截。",
+   "page": "",
+   "id": "molniya_2"
+  },
+  "supercam_s350": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/supercam_s350.png",
+    "caption": "Supercam S350 Recon UAV",
+    "caption_zh": "Supercam S350 侦察无人机",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Supercam S350 Recon UAV"
+   },
+   "description": "Battery-powered fixed-wing reconnaissance UAV optimized for quiet day-and-night tactical surveillance and baseline artillery spotting. Its electro-optical payload maintains steady observation at moderate range with low acoustic cues, though sensor reach and laser-designation endurance remain modest compared with larger operational platforms.",
+   "description_zh": "电动固定翼战术侦察无人机，以低声学特征执行昼夜监视与基础炮兵校射任务。光电载荷在中近距离内画面稳定，适合承担前沿持续巡逻，但侦察半径与激光照射持续时间均低于大型察打平台。",
+   "page": "",
+   "id": "supercam_s350"
+  },
+  "ru_2s41_drok": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/2s41_drok.png",
+    "caption": "2S41 Drok 82mm",
+    "caption_zh": "2S41 德洛克自行迫击炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "2S41 Drok 82mm"
+   },
+   "description": "Wheeled 82 mm self-propelled mortar battery mounted on an armored utility chassis for rapid shoot-and-scoot support. Carrying high-explosive rounds and standard cold-smoke shells, it screens advancing infantry and suppresses exposed positions quickly, though its light caliber cannot defeat vehicle armor.",
+   "description_zh": "82 毫米轮式自行迫击炮营，依托装甲越野底盘实现快速进出阵地。配发高爆弹与普通冷烟幕弹，适合伴随步兵提供近距压制与光学遮蔽，但口径较小，无法击穿装甲目标。",
+   "page": "",
+   "id": "ru_2s41_drok"
+  },
+  "italmas_54": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/italmas_54.png",
+    "caption": "Italmas (Izdeliye-54)",
+    "caption_zh": "伊塔尔马斯 (Izdeliye-54)",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Italmas (Izdeliye-54)"
+   },
+   "description": "Piston-powered delta-wing loitering munition offering extended endurance for depth interdiction against static firing positions, supply depots, and unarmored convoys. Acoustic signature and modest terminal speed make it vulnerable to point air defences when operating inside contested airspace without suppression support.",
+   "description_zh": "活塞动力三角翼远程巡飞弹，留空时间长，适用于纵深打击固定炮阵地、补给点与无装甲车队。螺旋桨声学特征明显且末端速度有限，在缺乏防空压制时容易被近程防空系统拦截。",
+   "page": "",
+   "id": "italmas_54"
+  },
+  "kub_2e": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/kub_2e.png",
+    "caption": "Kub-2E Loitering Munition",
+    "caption_zh": "立方体-2E (Kub-2E)",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Kub-2E Loitering Munition"
+   },
+   "description": "Compact electric loitering munition engineered for rapid platoon-level employment against light armor, crew-served weapons, and forward observation posts. Its quiet airframe complicates early acoustic warning, though limited warhead mass restricts effectiveness against frontal composite armor and reinforced bunkers.",
+   "description_zh": "小型电动巡飞弹，适合营连级快速放飞，用于清除轻型装甲、重武器火力点及前沿观察哨。飞行噪声较低，有助于缩短敌方预警窗口，但战斗部威力有限，面对复合前甲和加固工事时效果受限。",
+   "page": "",
+   "id": "kub_2e"
+  },
+  "lancet_3m": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/lancet_3m.png",
+    "caption": "Lancet-3 (Izdeliye-52)",
+    "caption_zh": "柳叶刀-3M (Izdeliye-52)",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Lancet-3 (Izdeliye-52)"
+   },
+   "description": "Twin-cruciform-wing loitering munition guided via relay-supported electro-optical link for precision top-down strikes on towed artillery, radars, and armored vehicles caught in open ground. It relies on an accompanying reconnaissance UAV for extended-range control and loses lock if thermal smoke obscures the target during the terminal dive.",
+   "description_zh": "双 X 型气动布局巡飞弹，依托中继光电链路实施末端俯冲攻击，专用于点杀牵引火炮、雷达及开阔地装甲目标。远距引导依赖伴随侦察无人机中继，末端若遭多光谱烟幕遮蔽则易丢失目标。",
+   "page": "",
+   "id": "lancet_3m"
+  },
+  "ru_2s40_floks": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/2s40_floks.png",
+    "caption": "2S40 Floks 120mm",
+    "caption_zh": "2S40 弗洛克斯迫榴炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "2S40 Floks 120mm"
+   },
+   "description": "Truck-mounted 120 mm gun-mortar battery balancing indirect plunging fire with rapid road redeployment. In addition to standard HE and smoke, it fires Kitolov-2 laser-guided shells and carries a scarce reserve of multispectral smoke to disrupt enemy thermal observation.",
+   "description_zh": "120 毫米轮式自行迫榴炮营，兼顾高仰角曲射压制与公路快速转移能力。除常规高爆与普通烟幕外，可配发基托洛夫-2 激光制导炮弹及少量多光谱烟幕弹，用于掩护机动并阻断敌热成像观瞄。",
+   "page": "",
+   "id": "ru_2s40_floks"
+  },
+  "orlan_30_dlc": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/orlan_30_dlc.png",
+    "caption": "Orlan-30 Recon UAV (DLC)",
+    "caption_zh": "海雕-30 (Orlan-30)",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Orlan-30 Recon UAV (DLC)"
+   },
+   "description": "Extended-range reconnaissance and target-designation derivative of the Orlan family equipped with a dedicated laser designator for Krasnopol and Kitolov guided shells. Its high endurance lets artillery batteries hold persistent overwatch, but dense foliage, low cloud ceilings, or multispectral smoke can break the laser beam.",
+   "description_zh": "海雕系列远程激光照射改进型，搭载专用目标指示器，可为红土地与基托洛夫制导炮弹提供稳定引导。长航时便于炮兵群维持持续监视，但茂密林冠、低云或多光谱烟幕均会中断激光照射链。",
+   "page": "",
+   "id": "orlan_30_dlc"
+  },
+  "ru_2s42_lotos": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/2s42_lotos.png",
+    "caption": "2S42 Lotos 120mm",
+    "caption_zh": "2S42 莲花空降迫榴炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "2S42 Lotos 120mm"
+   },
+   "description": "Tracked amphibious 120 mm gun-mortar battery tailored for airborne and rough-terrain formations. It pairs cross-country mobility along forest tracks with Kitolov-2 precision rounds and limited multispectral smoke, trading thin chassis armor and shorter reach for agile close support.",
+   "description_zh": "120 毫米履带式空降迫榴炮营，面向复杂地形与快速反应部队优化。越野通过性优于轮式火炮，支持发射基托洛夫-2 精确弹药与有限多光谱烟幕，但车体装甲薄弱、射程不及重型身管火炮。",
+   "page": "",
+   "id": "ru_2s42_lotos"
+  },
+  "forpost_ru": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/forpost_ru.png",
+    "caption": "Forpost-RU Recon/Strike UAV",
+    "caption_zh": "前哨-RU 察打一体无人机",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Forpost-RU Recon/Strike UAV"
+   },
+   "description": "Medium-altitude piston-driven UAV combining wide-area electro-optical and thermal reconnaissance with multi-target laser designation. Designed to link brigade sensors with tube artillery and glide-bomb strikes, its larger airframe presents a more distinct radar and infrared signature to medium-range air defences.",
+   "description_zh": "中空长航时活塞动力无人机，集广域光电/热成像侦察与多目标激光指示于一体，承担旅级火力链中枢角色。机体尺寸明显大于轻型侦察机，在中程防空系统雷达与红外探测下暴露概率随之上升。",
+   "page": "",
+   "id": "forpost_ru"
+  },
+  "ru_2s43_malva": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/2s43_malva.png",
+    "caption": "2S43 Malva 152mm",
+    "caption_zh": "2S43 锦葵轮式自行火炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "2S43 Malva 152mm"
+   },
+   "description": "152 mm wheeled howitzer battery configured for rapid highway repositioning between firing points to evade counter-battery radar. It delivers standard HE, cluster munitions, Krasnopol-M2 laser-guided shells, and scarce multispectral smoke, though its open mounting leaves crews exposed if caught before displaced.",
+   "description_zh": "152 毫米轮式自行榴弹炮营，强调依托公路网高频转移以规避反炮兵雷达锁定。弹药覆盖高爆、子母弹、红土地-M2 激光制导炮弹及少量多光谱烟幕，但敞开式炮位在未撤离时防护薄弱。",
+   "page": "",
+   "id": "ru_2s43_malva"
+  },
+  "ru_tos_2": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/tos_2_tosochka.png",
+    "caption": "TOS-2 Tosochka",
+    "caption_zh": "TOS-2 托索奇卡轮式温压炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "TOS-2 Tosochka"
+   },
+   "description": "Wheeled heavy thermobaric rocket battery engineered to clear entrenched infantry, tree lines, and fortified basements with sustained blast overpressure and lingering dust clouds. Its relatively short range forces forward deployment, exposing lightly armored launcher trucks to counter-battery and FPV strikes.",
+   "description_zh": "轮式重型温压火箭炮营，利用持续超压与滞留扬尘清理战壕、林缘及加固地下工事内步兵。射程偏近导致发射车须靠前展开，轻装甲底盘在反炮兵与巡飞弹威胁下生存压力较大。",
+   "page": "",
+   "id": "ru_tos_2"
+  },
+  "ru_2s44_giatsint_k": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/2s44_giatsint_k.png",
+    "caption": "2S44 Giatsint-K 152mm",
+    "caption_zh": "2S44 风信子-K 自行火炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "2S44 Giatsint-K 152mm"
+   },
+   "description": "Long-barreled 152 mm wheeled gun battery built for deep counter-battery fire and extended-range interdiction. It supports HE, cluster, Krasnopol-M2 precision shells, and limited multispectral smoke screens, offsetting slower cyclic rate and light protection with stand-off reach.",
+   "description_zh": "长身管 152 毫米轮式加农炮营，侧重纵深压制与远程反炮兵交战。配备高爆、子母弹、红土地-M2 精确制导炮弹及有限多光谱烟幕，以射程优势弥补射速较慢和车体防护偏薄的不足。",
+   "page": "",
+   "id": "ru_2s44_giatsint_k"
+  },
+  "su_34m_umpk": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/su_34m_umpk.png",
+    "caption": "Su-34M Fullback (UMPK)",
+    "caption_zh": "Su-34M（UMPK/UMPB 滑翔炸弹）",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Su-34M Fullback (UMPK)"
+   },
+   "description": "Upgraded tactical strike aircraft flying stand-off missions with wing-kit guided FAB-500 UMPK glide bombs and optional Kh-31P anti-radiation missiles. High-altitude release keeps the airframe clear of most short-range SAMs, though satellite-guided bombs remain fixed-coordinate weapons best suited to static targets.",
+   "description_zh": "现代化前线轰炸机编队，主要挂载 FAB-500 UMPK 滑翔套件炸弹执行防区外打击，亦可选配 Kh-31P 反辐射导弹。中高空投放有助于避开多数近程防空火力，但卫星制导炸弹锁定固定坐标，更适合打击静止目标与工事。",
+   "page": "",
+   "id": "su_34m_umpk"
+  },
+  "pantsir_sm": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/pantsir_sm.png",
+    "caption": "Pantsir-SM",
+    "caption_zh": "铠甲-SM (Pantsir-SM)",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Pantsir-SM"
+   },
+   "description": "Modernized short-to-medium-range gun-missile air-defence battery offering area protection against low-flying aircraft, cruise missiles, and loitering munitions. Improved search radar extends engagement envelopes over key maneuver assets, though saturation salvos and anti-radiation missiles can force it to displace.",
+   "description_zh": "改进型中近程弹炮合一防空系统，为机动部队与关键阵地提供区域防空屏障，有效拦截低空战机、巡航导弹及巡飞弹。搜索雷达性能提升扩大了有效拦截范围，但在饱和齐射与反辐射打击下仍需适时机动转移。",
+   "page": "",
+   "id": "pantsir_sm"
+  },
+  "izdeliye_53": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/izdeliye_53.png",
+    "caption": "Izdeliye-53 Folding-Wing Lancet",
+    "caption_zh": "产品-53 折叠翼巡飞弹",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Izdeliye-53 Folding-Wing Lancet"
+   },
+   "description": "Tube-launched folding-wing evolution of the Lancet family designed for rapid salvo deployment from mobile carriers. Higher unit cost reflects automated launch integration and improved terminal targeting against dispersed artillery batteries, while leaving it susceptible to active counter-UAS fire and thick electronic warfare screens.",
+   "description_zh": "柳叶刀系列折叠翼管射改进型，可由机动发射架实施多发齐射，压缩从发现到命中的反应时间。单弹成本较高，更适合集中打击分散部署的炮兵与防空节点，但仍受反无人机火力及强电磁干扰制约。",
+   "page": "",
+   "id": "izdeliye_53"
+  },
+  "ru_tos_3": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/tos_3_drakon.png",
+    "caption": "TOS-3 Drakon",
+    "caption_zh": "TOS-3 龙式履带温压炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "TOS-3 Drakon"
+   },
+   "description": "Tracked heavy thermobaric launcher battery derived from a tank hull for improved survivability closer to the forward edge. Its concentrated salvos devastate dense infantry positions and raise dense screening dust, at the cost of slow road movement, short range, and lengthy reload cycles.",
+   "description_zh": "履带式重型温压火箭炮营，依托坦克底盘强化接近前沿时的生存能力。密集齐射可有效压制坚固工事与聚集步兵并形成滞留扬尘，但机动速度慢、射程短且再装填耗时较长。",
+   "page": "",
+   "id": "ru_tos_3"
+  },
+  "orion_ucav": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/orion_ucav.png",
+    "caption": "Orion (Inokhodets) UCAV",
+    "caption_zh": "猎户座 (Orion / Inokhodets)",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Orion (Inokhodets) UCAV"
+   },
+   "description": "Operational-tier unmanned combat aerial vehicle capable of persistent all-weather ISR, dual-target laser designation, and precision light-munition strikes. While it extends sensor-to-shooter reach across the entire battle area, its slow cruise profile requires standoff routing outside surviving enemy SAM engagement zones.",
+   "description_zh": "战役战术级察打一体无人机，具备全天候持续侦察、双目标激光指示及轻型精确弹药打击能力。可显著拉长侦打链路，但巡航速度较慢，在敌方防空网尚存时须沿防区外航线活动。",
+   "page": "",
+   "id": "orion_ucav"
+  },
+  "mi_28nm": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/mi_28nm.png",
+    "caption": "Mi-28NM Night Hunter",
+    "caption_zh": "Mi-28NM 夜间猎手",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Mi-28NM Night Hunter"
+   },
+   "description": "Modernized single-rotor attack helicopter pair configured for sustained battle-position overwatch and beyond-line-of-sight anti-armor strikes. Each airframe flies a full magazine of eight Izdeliye-305 LMUR electro-optical missiles with no mixed 9K121 Vikhr rack, backed by the 30 mm cannon; the pair therefore brings sixteen standoff rounds. Hovering ambush tactics reduce radar exposure, though low-altitude MANPADS remain a constant threat.",
+   "description_zh": "改进型单旋翼武装直升机双机编队，具备长时间阵位待机与视距外反装甲能力。每架挂满八枚产品-305 LMUR 光电制导导弹、不再混挂9K121 涡流，辅以 30 毫米机炮，双机共十六枚防区外弹药；树梢高度伏击可降低被雷达发现概率，但仍需防备便携式防空导弹。",
+   "page": "",
+   "id": "mi_28nm"
+  },
+  "ru_2s35_koalitsiya": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/2s35_koalitsiya.png",
+    "caption": "2S35 Koalitsiya-SV 152mm",
+    "caption_zh": "2S35 联盟-SV 自行火炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "2S35 Koalitsiya-SV 152mm"
+   },
+   "description": "Heavy tracked 152 mm self-propelled howitzer battery featuring automated ammunition handling for rapid, sustained fire missions. Capable of firing HE, cluster rounds, Krasnopol-M2 guided shells, and scarce multispectral smoke, its high rate of fire draws immediate counter-battery priority once located.",
+   "description_zh": "重型履带式 152 毫米自行榴弹炮营，采用自动化装填以维持高射速与密集火力倾泻。适配高爆、子母弹、红土地-M2 激光制导炮弹及少量多光谱烟幕，但开火特征明显，暴露后易遭优先反击。",
+   "page": "",
+   "id": "ru_2s35_koalitsiya"
+  },
+  "ka_52m_305": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/ka_52m_305.png",
+    "caption": "Ka-52M Alligator (all-LMUR)",
+    "caption_zh": "Ka-52M 短吻鳄（全 LMUR）",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Ka-52M Alligator (all-LMUR)"
+   },
+   "description": "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe and no Vikhr at all. The pack's heaviest helicopter punch, and the position it holds is the least forgiving one you can pick.",
+   "description_zh": "Ka-52M 的 LMUR 全挂载双机编队：每架挂满八枚产品-305、完全不挂 Vikhr，这是本包最重的直升机火力，所守阵位也是全场最难守的一个。与原版混挂型（2 枚 LMUR + 6 枚 Vikhr）一眼可辨。",
+   "page": "",
+   "id": "ka_52m_305",
+   "title": "Ka-52M Alligator (all-LMUR)"
+  },
+  "ru_tornado_s": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/tornado_s.png",
+    "caption": "Tornado-S 9M544",
+    "caption_zh": "龙卷风-S 300 毫米火箭炮营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Tornado-S 9M544"
+   },
+   "description": "Long-range 300 mm multiple rocket launcher battery pairing wide-area HE salvos with satellite-corrected 9M544 guided rockets. Effective against staging areas, headquarters, and logistics hubs, its guided munitions lock onto fixed call-in coordinates rather than actively tracking moving armor. Its Tornado-S upgrade also fires the 9M55K1 cluster rocket, whose five SPBE-D submunitions search the impact area for armour on their own and drive an EFP into the vehicle roof.",
+   "description_zh": "300 毫米远程制导火箭炮营，兼顾广域高爆覆盖与 9M544 卫星修正火箭弹精确打击。适合摧毁集结区、指挥所及后勤节点，但制导火箭仅锁定呼叫坐标，无法持续跟踪高速机动装甲。龙卷风-S 升级后还可发射 9M55K1 集束末敏火箭弹：5 枚 SPBE-D 子弹自行搜索落区装甲目标，向车顶打击成型装药。",
+   "page": "",
+   "id": "ru_tornado_s"
+  },
+  "ru_iskander_m": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/iskander_m.png",
+    "caption": "9K720 Iskander-M",
+    "caption_zh": "伊斯坎德尔-M 导弹营",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "9K720 Iskander-M"
+   },
+   "description": "Operational-tactical quasi-ballistic missile battery armed with 9M723 missiles for concentrated strikes against high-value fixed installations, command bunkers, and air-defence sites. Relying on autonomous inertial and satellite guidance without mid-flight target updates, it carries very few rounds and demands a long turn cycle between launches.",
+   "description_zh": "战役战术准弹道导弹营，装备 9M723 导弹，专用于集中毁伤高价值固定设施、指挥掩体与防空阵地。依赖惯性与卫星复合制导，不具备飞行中追瞄移动目标的能力；备弹极少，两次发射间隔周期较长。",
+   "page": "",
+   "id": "ru_iskander_m"
+  },
+  "s70_okhotnik": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/s70_okhotnik.png",
+    "caption": "S-70 Okhotnik-B",
+    "caption_zh": "S-70 猎人无人低可探测僚机",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "S-70 Okhotnik-B"
+   },
+   "description": "Heavy unmanned low-observable wingman operated in pairs for high-risk air-to-air and strike sorties. Reduced radar and infrared signatures lower enemy hit probability and help secure first-shot opportunities, yet do not render the airframe invisible; it carries no anti-radiation ordnance and cannot lase for artillery.",
+   "description_zh": "重型无人低可探测僚机双机编队，用于执行高风险制空与对地打击任务。低可探测外形有助于降低被探测与命中概率并争取先手，但并非不可见；无反辐射挂载，亦不具备为炮兵提供激光照射的能力。",
+   "page": "",
+   "id": "s70_okhotnik"
+  },
+  "su57": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/su_57.png",
+    "caption": "Su-57 Felon",
+    "caption_zh": "Su-57 低可探测多用途战机",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Su-57 Felon"
+   },
+   "description": "Fifth-generation low-observable multirole fighter flight assigned to contested air superiority, deep strike, and SEAD roles. Low-observable shaping trims detection distance and supports early missile shots, though internal weapons bays cap total ordnance load and the aircraft cannot act as an artillery laser designator.",
+   "description_zh": "低可探测多用途战斗机双机编队，覆盖夺取制空权、纵深打击与压制敌方防空任务。低可探测设计可缩短敌方雷达发现距离并争取先手开火，并非雷达不可见；内埋弹舱限制了单架次载弹总量，且不能充当炮兵激光照射器。",
+   "page": "",
+   "id": "su57"
+  },
+  "su35sm": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/su_35sm.png",
+    "caption": "Su-35SM Flanker-E+",
+    "caption_zh": "Su-35SM 多用途战机",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Su-35SM Flanker-E+"
+   },
+   "description": "Fourth-generation-plus heavy multirole fighter pair emphasizing kinematic energy, radar reach, and flexible external payloads across CAP, CAS, and SEAD missions. Lacking low-observable shaping, it presents a full radar and infrared signature when pushing into intact integrated air defences. The SPBE-D loadout adds eight RBK-500 dispensers: one hundred and twenty sensor-fuzed submunitions that hunt vehicle roofs on their own.",
+   "description_zh": "重型多用途战斗机双机编队，侧重超视距截击、高机动性及外挂灵活性，可执行制空、近距空中支援与反辐射任务。不具备低可探测外形，在完整雷达与红外特征暴露下强闯严密防空网时拦截风险显著上升。另可挂 4 具 RBK-500 SPBE-D 集束弹箱，共 60 枚末端敏感子弹自行搜索车顶。",
+   "page": "",
+   "id": "su35sm"
+  },
+  "RU_SNIPER_PAIR": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/ru_sniper_pair.png",
+    "caption": "Alpha Sniper Pair",
+    "caption_zh": "阿尔法特勤中心狙击组",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Alpha Sniper Pair"
+   },
+   "description": "Two-man special-operations sniper element pairing a precision rifleman with a thermally equipped spotter and compact laser designator. Designed to infiltrate quietly ahead of friendly armor, it prioritizes concealment and accurate short-range target designation while avoiding sustained close-quarters firefights.",
+   "description_zh": "双人特种狙击小组，由精确射手与配备热成像仪、便携式激光指示器的观察手组成。主打隐蔽前出与前沿观察，可为制导炮弹提供近距单目标激光指示；自卫火力单薄，一旦暴露须立即脱离近战。",
+   "page": "",
+   "id": "RU_SNIPER_PAIR"
+  },
+  "RU_RECON_SQUAD": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/ru_recon_squad.png",
+    "caption": "Guards Recon Squad",
+    "caption_zh": "第 45 近卫特种旅侦察组",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Guards Recon Squad"
+   },
+   "description": "Six-man brigade reconnaissance squad equipped with thermal optics, light support weapons, disposable anti-tank rockets, and a portable artillery laser designator. It serves as the primary forward eyes for mechanized battle groups, trading light armor protection for stealthy movement and continuous fire-correction links.",
+   "description_zh": "六人旅属特种侦察小组，配备热成像观瞄、班用轻重武器、一次性反坦克火箭及便携激光目标指示器。作为机械化战斗群的主力前沿耳目，负责在复杂地形中维持目标发现与激光照射引导，但难以承受正面重火力覆盖。",
+   "page": "",
+   "id": "RU_RECON_SQUAD"
+  },
+  "RU_COMMAND_SQUAD": {
+   "photo": {
+    "file": "user://mods/undertow_ru_firepower/assets/portraits/ru_command_squad.png",
+    "caption": "Vympel Designator Team",
+    "caption_zh": "信号旗特勤中心引导组",
+    "caption_pl": "",
+    "credit": "UNDERTOW DEMO russia pack",
+    "license": "used with permission",
+    "source": "reference screenshot",
+    "title": "Vympel Designator Team"
+   },
+   "description": "Forward air-ground liaison and artillery-designation team equipped with redundant radio communications, thermal sights, and a laser target designator. Built to coordinate Krasnopol and Kitolov precision strikes onto high-priority targets, it relies on escort units and concealment rather than organic firepower to survive.",
+   "description_zh": "前沿空地联络与炮兵引导小组，编配有备份电台、热成像观瞄及激光目标指示器。专责协同指挥链引导红土地、基托洛夫等制导炮弹精确打击重点目标，自身火力与防护有限，须依托隐蔽地形或友军掩护作业。",
+   "page": "",
+   "id": "RU_COMMAND_SQUAD"
   }
+ }
 }
