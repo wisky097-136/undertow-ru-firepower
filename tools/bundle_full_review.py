@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """全量代码复审包（给 Gemini 独立像素级审核用）。
 
-产物：桌面上 firepower_v0.2_full_review_<ts>.zip，结构固定、UTF-8、纯文本为主：
+产物：桌面上 firepower_v{VER}_full_review_<ts>.zip，结构固定、UTF-8、纯文本为主：
 
     00_README_复审指南.md       —— 先读这个：范围、红线、如何自检、已知限制
     01_file_index.csv           —— 包内每个文件的行数/字节/哈希/用途
@@ -28,15 +28,19 @@ from datetime import datetime
 from pathlib import Path
 
 def _desktop() -> Path:
-    """真实桌面：OneDrive 重定向时 Path.home()/Desktop 不是可见桌面。"""
+    r"""可见桌面优先：用户桌面在 %USERPROFILE%\Desktop；OneDrive 仅作镜像。"""
     home = Path.home()
+    local = home / "Desktop"
+    if local.is_dir():
+        return local
     od = home / "OneDrive" / "Desktop"
-    return od if od.is_dir() else home / "Desktop"
+    return od if od.is_dir() else local
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "modpack" / "undertow_ru_firepower"
 DATA = PACK / "data"
 DOCS = ROOT / "docs"
+VER = json.loads((ROOT / "modpack" / "undertow_ru_firepower" / "mod.json").read_text(encoding="utf-8"))["version"]
 OUT = ROOT / "out" / "full_review"
 TS = datetime.now().strftime("%Y%m%d_%H%M")
 PY = sys.executable
@@ -46,7 +50,8 @@ VANILLA = Path(r"E:\SteamLibrary\steamapps\workshop\content\1286220\3834750007\s
 
 EXCERPTS = {
     "data/mod_content.gd": [(1, 240)],
-    "core/artillery_manager.gd": [(1060, 1120), (1200, 1260), (1440, 1520),
+    "core/artillery_manager.gd": [(1060, 1200), (1200, 1260), (1261, 1439),
+                                  (1440, 1520),
                                   (1900, 2060), (2100, 2140), (2200, 2260)],
     "ui/battle_group_creator.gd": [(900, 950), (955, 1120), (1670, 1700),
                                   (3630, 3680), (5980, 6090)],
@@ -255,7 +260,7 @@ readme = f"""# 全量代码复审包 — undertow_ru_firepower v0.2（demo）
 (OUT / "00_README_复审指南.md").write_text(readme, encoding="utf-8")
 
 # ---------------------------------------------------------------- 打 zip
-zip_path = _desktop() / f"firepower_v0.2_full_review_{TS}.zip"
+zip_path = _desktop() / f"firepower_v{VER}_full_review_{TS}.zip"
 with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
     for p in sorted(OUT.rglob("*")):
         if p.is_file():
@@ -265,3 +270,4 @@ print(f"zip  : {zip_path}  ({zip_path.stat().st_size:,} B)")
 print(f"files: {sum(1 for _ in OUT.rglob('*') if _.is_file())}")
 print(f"check: verify_exit={code1} leaks_exit={code2}")
 print(f"stage: {OUT}")
+
