@@ -6,7 +6,7 @@
 [CmdletBinding()]
 param(
     [string]$UserDataDir = '',
-    [string]$Version = '0.2.0',
+    [string]$Version = '',
     [switch]$Force,
     [switch]$DryRun,
     [switch]$NoLocale,
@@ -20,6 +20,19 @@ $script:ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $script:RootDir   = Split-Path -Parent $script:ScriptDir
 $script:PackSrc   = Join-Path $script:RootDir 'modpack\undertow_ru_firepower'
 $script:LogLines  = New-Object System.Collections.Generic.List[string]
+
+# 版本号以包里 mod.json 为准，避免安装器写死版本与数据脱节。
+if (-not $Version) {
+    $modJsonPath = Join-Path $script:PackSrc 'mod.json'
+    if (Test-Path -LiteralPath $modJsonPath) {
+        try {
+            $Version = [string]((Get-Content -LiteralPath $modJsonPath -Raw -Encoding UTF8 | ConvertFrom-Json).version)
+        } catch {
+            $Version = ''
+        }
+    }
+    if (-not $Version) { $Version = '0.2.5' }
+}
 
 function Write-Log {
     param([string]$Text, [string]$Level = 'INFO')
@@ -118,9 +131,9 @@ $modsRoot  = Join-Path $UserDataDir 'mods'
 $packDir   = Join-Path $modsRoot $script:PackId
 $backupDir = Join-Path $UserDataDir 'UndertowFirepowerBackup'
 $statePath = Join-Path $backupDir 'state.json'
-try { $Host.UI.RawUI.WindowTitle = '西线暗潮 · 俄军场外支援扩展 v0.2 —— 安装' } catch { }
+try { $Host.UI.RawUI.WindowTitle = "西线暗潮 · 俄军场外支援扩展 v$Version —— 安装" } catch { }
 Write-Host ''
-Write-Host '  《西线暗潮》俄军场外支援扩展 v0.2（demo）'
+Write-Host "  《西线暗潮》俄军场外支援扩展 v$Version"
 Write-Host '  正在安装，请稍候……'
 Write-Host ''
 if ($DryRun) { Write-Host '  （预演模式：只检查，不写入任何文件）' }
@@ -308,3 +321,4 @@ if (-not $Quiet) {
     [void](Read-Host)
 }
 exit 0
+
