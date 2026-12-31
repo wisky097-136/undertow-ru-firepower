@@ -198,32 +198,32 @@ msgstr "8× RBK-500 SPBE-D 集束末敏炸弹"
 msgid "Eight RBK-500 dispensers released over the target area. The engine resolves them as eight cluster release points with a 60 m spread, each walking its blast rings for vehicle roofs and punching an EFP into the top armour. No direct damage or suppression against infantry; pair with HE or thermobaric fires."
 msgstr "八枚 RBK-500 集束炸弹投向目标区。引擎按八个投放点、60 m 散布结算，逐环寻找车辆顶部并打出爆炸成型弹丸。对步兵没有直接杀伤与压制，需与高爆弹或温压弹配合使用。"
 
-msgid "Fixed-wing ISR airframe with no rotors and a basic laser designator. Vulnerable to single-shot SAM destruction; smoke breaks laser lock. Arrival: on station on turn 1 of the battle (press TAB to take control)."
-msgstr "固定翼侦察机体，无旋翼，配基础激光照射器。抗打击极弱，防空导弹单发即可摧毁；烟幕会切断激光引导。 到场：开战后第 1 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Fixed-wing ISR airframe with no rotors and a basic laser designator. Vulnerable to single-shot SAM destruction; smoke breaks laser lock. Arrival: on station on turn 1 from the friendly baseline (press TAB to take control)."
+msgstr "固定翼侦察机体，无旋翼，配基础激光照射器。抗打击极弱，防空导弹单发即可摧毁；烟幕会切断激光引导。 到场：第 1 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Fixed-wing artillery spotter with no rotors and a standard laser designator. Single-shot destroyed by SAMs; smoke or cover breaks target lock. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "固定翼炮兵校射机，无旋翼，配标准激光照射器。防空火力单发可击毁；烟幕或遮蔽物会中断锁定。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Fixed-wing artillery spotter with no rotors and a standard laser designator. Single-shot destroyed by SAMs; smoke or cover breaks target lock. Arrival: on station on turn 1 from the friendly baseline (press TAB to take control)."
+msgstr "固定翼炮兵校射机，无旋翼，配标准激光照射器。防空火力单发可击毁；烟幕或遮蔽物会中断锁定。 到场：第 1 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Fixed-wing ISR platform with no rotors and enhanced dual-target optical/laser optics. Large profile draws SAM fire; destroyed by a single hit. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "固定翼长航时侦察机，无旋翼，配增强型双目标光电与激光引导。目标明显易招防空，单发命中即毁。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Fixed-wing ISR platform with no rotors and enhanced dual-target optical/laser optics. Large profile draws SAM fire; destroyed by a single hit. Arrival: on station on turn 1 from the friendly baseline (press TAB to take control)."
+msgstr "固定翼长航时侦察机，无旋翼，配增强型双目标光电与激光引导。目标明显易招防空，单发命中即毁。 到场：第 1 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Twin-ship Orion UCAV flight on a long-endurance station, each airframe carrying one KAB-50 laser-guided bomb. They strike from stand-off altitude and are taken by the pair in turn; a single loss leaves one airframe with its bomb. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "猎户座双机编队长航时警戒，每架挂 1 枚 KAB-50 激光制导炸弹，自高空站外投弹；两架依次出动，损失一架仍有另一架带着炸弹。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Twin-ship Orion UCAV flight on a long-endurance station, each airframe carrying one KAB-50 laser-guided bomb. They strike from stand-off altitude and are taken by the pair in turn; a single loss leaves one airframe with its bomb. Arrival: on station on turn 2 from the friendly baseline (press TAB to take control)."
+msgstr "猎户座双机编队长航时警戒，每架挂 1 枚 KAB-50 激光制导炸弹，自高空站外投弹；两架依次出动，损失一架仍有另一架带着炸弹。 到场：第 2 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Expendable FPV strike drone for soft targets and attrition. Its RPG-derived shaped charge can crack hull roofs; ERA and composite arrays blunt it, and the commercial-grade control link falls apart under jamming or rifle fire. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "战斗部可击穿车体顶甲，但反应装甲与复合装甲会削弱效果。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Expendable FPV strike drone for soft targets and attrition. Its RPG-derived shaped charge can crack hull roofs; ERA and composite arrays blunt it, and the commercial-grade control link falls apart under jamming or rifle fire. Arrival: on station on turn 2 from the friendly baseline (press TAB to take control)."
+msgstr "一次性 FPV 打击无人机，用于打击软目标与消耗战。其 RPG 衍生破甲战斗部可打裂车顶；反应装甲与复合装甲会削弱破甲效果，商用级控制链在电子干扰或步枪火力下极不可靠。到场：第 2 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Compact electric loitering munition against exposed infantry, crew-served weapons and thin-skinned trucks. Its shaped charge can crack hull roofs, but the front-arc composite arrays and reinforced bunkers shrug it off; the slow loiter exposes it to point defence. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "小型电动巡飞弹，打暴露步兵、班组武器与薄皮卡车。战斗部可击穿车体顶甲，但正面复合装甲与加固掩体难以打穿；慢速盘旋易被近防火力拦截。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Compact electric loitering munition against exposed infantry, crew-served weapons and thin-skinned trucks. Its shaped charge can crack hull roofs, but the front-arc composite arrays and reinforced bunkers shrug it off; the slow loiter exposes it to point defence. Arrival: on station on turn 2 from the friendly baseline (press TAB to take control)."
+msgstr "小型电动巡飞弹，打暴露步兵、班组武器与薄皮卡车。战斗部可击穿车体顶甲，但正面复合装甲与加固掩体难以打穿；慢速盘旋易被近防火力拦截。 到场：第 2 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Precision loitering munition with shaped charge for top attack. Near miss fails to pierce hull roof; stopped by screens or jamming. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "破甲型巡飞弹，可执行攻顶打击。近失弹难以击穿顶甲，且易受防护网与电子干扰影响。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Precision loitering munition with shaped charge for top attack. Near miss fails to pierce hull roof; stopped by screens or jamming. Arrival: on station on turn 2 from the friendly baseline (press TAB to take control)."
+msgstr "破甲型巡飞弹，可执行攻顶打击。近失弹难以击穿顶甲，且易受防护网与电子干扰影响。 到场：第 2 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Long-range piston loitering munition for rear artillery and depots. Slow flight speed exposes it to SHORAD; near miss spares armored hulls. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "长航程巡飞弹，袭扰后方炮兵与节点。飞行速度慢，易被近程防空拦截；近失弹难伤重装甲。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Long-range piston loitering munition for rear artillery and depots. Slow flight speed exposes it to SHORAD; near miss spares armored hulls. Arrival: on station on turn 2 from the friendly baseline (press TAB to take control)."
+msgstr "长航程巡飞弹，袭扰后方炮兵与节点。飞行速度慢，易被近程防空拦截；近失弹难伤重装甲。 到场：第 2 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
-msgid "Tube-launched compact loitering munition for rapid tactical strikes. Modest warhead loses effect in dense cover; weak against composite armor. Arrival: on station on turn 2 of the battle (press TAB to take control)."
-msgstr "筒射小型巡飞弹，适合快速战术打击。战斗部威力有限，受密林掩体削弱，难破复合装甲。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。"
+msgid "Tube-launched compact loitering munition for rapid tactical strikes. Modest warhead loses effect in dense cover; weak against composite armor. Arrival: on station on turn 2 from the friendly baseline (press TAB to take control)."
+msgstr "筒射小型巡飞弹，适合快速战术打击。战斗部威力有限，受密林掩体削弱，难破复合装甲。 到场：第 2 回合自己方底边飞入阵位（按 TAB 切换控制）。"
 
 msgid "Vympel Sniper Pair"
 msgstr "「信号旗」狙击双人组"
@@ -401,3 +401,12 @@ msgstr "伊塔尔马斯（产品54）"
 
 msgid "Izdeliye-53 Folding-Wing Lancet"
 msgstr "产品53 折叠翼柳叶刀"
+
+msgid "Off-map drone team from a mod pack"
+msgstr "非开局部署兵力：侦察型第 1 回合、打击及巡飞弹第 2 回合自己方底边飞入，到位后按 TAB 切换控制。"
+
+msgid "[color=#6699cc]Off-map drones launched: %d inbound, first on station turn %d[/color]"
+msgstr "[color=#ffb000][b]━━ 场外无人机已出动：%d 架飞赴阵位，首架第 %d 回合自己方底边入场 ━━[/b][/color]"
+
+msgid "[color=#6699cc]%s on station - TAB cycles to UAV control[/color]"
+msgstr "[color=#ffb000][b]━━ 无人机到位：%s 已进入阵位，按 TAB 切换控制 ━━[/b][/color]"
