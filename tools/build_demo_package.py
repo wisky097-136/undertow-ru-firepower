@@ -19,13 +19,24 @@ import zipfile
 from pathlib import Path
 
 def _desktop() -> Path:
-    r"""可见桌面优先：用户桌面在 %USERPROFILE%\Desktop；OneDrive 仅作镜像。"""
+    r"""可见桌面：读注册表 User Shell Folders；本机桌面重定向到 OneDrive\Desktop。"""
     home = Path.home()
-    local = home / "Desktop"
-    if local.is_dir():
-        return local
+    try:
+        import winreg
+        with winreg.OpenKey(
+            winreg.HKEY_CURRENT_USER,
+            r"Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders",
+        ) as k:
+            raw, _ = winreg.QueryValueEx(k, "Desktop")
+            p = Path(str(raw).replace("%USERPROFILE%", str(home)))
+            if p.is_dir():
+                return p
+    except Exception:
+        pass
     od = home / "OneDrive" / "Desktop"
-    return od if od.is_dir() else local
+    if od.is_dir():
+        return od
+    return home / "Desktop"
 
 sys.stdout.reconfigure(encoding="utf-8")
 
