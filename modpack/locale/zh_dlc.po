@@ -54,8 +54,8 @@ msgstr "TOS-3 履带温压炮营"
 msgid "A battery of TOS-3 Drakon heavy flamethrowers on a tracked chassis with longer-ranged rockets and better protection. Fewer reloads than the Tosochka, more shock per salvo."
 msgstr "履带式重型温压火箭炮营，对坚固工事和密集步兵覆盖效果突出，弹着后扬尘持久。局限：射程偏短、行军速度慢，再装填周期长，暴露后难以及时规避敌反炮兵打击。"
 
-msgid "Tornado-S 9M544"
-msgstr "旋风-S 火箭炮营"
+msgid "Tornado-S 300mm MLRS"
+msgstr "龙卷风-S 300mm 火箭炮营"
 
 msgid "A battery of BM-30 Smerch launchers with the Tornado-S upgrade and 9M544 satellite-corrected rockets. Wide area fire with a guided rocket reserved for a single high-value grid."
 msgstr "300毫米制导火箭炮营，覆盖面广，适合打击集结区与后勤节点。局限：制导火箭锁定呼叫坐标而非持续跟踪机动目标，对高速转移装甲效果有限，且再装填时间较长。"
@@ -83,6 +83,9 @@ msgstr "9M544 制导火箭弹"
 
 msgid "9M723 missile"
 msgstr "9M723 弹道导弹"
+
+msgid "9M55K1 cluster rocket (SPBE-D)"
+msgstr "9M55K1 集束火箭弹（SPBE-D）"
 
 msgid "Su-35SM Flanker-E+"
 msgstr "Su-35SM 多用途战机"
@@ -123,7 +126,7 @@ msgstr "俄罗斯打击航空兵 · 双机\n可选挂载：近距空中支援或
 msgid "Mi-28NM Night Hunter"
 msgstr "Mi-28NM 夜间猎手"
 
-msgid "Mi-28NM attack-helicopter pair with the LMUR heavy missile: one guided hit can finish a tank, but the pair must hold a position with sight lines and stays exposed while it works. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call."
+msgid "Mi-28NM attack-helicopter pair with the LMUR heavy missile: one guided hit can finish a tank, but the pair must hold a position with sight lines and stays exposed while it works. Availability: two sorties per battle, two-turn turnaround between them, and two-turn response from the call."
 msgstr "Mi-28NM 武装直升机双机，挂产品-305 重型导弹：一次命中即可解决坦克，但双机必须停在有视线的位置，且作业期间持续暴露。 可用性：每场 2 个架次，架次之间 2 回合周转，从呼叫到到场 2 回合。"
 
 msgid "Russian attack helicopters · pair\nHold a battle position for several turns"
@@ -132,7 +135,7 @@ msgstr "俄罗斯攻击直升机 · 双机\n需在阵位上停留数回合"
 msgid "Ka-52M Alligator (all-LMUR)"
 msgstr "Ka-52M 短吻鳄（全 LMUR）"
 
-msgid "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe, no Vikhr. The heaviest helicopter punch in the pack, and the least forgiving position to hold. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call."
+msgid "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe, no Vikhr. The heaviest helicopter punch in the pack, and the least forgiving position to hold. Availability: two sorties per battle, two-turn turnaround between them, and two-turn response from the call."
 msgstr "Ka-52M 的 LMUR 全挂载双机：每架八枚产品-305、不挂 Vikhr。本包最重的直升机火力，也是最难守的阵地。 可用性：每场 2 个架次，架次之间 2 回合周转，从呼叫到到场 2 回合。"
 
 msgid "Russian attack helicopters · Ka-52M (all-LMUR) · pair\nLMUR beyond line of sight; hold a battle position for several turns"
@@ -189,6 +192,12 @@ msgstr "纯反装甲挂载：每架 12 枚串列破甲制导弹，外加 2A42 �
 msgid "A stealth-clean strike load: eight 500 kg general-purpose bombs from the internal bay and no cannon at all. Nothing hangs on the wings, so the airframe keeps its low signature on the way in; the trade is that everything must be delivered from the bay and the aircraft cannot strafe."
 msgstr "低可探测对地挂载：内置弹仓 8 枚 500 公斤常规炸弹，完全不挂航炮。翼下不挂任何东西，进场全程保持低信号；代价是所有弹药只能从弹仓投放，也无法扫射。"
 
+msgid "8× RBK-500 SPBE-D cluster bombs"
+msgstr "8× RBK-500 SPBE-D 集束末敏炸弹"
+
+msgid "Eight RBK-500 dispensers released over the target area. The engine resolves them as eight cluster release points with a 60 m spread, each walking its blast rings for vehicle roofs and punching an EFP into the top armour. No direct damage or suppression against infantry; pair with HE or thermobaric fires."
+msgstr "八枚 RBK-500 集束炸弹投向目标区。引擎按八个投放点、60 m 散布结算，逐环寻找车辆顶部并打出爆炸成型弹丸。对步兵没有直接杀伤与压制，需与高爆弹或温压弹配合使用。"
+
 msgid "Fixed-wing ISR airframe with no rotors and a basic laser designator. Vulnerable to single-shot SAM destruction; smoke breaks laser lock. Arrival: on station on turn 1 of the battle (press TAB to take control)."
 msgstr "固定翼侦察机体，无旋翼，配基础激光照射器。抗打击极弱，防空导弹单发即可摧毁；烟幕会切断激光引导。 到场：开战后第 1 回合抵达阵位（按 TAB 切换控制）。"
 
@@ -237,8 +246,8 @@ msgstr "代号「灯塔」，旅指挥部的六人指挥与目标指示组：人
 msgid "Two-man sniper pair with thermal optics and a heavy anti-materiel rifle; hides in cover and kills crew-served weapons and officers."
 msgstr "双人狙击组，配热像与反器材步枪；隐蔽接敌，专打班组武器与指挥官。"
 
-msgid "Four-man recon team with a laser designator for Krasnopol and Kitolov; finds the target and keeps the spot while the battery answers."
-msgstr "四人侦察组，带激光指示器，为红土地/基托洛夫制导炮弹持续照射；发现目标后为炮兵保持引导。"
+msgid "Six-man recon team with a laser designator for Krasnopol and Kitolov; finds the target and keeps the spot while the battery answers."
+msgstr "六人侦察组，配激光指示器，为红土地/基托洛夫等激光制导弹提供照射；发现目标并保持光斑到火炮落地。"
 
 msgid "Six-man forward air controller and designator team from the brigade signals service; calls precision fires and survives by not being seen."
 msgstr "旅指挥部直属六人目标指示组，负责呼叫精确火力；靠不被发现活下来。"
@@ -306,8 +315,8 @@ msgstr "履带152毫米自行火炮营；持续齐射，易招反击。"
 msgid "All-LMUR Ka-52M pair: 8x izd. 305 per airframe, no Vikhr; stands off, vulnerable to air cover."
 msgstr "Ka-52M 的 LMUR 全挂载型（每架 8 枚产品-305、不挂 Vikhr）；防区外射，怕制空拦截。"
 
-msgid "300mm guided MLRS battery; wide footprint, fixed call coordinates."
-msgstr "300毫米制导火箭炮营；面杀伤广，锁死坐标。"
+msgid "300mm guided MLRS battery with 9M544 HE and 9M55K1 SPBE-D anti-armour submunitions; no direct infantry damage on SPBE-D, pair with HE or thermobaric."
+msgstr "300毫米制导火箭炮营，可配 9M544 高爆与 9M55K1 末敏反装甲弹；末敏弹对步兵无直接杀伤与压制，需配合 HE 或温压弹。"
 
 msgid "Ballistic missile battery; narrow impact, cannot track moving units."
 msgstr "战役战术导弹营；窄区精确，难追机动目标。"
@@ -318,8 +327,8 @@ msgstr "无人低可探测僚机；无反辐射挂载，不能照射。"
 msgid "Low-observable multirole jet; bay limits load, cannot lase targets."
 msgstr "低可探测多用途战机；弹舱限载，不能照射。"
 
-msgid "Non-stealth multirole fighter; full signature, cannot act as designator."
-msgstr "非低可探测多用途战机；特征明显，不能照射。"
+msgid "Non-stealth multirole fighter; full signature, cannot act as designator. SPBE-D cluster-bomb loadout available."
+msgstr "非低可探测多用途战机；特征明显，不能照射。可挂 RBK-500 SPBE-D 末敏集束炸弹。"
 
 msgid "6× R-77M"
 msgstr "6× R-77M（中距空空导弹）"
