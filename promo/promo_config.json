@@ -1,0 +1,20 @@
+{
+  "_comment": "Installer completion cross-promo. Read-only for the game data: nothing here is copied into the mod pack.",
+  "enabled": true,
+  "target_mod_id": "undertow_ru_aps",
+  "target_detect_paths": [
+    "mods/undertow_ru_aps",
+    "UndertowDemoBackup/state.json"
+  ],
+  "title": "西线暗潮  WESTERN UNDERTOW",
+  "subtitle": "从俄方指挥官视角，打一场接地气的多波次现代装甲战役",
+  "bullets": [
+    "扮演“屏障”战斗群，体验攻防交替、林地伏击与纵深突击",
+    "针对单机玩家调校节奏与经济曲线，告别无脑堆量",
+    "完整中文剧情简报与任务链，独立安装、一键回滚"
+  ],
+  "cta_text": "前往《西线暗潮》GitHub",
+  "url": "https://github.com/wisky097-136/SteelWolverines-zh-CN",
+  "poster_file": "poster_campaign.png",
+  "footer_note": "该战役与火力包出自同一作者，可同时安装。"
+}
