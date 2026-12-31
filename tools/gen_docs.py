@@ -12,6 +12,9 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(r"E:\SteamLibrary\steamapps\workshop\content\1286220\3834750007\sw_work\firepower_v02_work")
 PACK = ROOT / "modpack" / "undertow_ru_firepower"
+CAT = json.loads((ROOT / "modpack" / "undertow_ru_firepower" / "data" / "support_catalog.json").read_text(encoding="utf-8"))["items"]
+C = {i["unit_id"]: i["cost_lp"] for i in CAT}
+VER = json.loads((ROOT / "modpack" / "undertow_ru_firepower" / "mod.json").read_text(encoding="utf-8"))["version"]
 DOCS = ROOT / "docs"
 
 
@@ -53,7 +56,7 @@ for i, p in enumerate(files, 1):
     + f"\n\n合计 {sum(p.stat().st_size for p in files):,} B\n", encoding="utf-8")
 
 # ---------- REVIEW_PACK.md ----------
-review = f"""# REVIEW_PACK — undertow_ru_firepower v0.2（给独立复审者）
+review = f"""# REVIEW_PACK — undertow_ru_firepower {VER}（给独立复审者）
 
 生成时间：2026-12-30 19:35（Asia/Shanghai）· 基线：Steel Wolverines 0.8.6.2
 
@@ -89,7 +92,7 @@ review = f"""# REVIEW_PACK — undertow_ru_firepower v0.2（给独立复审者�
 |---|---|
 | 激光弹穿深区间 | 40–110（`vehicle_penetration`） |
 | 温压弹 | `explosive_kg` 45 / `suppression` 85 / `dust_turns` 3 / 3 层 blast rings |
-| TOS-2 / Su-57 / S-70 | 55 / 105 / 90 LP |
+| TOS-2 / Su-57 / S-70 | {C["tos_2_tosochka"]} / {C["su_57"]} / {C["s70_okhotnik"]} LP |
 | 场外炮弹库存 | 4–6 发/营；每营每场 1 次任务 + 转移 1–2 回合 |
 | Su-35SM | 与 F-16 同级（`a2a_pk` 0.5、`first_look` 1.0、4 挂载），**不得强于 F-16** |
 | 固定翼无人机 | 全部 `airframe: fixed_wing` + 无旋翼贴图 |
@@ -148,7 +151,7 @@ review = f"""# REVIEW_PACK — undertow_ru_firepower v0.2（给独立复审者�
 (DOCS / "REVIEW_PACK.md").write_text(review, encoding="utf-8")
 
 # ---------- ACCEPTANCE.md ----------
-acc = f"""# ACCEPTANCE — undertow_ru_firepower v0.2 安装与验收
+acc = f"""# ACCEPTANCE — undertow_ru_firepower {VER} 安装与验收
 
 > 一键复跑：`Install-FirepowerDLC.ps1 -DryRun` 先看会改哪些文件；再 `install_firepower.cmd`。
 > 全部检查项均不依赖改游戏本体，卸载后应完全复原。
@@ -193,7 +196,7 @@ support_catalog 的门控（PvP 不生效）· 场外维持费 · 第 4 挂载�
 .\\uninstall_firepower.cmd                         # 卸载
 ```
 
-## F. 百科全书（v0.2 新增，已逐行核实原版源码）
+## F. 百科全书（{VER} 新增，已逐行核实原版源码）
 | # | 检查 | 通过标准 |
 |---|---|---|
 | F1 | 29 条自动成页 | 原版按数据自动排书，`data/encyclopedia.json` 提供照片与正文；未写条目的单位也会成页（显示 No picture） |
@@ -210,7 +213,7 @@ support_catalog 的门控（PvP 不生效）· 场外维持费 · 第 4 挂载�
 | 支援栏阵营过滤 | 已知限制：mod 炮连/飞机在**任何阵营**的采购栏都可见可买（`battle_group_creator.gd:1064-1068` 无过滤）；已评估接受 |
 | 装备图标 | **已修（21:08）**：炮营 `support_faction="russia"`、4 个 MLRS 营 `type` 映射为 `SPG`（`_listed_symbol_id` 无 MLRS 分支），图标由 red `unident` 恢复为 artillery；验收看战斗编组界面。 |
 | 米-28NM 视觉 | 已知限制（用户拍板）：原版 PCK 无 Mi-28 单位精灵，`mi_28nm.sprite` 借用原版 `ah64e.png`，`wreck` 同源；百科立绘为实拍照 |
-| 精锐步兵升级 | 已知限制（用户拍板 v0.2 不做）：三支精锐不做专属 `team_kits`，沿用原版 8 个 kit 池（机制已核实，仅数据改动即可，留待后续版本） |
+| 精锐步兵升级 | 已知限制（用户拍板 {VER} 不做）：三支精锐不做专属 `team_kits`，沿用原版 8 个 kit 池（机制已核实，仅数据改动即可，留待后续版本） |
 | 靶场入口 | 已知：靶场地图经 **想定（SCENARIOS）** 进入，不是"靶场（训练）"按钮；安装器复制 `scenarios/firepower_test_range.scenario.json` 到 `user://scenarios/`，卸载时删除并还原备份 |
 | 靶场想定自检 | 已过：`verify_firepower_pack.py` 校验 format/version、`map_file`、双方阵营、`artillery_support` id、19 个 placements 与敌方 roster 逐类计数、3 个 objectives 均在 32×32 内 |
 | 卸载回滚 C1–C6 | 已测：19:12、19:24 两轮往返 exit 0，状态复原，日志归档保留 |
@@ -220,7 +223,7 @@ support_catalog 的门控（PvP 不生效）· 场外维持费 · 第 4 挂载�
 (DOCS / "ACCEPTANCE.md").write_text(acc, encoding="utf-8")
 
 # ---------- COPY_MANIFEST.md ----------
-lines = ["# COPY_MANIFEST — 玩家可见文案（与 `undertow_ru_firepower_copy_v0.2.json` 一致）",
+lines = ["# COPY_MANIFEST — 玩家可见文案（与 `undertow_ru_firepower_copy_{VER}.json` 一致）",
          "",
          f"共 {n_cat} 条目录短描述 + {n_bat} 营 + {n_rnd} 弹种 + {n_air} 机 + {n_lo} 挂载 + {n_uav} 无人机 + {n_elite} 精锐 + 靶场 + mod 元信息。",
          "", "## 支援目录（26）", ""]
