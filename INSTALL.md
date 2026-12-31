@@ -1,4 +1,4 @@
-# 安装与卸载 —— Undertow: Russian Firepower
+﻿# 安装与卸载 —— Undertow: Russian Firepower
 
 > 包版本 `0.3.2`（`modpack/undertow_ru_firepower/mod.json`）。本模组是纯数据包，不改原版 PCK、不替换任何脚本。
 
@@ -123,3 +123,6 @@
 
 **Q：`state.json` 里写的版本是 0.2.0，但界面说 0.3.2？**
 `-Version` 参数只用于记录安装批次，默认值仍是 `0.2.0`；实际包版本看 `mod.json` 的 `version`（当前 `0.3.2`）。这不影响功能。
+## 安装完成页的同作者推荐
+
+安装成功后会弹出一张《西线暗潮》海报与 GitHub 按钮，这是同作者作品的推荐，不写入游戏文件。点「暂不查看」或右上角关闭即可；已安装《西线暗潮》时安装器会自动跳过。需要完全静默安装时加 `-NoPromo`。
