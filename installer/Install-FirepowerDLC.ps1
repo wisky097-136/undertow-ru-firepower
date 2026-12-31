@@ -10,7 +10,10 @@ param(
     [switch]$Force,
     [switch]$DryRun,
     [switch]$NoLocale,
-    [switch]$Quiet
+    [switch]$Quiet,
+    [switch]$NoPromo,
+    [int]$PromoPreviewSeconds = 0,
+    [string]$PromoScreenshot = ''
 )
 
 $ErrorActionPreference = 'Stop'
@@ -71,6 +74,127 @@ function Find-UserDataDir {
     }
     return ''
 }
+
+# ---- 安装完成页的跨作品推荐（包装层，不读写任何游戏数据） -------------------
+function Read-PromoConfig {
+    $promoDir = Join-Path $script:RootDir 'promo'
+    $cfgPath = Join-Path $promoDir 'promo_config.json'
+    if (-not (Test-Path -LiteralPath $cfgPath)) { return $null }
+    try {
+        $cfg = Get-Content -LiteralPath $cfgPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    } catch {
+        return $null
+    }
+    if (-not $cfg.enabled) { return $null }
+    $poster = ''
+    if ($cfg.poster_file) {
+        $candidate = Join-Path $promoDir ([string]$cfg.poster_file)
+        if (Test-Path -LiteralPath $candidate) { $poster = $candidate }
+    }
+    return [pscustomobject]@{ Config = $cfg; Poster = $poster; Dir = $promoDir }
+}
+
+function Test-PromoTargetInstalled {
+    param($Config, [string]$UserRoot)
+    foreach ($rel in @($Config.target_detect_paths)) {
+        if (-not $rel) { continue }
+        $probe = Join-Path $UserRoot ($rel.ToString().Replace('/', '\'))
+        if (Test-Path -LiteralPath $probe) { return $true }
+    }
+    return $false
+}
+
+function Show-CrossPromoDialog {
+    param(
+        $Promo,
+        [int]$AutoCloseSeconds = 0,
+        [string]$ShotPath = ''
+    )
+    Add-Type -AssemblyName System.Windows.Forms
+    Add-Type -AssemblyName System.Drawing
+    $cfg = $Promo.Config
+    $dark = [System.Drawing.Color]::FromArgb(15, 20, 25)
+    $amber = [System.Drawing.Color]::FromArgb(255, 176, 0)
+    $ink = [System.Drawing.Color]::FromArgb(232, 236, 240)
+
+    # 竖向紧凑版：海报 540x720 承载全部文案，下面只留一个大按钮与一个关闭。
+    $posterW = 540
+    $posterH = 720
+    $form = New-Object System.Windows.Forms.Form
+    $form.Text = '同作者作品推荐'
+    $form.ClientSize = New-Object System.Drawing.Size(($posterW + 20), ($posterH + 84))
+    $form.StartPosition = 'CenterScreen'
+    $form.FormBorderStyle = 'FixedDialog'
+    $form.MaximizeBox = $false
+    $form.MinimizeBox = $false
+    $form.BackColor = $dark
+    $form.TopMost = $true
+    $form.AutoScaleMode = [System.Windows.Forms.AutoScaleMode]::Dpi
+
+    $pic = New-Object System.Windows.Forms.PictureBox
+    $pic.Size = New-Object System.Drawing.Size($posterW, $posterH)
+    $pic.Location = New-Object System.Drawing.Point(10, 10)
+    $pic.SizeMode = [System.Windows.Forms.PictureBoxSizeMode]::Zoom
+    $pic.BackColor = [System.Drawing.Color]::FromArgb(10, 13, 16)
+    if ($Promo.Poster -ne '') {
+        try { $pic.Image = [System.Drawing.Image]::FromFile($Promo.Poster) } catch { }
+    }
+    $form.Controls.Add($pic)
+
+    $go = New-Object System.Windows.Forms.Button
+    $go.Text = [string]$cfg.cta_text
+    $go.Font = New-Object System.Drawing.Font('Microsoft YaHei UI', 11, [System.Drawing.FontStyle]::Bold)
+    $go.Size = New-Object System.Drawing.Size(($posterW - 96), 46)
+    $go.Location = New-Object System.Drawing.Point(10, ($posterH + 26))
+    $go.BackColor = $amber
+    $go.ForeColor = [System.Drawing.Color]::FromArgb(20, 20, 20)
+    $go.FlatStyle = 'Flat'
+    $go.FlatAppearance.BorderSize = 0
+    $go.Add_Click({
+        $u = [string]$cfg.url
+        if ($u -match '^https://') { try { Start-Process $u } catch { } }
+        $form.Close()
+    })
+    $form.Controls.Add($go)
+
+    $close = New-Object System.Windows.Forms.Button
+    $close.Text = '关闭'
+    $close.Font = New-Object System.Drawing.Font('Microsoft YaHei UI', 9)
+    $close.Size = New-Object System.Drawing.Size(86, 46)
+    $close.Location = New-Object System.Drawing.Point(($posterW - 76), ($posterH + 26))
+    $close.BackColor = [System.Drawing.Color]::FromArgb(36, 46, 56)
+    $close.ForeColor = $ink
+    $close.FlatStyle = 'Flat'
+    $close.FlatAppearance.BorderColor = [System.Drawing.Color]::FromArgb(70, 84, 98)
+    $close.Add_Click({ $form.Close() })
+    $form.Controls.Add($close)
+
+    $form.AcceptButton = $go
+    $form.CancelButton = $close
+
+    if ($AutoCloseSeconds -gt 0) {
+        $form.Show()
+        [System.Windows.Forms.Application]::DoEvents()
+        Start-Sleep -Milliseconds 500
+        [System.Windows.Forms.Application]::DoEvents()
+        if ($ShotPath -ne '') {
+            try {
+                $bmp = New-Object System.Drawing.Bitmap($form.Width, $form.Height)
+                $rect = New-Object System.Drawing.Rectangle(0, 0, $form.Width, $form.Height)
+                $form.DrawToBitmap($bmp, $rect)
+                $bmp.Save($ShotPath, [System.Drawing.Imaging.ImageFormat]::Png)
+                $bmp.Dispose()
+            } catch {
+                Write-Log ('推荐弹窗截屏失败：' + $_.Exception.Message) 'WARN'
+            }
+        }
+        $form.Close()
+    } else {
+        [void]$form.ShowDialog()
+    }
+    $form.Dispose()
+}
+
 
 function Get-RyoState {
     param([string]$UserRoot)
@@ -313,6 +437,24 @@ Write-Log ('安装完成：' + $script:PackId + ' v' + $Version + '（共 ' + $f
 Write-Log ('安装记录：' + $statePath)
 Write-Log '现在可以启动游戏，进入【战斗编组】或遭遇战界面，俄军支援列表里就能看到新增装备。'
 
+# ---- 完成页推荐弹窗（包装层，可选；任何异常都不影响安装结果） -------------
+if (-not $DryRun -and -not $NoPromo -and -not $Quiet) {
+    try {
+        $promo = Read-PromoConfig
+        if ($null -ne $promo) {
+            if ((Test-PromoTargetInstalled $promo.Config $UserDataDir) -and $PromoPreviewSeconds -le 0) {
+                Write-Log '检测到已安装同作者的另一作品，跳过推荐弹窗。'
+            } else {
+                Write-Log '显示同作者作品推荐弹窗。'
+                Show-CrossPromoDialog -Promo $promo -AutoCloseSeconds $PromoPreviewSeconds -ShotPath $PromoScreenshot
+            }
+        }
+    } catch {
+        Write-Log ('推荐弹窗异常，已忽略，不影响安装结果：' + $_.Exception.Message) 'WARN'
+        if ($_.ScriptStackTrace) { Write-Log ('弹窗堆栈：' + ($_.ScriptStackTrace -replace "`r?`n", ' | ')) 'WARN' }
+    }
+}
+
 $logPath = Join-Path $backupDir ('install_' + $stamp + '.log')
 $script:LogLines | Set-Content -LiteralPath $logPath -Encoding UTF8
 if (-not $Quiet) {
@@ -321,4 +463,3 @@ if (-not $Quiet) {
     [void](Read-Host)
 }
 exit 0
-
