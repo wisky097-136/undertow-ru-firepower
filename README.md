@@ -5,7 +5,7 @@
 29 张立绘、一张独立测试靶场，以及一个不碰原版 PCK 的独立安装器。
 
 - mod id：`undertow_ru_firepower`
-- 当前包版本：`0.2.4`（`modpack/undertow_ru_firepower/mod.json`）
+- 当前包版本：`0.3.2`（`modpack/undertow_ru_firepower/mod.json`）
 - 目标游戏版本：Steel Wolverines **0.8.6.2**（原版 PCK 基线 SHA256 `672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da`）
 - `replaces_base: false`，包内**零脚本**（没有任何 `.gd`/`.gdc`/`.pck` 替换或注入）
 - 面向人群：想在 PvP / 遭遇战里用俄系火力打"图外支援 + 无人机照射 + 战机架次"的玩家；以及想照着接自己 mod 的模组作者
@@ -85,7 +85,7 @@
 | [MODDING.md](MODDING.md) | 给模组作者：目录结构、合并规则、复用方式、冲突面 |
 | [DATA_REFERENCE.md](DATA_REFERENCE.md) | 我们数据的字段表（aircraft / loadouts / artillery / uavs / infantry / encyclopedia / support_catalog / economy_override） |
 | [CREDITS.md](CREDITS.md) | 致谢与免责声明 |
-| [CHANGELOG.md](CHANGELOG.md) | v0.1 → v0.2.4 变更 |
+| [CHANGELOG.md](CHANGELOG.md) | v0.1 → v0.3.2 变更 |
 | [LICENSE-CODE.txt](LICENSE-CODE.txt) | 代码/数据许可（MIT） |
 | [LICENSE-ASSETS.txt](LICENSE-ASSETS.txt) | 美术与第三方素材说明 |
 
