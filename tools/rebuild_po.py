@@ -60,6 +60,15 @@ UAV_ZH = {
     "Italmas (Izdeliye-54)": "伊塔尔马斯（产品54）",
     "Izdeliye-53 Folding-Wing Lancet": "产品53 折叠翼柳叶刀",
 }
+COMMON_ZH = {
+    "Off-map drone team from a mod pack":
+        "非开局部署兵力：侦察型第 1 回合、打击及巡飞弹第 2 回合自己方底边飞入，到位后按 TAB 切换控制。",
+    "[color=#6699cc]Off-map drones launched: %d inbound, first on station turn %d[/color]":
+        "[color=#ffb000][b]━━ 场外无人机已出动：%d 架飞赴阵位，首架第 %d 回合自己方底边入场 ━━[/b][/color]",
+    "[color=#6699cc]%s on station - TAB cycles to UAV control[/color]":
+        "[color=#ffb000][b]━━ 无人机到位：%s 已进入阵位，按 TAB 切换控制 ━━[/b][/color]",
+}
+
 pairs = []          # (msgid, msgstr)
 seen = set()
 
@@ -116,6 +125,8 @@ def add_names():
 
 
 add_names()
+for _en, _zh in COMMON_ZH.items():
+    add(_en, _zh, "common")
 
 HEADER_PARTS = [
     "Content-Type: text/plain; charset=UTF-8",
