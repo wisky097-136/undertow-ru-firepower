@@ -244,7 +244,15 @@ else:
                         v = rec.get(k)
                         if isinstance(v, str) and v.strip():
                             ui_strings.add(v)
-    orphans = [m for m in po_ids if m and m not in ui_strings]
+    # These three are vanilla UI strings that the pack deliberately overrides
+    # (battle_group_creator.gd:1060 card caption + core/main.gd:10737/10779 arrival logs).
+    # They never appear inside our own JSON, so they are expected external keys.
+    external_ok = {
+        "Off-map drone team from a mod pack",
+        "[color=#6699cc]Off-map drones launched: %d inbound, first on station turn %d[/color]",
+        "[color=#6699cc]%s on station - TAB cycles to UAV control[/color]",
+    }
+    orphans = [m for m in po_ids if m and m not in ui_strings and m not in external_ok]
     for m in orphans:
         errors.append(f"zh_dlc.po msgid does not match any data string (translation will never show): {m[:70]!r}")
 
