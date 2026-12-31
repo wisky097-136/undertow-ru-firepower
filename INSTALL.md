@@ -1,6 +1,6 @@
 # 安装与卸载 —— Undertow: Russian Firepower
 
-> 包版本 `0.2.4`（`modpack/undertow_ru_firepower/mod.json`）。本模组是纯数据包，不改原版 PCK、不替换任何脚本。
+> 包版本 `0.3.2`（`modpack/undertow_ru_firepower/mod.json`）。本模组是纯数据包，不改原版 PCK、不替换任何脚本。
 
 ## 1. 前置条件
 
@@ -121,5 +121,5 @@
 **Q：能和创意工坊里的 PvP / 汉化包一起用吗？**
 可以，只要彼此的 `mod id` 不同（本包是 `undertow_ru_firepower`）。语言文件走增量合并，原版会按包扫描。
 
-**Q：`state.json` 里写的版本是 0.2.0，但界面说 0.2.4？**
-`-Version` 参数只用于记录安装批次，默认值仍是 `0.2.0`；实际包版本看 `mod.json` 的 `version`（当前 `0.2.4`）。这不影响功能。
+**Q：`state.json` 里写的版本是 0.2.0，但界面说 0.3.2？**
+`-Version` 参数只用于记录安装批次，默认值仍是 `0.2.0`；实际包版本看 `mod.json` 的 `version`（当前 `0.3.2`）。这不影响功能。
