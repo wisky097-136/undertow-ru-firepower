@@ -13,7 +13,7 @@
    "data_id": "RU_SNIPER_PAIR",
    "name_zh": "狙击双人组",
    "status": "vanilla_existing_overridden",
-   "cost_lp": 25,
+   "cost_lp": 18,
    "role": "反步兵/反器材/前出观察",
    "base_concealment": 74.0,
    "spotting_rating": 62.0,
@@ -34,7 +34,7 @@
    "data_id": "RU_RECON_SQUAD",
    "name_zh": "侦察班",
    "status": "vanilla_existing_overridden",
-   "cost_lp": 30,
+   "cost_lp": 22,
    "role": "前出侦察/目标指示",
    "base_concealment": 62.0,
    "spotting_rating": 56.0,
@@ -47,15 +47,15 @@
     "note": "主力前出照射：120 格，单目标，入射窗口比狙击组更宽。"
    },
    "portrait": "assets/portraits/ru_recon_squad.png",
-   "desc_short": "Four-man recon team with a laser designator for Krasnopol and Kitolov; finds the target and keeps the spot while the battery answers.",
-   "desc_short_zh": "四人侦察组，带激光指示器，为红土地/基托洛夫制导炮弹持续照射；发现目标后为炮兵保持引导。"
+   "desc_short": "Six-man recon team with a laser designator for Krasnopol and Kitolov; finds the target and keeps the spot while the battery answers.",
+   "desc_short_zh": "六人侦察组，配激光指示器，为红土地/基托洛夫等激光制导弹提供照射；发现目标并保持光斑到火炮落地。"
   },
   {
    "unit_id": "ru_command_squad",
    "data_id": "RU_COMMAND_SQUAD",
    "name_zh": "指挥指示组",
    "status": "dlc_new_unit",
-   "cost_lp": 35,
+   "cost_lp": 25,
    "role": "远端照射/指挥协同",
    "base_concealment": 65.0,
    "spotting_rating": 58.0,
