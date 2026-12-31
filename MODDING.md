@@ -33,7 +33,7 @@ mods\undertow_ru_firepower\
 {
   "id": "undertow_ru_firepower",
   "name": "Undertow: Russian Firepower",
-  "version": "0.2.4",
+  "version": "0.3.2",
   "enabled": true,
   "replaces_base": false,
   "description": "...", "description_zh": "...",
