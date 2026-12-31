@@ -172,11 +172,17 @@ function Show-CrossPromoDialog {
     $form.AcceptButton = $go
     $form.CancelButton = $close
 
-    if ($AutoCloseSeconds -gt 0) {
-        $form.Show()
-        [System.Windows.Forms.Application]::DoEvents()
-        Start-Sleep -Milliseconds 500
-        [System.Windows.Forms.Application]::DoEvents()
+    # 计时器：可见后 600ms 截图（可选），AutoCloseSeconds 秒后自动关闭；无倒计时则模态等待。
+    $autoTimer = New-Object System.Windows.Forms.Timer
+    $autoTimer.Interval = [Math]::Max(1000, $AutoCloseSeconds * 1000)
+    $autoTimer.Add_Tick({
+        $autoTimer.Stop()
+        $form.Close()
+    })
+    $shotTimer = New-Object System.Windows.Forms.Timer
+    $shotTimer.Interval = 600
+    $shotTimer.Add_Tick({
+        $shotTimer.Stop()
         if ($ShotPath -ne '') {
             try {
                 $bmp = New-Object System.Drawing.Bitmap($form.Width, $form.Height)
@@ -188,10 +194,12 @@ function Show-CrossPromoDialog {
                 Write-Log ('推荐弹窗截屏失败：' + $_.Exception.Message) 'WARN'
             }
         }
-        $form.Close()
-    } else {
-        [void]$form.ShowDialog()
-    }
+    })
+    $form.Add_Shown({
+        $shotTimer.Start()
+        if ($AutoCloseSeconds -gt 0) { $autoTimer.Start() }
+    })
+    [void]$form.ShowDialog()
     $form.Dispose()
 }
 
