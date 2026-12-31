@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """Build the "Firepower Test Range" scenario file for undertow_ru_firepower.
 
 The vanilla TRAINING RANGE entry is a fixed tutorial scenario (its map is
