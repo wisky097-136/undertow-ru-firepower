@@ -7,10 +7,10 @@
       "desc": "Russian Air Force · flight of two\nPick the loadout: CAP, CAS or SEAD",
       "description": "Russian Air Force multirole fighter for CAP, CAS, and SEAD. Slightly sharper beyond-visual-range reach than standard peers, but retains full radar and IR signatures without low-observable traits. Cannot act as a laser designator; exposed to dense SAM networks.",
       "type": "AIR",
-      "cost": 80,
+      "cost": 60,
       "flight": 2,
-      "sorties": 2,
-      "response_turns": 5,
+      "sorties": 3,
+      "response_turns": 3,
       "turnaround_turns": 4,
       "signature": {
         "radar": 1.0,
@@ -43,7 +43,8 @@
         "su35sm_r77",
         "su35sm_kab500l",
         "su35sm_ofab500",
-        "su35sm_kh31p"
+        "su35sm_kh31p",
+        "su35sm_rbk500_spbe"
       ],
       "description_zh": "空天军多用途战机，可执行制空、对地支援与压制防空任务。超视距截击略具优势，但无低可探测特征，雷达与红外信号完整暴露。不能充当激光照射器，进入严密防空圈易遭拦截。",
       "name_zh": "Su-35SM 多用途战机"
@@ -54,7 +55,7 @@
       "desc": "Low-observable flight · two aircraft\nPick the loadout: CAP, strike or SEAD",
       "description": "Low-observable multirole fighter covering CAP, strike, and SEAD roles. Reduced signature lowers incoming hit probability and buys the first shot, not radar invisibility. Internal weapon bay restricts total payload. Cannot act as a laser designator.",
       "type": "AIR",
-      "cost": 105,
+      "cost": 80,
       "flight": 2,
       "sorties": 2,
       "response_turns": 5,
@@ -102,7 +103,7 @@
       "desc": "Unmanned low-observable wingman · pair\nCAP or strike; cannot designate targets",
       "description": "Unmanned low-observable wingman for CAP and strike. Reduced signature lowers hit probability and buys the first shot, not radar invisibility. No cockpit crew enters high-threat airspace, though loss penalties still apply. Lacks SEAD loadouts and cannot lase targets.",
       "type": "AIR",
-      "cost": 90,
+      "cost": 65,
       "flight": 2,
       "sorties": 2,
       "response_turns": 3,
@@ -149,7 +150,7 @@
       "rwr": "ru_jet",
       "support_faction": "russia",
       "type": "AIR",
-      "cost": 60,
+      "cost": 45,
       "desc": "Russian strike aircraft · flight of 2\nPick the loadout: CAS or SEAD",
       "flight": 2,
       "sorties": 2,
@@ -187,13 +188,13 @@
       "name_zh": "Su-34M（UMPK/UMPB 滑翔炸弹）"
     },
     "mi_28nm": {
-      "description": "Mi-28NM attack-helicopter pair with the LMUR heavy missile: one guided hit can finish a tank, but the pair must hold a position with sight lines and stays exposed while it works. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call.",
+      "description": "Mi-28NM attack-helicopter pair with the LMUR heavy missile: one guided hit can finish a tank, but the pair must hold a position with sight lines and stays exposed while it works. Availability: two sorties per battle, two-turn turnaround between them, and two-turn response from the call.",
       "name": "Mi-28NM Night Hunter",
       "short": "Mi-28NM",
       "rwr": "ru_helo",
       "support_faction": "russia",
       "type": "AIR",
-      "cost": 60,
+      "cost": 45,
       "desc": "Russian attack helicopters · pair\nHold a battle position for several turns",
       "flight": 2,
       "sorties": 2,
@@ -383,16 +384,16 @@
           }
         ]
       },
-      "_note": "DLC: 3 sorties, 2-turn turnaround and 2-turn response so an armoured threat can be answered inside the same battle; the second loadout is the pure anti-armour option."
+      "_note": "DLC: 2 sorties, 2-turn turnaround and 2-turn response so an armoured threat can be answered inside the same battle; the second loadout is the pure anti-armour option."
     },
     "ka_52m_305": {
-      "description": "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe, no Vikhr. The heaviest helicopter punch in the pack, and the least forgiving position to hold. Availability: three sorties per battle, two-turn turnaround between them, and two-turn response from the call.",
+      "description": "Ka-52M pair with nothing but Product-305 on the hardpoints: eight LMUR per airframe, no Vikhr. The heaviest helicopter punch in the pack, and the least forgiving position to hold. Availability: two sorties per battle, two-turn turnaround between them, and two-turn response from the call.",
       "name": "Ka-52M Alligator (all-LMUR)",
       "short": "Ka-52M-305",
       "rwr": "ru_helo",
       "support_faction": "russia",
       "type": "AIR",
-      "cost": 70,
+      "cost": 52,
       "desc": "Russian attack helicopters · Ka-52M (all-LMUR) · pair\nLMUR beyond line of sight; hold a battle position for several turns",
       "flight": 2,
       "sorties": 2,
@@ -583,7 +584,7 @@
       ],
       "description_zh": "Ka-52M 的 LMUR 全挂载双机：每架八枚产品-305、不挂 Vikhr。本包最重的直升机火力，也是最难守的阵地。 可用性：每场 2 个架次，架次之间 2 回合周转，从呼叫到到场 2 回合。",
       "name_zh": "Ka-52M 短吻鳄（全 LMUR）",
-      "_note": "DLC: 3 sorties, 2-turn turnaround and 2-turn response so an armoured threat can be answered inside the same battle; the second loadout is the pure anti-armour option."
+      "_note": "DLC: 2 sorties, 2-turn turnaround and 2-turn response so an armoured threat can be answered inside the same battle; the second loadout is the pure anti-armour option."
     }
   },
   "loadouts": {
@@ -648,7 +649,34 @@
       "attack_radius_hexes": 2,
       "description": "Laser-guided bombs for point armor; requires external designation, and smoke breaks laser lock.",
       "description_zh": "激光制导炸弹打点目标；需外部照射，烟幕会断锁。",
-      "a2a_pk": 0.5
+      "a2a_pk": 0.5,
+      "blast_rings": [
+        {
+          "vehicle_hit": 0.95,
+          "fragment_penetration": 70,
+          "vehicle_damage": 120,
+          "infantry_hit": 1.0,
+          "infantry_damage": 90,
+          "roof_hit": 0.03
+        },
+        {
+          "vehicle_hit": 0.7,
+          "fragment_penetration": 22,
+          "vehicle_damage": 55,
+          "infantry_hit": 0.9,
+          "infantry_damage": 55
+        },
+        {
+          "vehicle_hit": 0.4,
+          "fragment_penetration": 10,
+          "vehicle_damage": 25,
+          "infantry_hit": 0.6,
+          "infantry_damage": 25
+        }
+      ],
+      "vehicle_penetration": 170,
+      "vehicle_damage": 200,
+      "suppression": 60
     },
     "su35sm_ofab500": {
       "role": "cas",
@@ -661,10 +689,36 @@
       "cep_m": 18,
       "attack_radius_hexes": 1,
       "description": "Unguided high-explosive bombs for area suppression; wide scatter limits effect against moving armor.",
-      "suppression": 22,
+      "suppression": 55,
       "description_zh": "非制导高爆炸弹面压制；散布偏大，难击中机动装甲。",
       "a2a_pk": 0.5,
-      "guidance": "UNGUIDED"
+      "guidance": "UNGUIDED",
+      "blast_rings": [
+        {
+          "vehicle_hit": 0.9,
+          "fragment_penetration": 45,
+          "vehicle_damage": 90,
+          "infantry_hit": 1.0,
+          "infantry_damage": 78,
+          "roof_hit": 0.03
+        },
+        {
+          "vehicle_hit": 0.6,
+          "fragment_penetration": 15,
+          "vehicle_damage": 40,
+          "infantry_hit": 0.85,
+          "infantry_damage": 44
+        },
+        {
+          "vehicle_hit": 0.3,
+          "fragment_penetration": 6,
+          "vehicle_damage": 20,
+          "infantry_hit": 0.45,
+          "infantry_damage": 16
+        }
+      ],
+      "vehicle_penetration": 120,
+      "vehicle_damage": 140
     },
     "su35sm_kh31p": {
       "role": "sead",
@@ -700,7 +754,34 @@
       "guided": true,
       "attack_radius_hexes": 2,
       "description": "Guided bombs for fixed or lased targets; needs external designator, smoke breaks lock.",
-      "description_zh": "制导炸弹打固定或照射目标；需外部引导，烟幕断锁。"
+      "description_zh": "制导炸弹打固定或照射目标；需外部引导，烟幕断锁。",
+      "blast_rings": [
+        {
+          "vehicle_hit": 0.95,
+          "fragment_penetration": 70,
+          "vehicle_damage": 120,
+          "infantry_hit": 1.0,
+          "infantry_damage": 90,
+          "roof_hit": 0.03
+        },
+        {
+          "vehicle_hit": 0.7,
+          "fragment_penetration": 22,
+          "vehicle_damage": 55,
+          "infantry_hit": 0.9,
+          "infantry_damage": 55
+        },
+        {
+          "vehicle_hit": 0.4,
+          "fragment_penetration": 10,
+          "vehicle_damage": 25,
+          "infantry_hit": 0.6,
+          "infantry_damage": 25
+        }
+      ],
+      "vehicle_penetration": 170,
+      "vehicle_damage": 200,
+      "suppression": 60
     },
     "su57_kh58": {
       "role": "sead",
@@ -1083,7 +1164,94 @@
       "attack_radius_hexes": 1,
       "cep_m": 20,
       "description": "A stealth-clean strike load: eight 500 kg general-purpose bombs from the internal bay and no cannon at all. Nothing hangs on the wings, so the airframe keeps its low signature on the way in; the trade is that everything must be delivered from the bay and the aircraft cannot strafe.",
-      "description_zh": "低可探测对地挂载：内置弹仓 8 枚 500 公斤常规炸弹，完全不挂航炮。翼下不挂任何东西，进场全程保持低信号；代价是所有弹药只能从弹仓投放，也无法扫射。"
+      "description_zh": "低可探测对地挂载：内置弹仓 8 枚 500 公斤常规炸弹，完全不挂航炮。翼下不挂任何东西，进场全程保持低信号；代价是所有弹药只能从弹仓投放，也无法扫射。",
+      "blast_rings": [
+        {
+          "vehicle_hit": 0.9,
+          "fragment_penetration": 45,
+          "vehicle_damage": 90,
+          "infantry_hit": 1.0,
+          "infantry_damage": 78,
+          "roof_hit": 0.03
+        },
+        {
+          "vehicle_hit": 0.6,
+          "fragment_penetration": 15,
+          "vehicle_damage": 40,
+          "infantry_hit": 0.85,
+          "infantry_damage": 44
+        },
+        {
+          "vehicle_hit": 0.3,
+          "fragment_penetration": 6,
+          "vehicle_damage": 20,
+          "infantry_hit": 0.45,
+          "infantry_damage": 16
+        }
+      ],
+      "vehicle_penetration": 120,
+      "vehicle_damage": 140,
+      "suppression": 55
+    },
+    "su35sm_rbk500_spbe": {
+      "name": "8× RBK-500 SPBE-D cluster bombs",
+      "name_zh": "8× RBK-500 SPBE-D 集束末敏炸弹",
+      "role": "cas",
+      "guidance": "UNGUIDED",
+      "guided": false,
+      "per_aircraft": 8,
+      "cep_m": 60,
+      "attack_radius_hexes": 4,
+      "vehicle_penetration": 88,
+      "vehicle_damage": 80,
+      "suppression": 0,
+      "blast_rings": [
+        {
+          "vehicle_hit": 0.34,
+          "fragment_penetration": 88,
+          "vehicle_damage": 80,
+          "hit_location": "hull_roof",
+          "infantry_hit": 0.0,
+          "infantry_damage": 0
+        },
+        {
+          "vehicle_hit": 0.24,
+          "fragment_penetration": 86,
+          "vehicle_damage": 76,
+          "hit_location": "hull_roof",
+          "infantry_hit": 0.0,
+          "infantry_damage": 0
+        },
+        {
+          "vehicle_hit": 0.14,
+          "fragment_penetration": 80,
+          "vehicle_damage": 58,
+          "hit_location": "hull_roof",
+          "infantry_hit": 0.0,
+          "infantry_damage": 0
+        },
+        {
+          "vehicle_hit": 0.04,
+          "fragment_penetration": 70,
+          "vehicle_damage": 38,
+          "hit_location": "hull_roof",
+          "infantry_hit": 0.0,
+          "infantry_damage": 0
+        },
+        {
+          "vehicle_hit": 0.01,
+          "fragment_penetration": 62,
+          "vehicle_damage": 22,
+          "hit_location": "hull_roof",
+          "infantry_hit": 0.0,
+          "infantry_damage": 0
+        }
+      ],
+      "description": "Eight RBK-500 dispensers released over the target area. The engine resolves them as eight cluster release points with a 60 m spread, each walking its blast rings for vehicle roofs and punching an EFP into the top armour. No direct damage or suppression against infantry; pair with HE or thermobaric fires.",
+      "description_zh": "八枚 RBK-500 集束炸弹投向目标区。引擎按八个投放点、60 m 散布结算，逐环寻找车辆顶部并打出爆炸成型弹丸。对步兵没有直接杀伤与压制，需与高爆弹或温压弹配合使用。",
+      "weapon": "RBK-500 SPBE-D",
+      "weapon_native": "РБК-500 СПБЭ-Д",
+      "profile": "low"
     }
   },
   "area_air_defence": {
@@ -1094,7 +1262,7 @@
       "type": "AIR DEFENCE",
       "desc": "Off-map short-range SAM\nRadar · 20 km · 24 missiles",
       "description": "Pantsir-SM battery behind Russian lines: the longer-ranged Pantsir variant, 20 km reach and a 24-missile load. It punishes helicopters and low-level strike runs, and still cannot reach a medium-altitude jet releasing glide bombs from stand-off.",
-      "cost": 65,
+      "cost": 48,
       "guidance": "radar",
       "emitter": true,
       "range_km": 20.0,
