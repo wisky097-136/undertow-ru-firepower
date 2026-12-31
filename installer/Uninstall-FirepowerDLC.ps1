@@ -63,9 +63,9 @@ $packDir   = Join-Path (Join-Path $UserDataDir 'mods') $script:PackId
 $backupDir = Join-Path $UserDataDir 'UndertowFirepowerBackup'
 $statePath = Join-Path $backupDir 'state.json'
 
-try { $Host.UI.RawUI.WindowTitle = '西线暗潮 · 俄军场外支援扩展 v0.2 —— 卸载' } catch { }
+try { $Host.UI.RawUI.WindowTitle = "西线暗潮 · 俄军场外支援扩展 v$Version —— 卸载" } catch { }
 Write-Host ''
-Write-Host '  《西线暗潮》俄军场外支援扩展 v0.2（demo）'
+Write-Host "  《西线暗潮》俄军场外支援扩展 v$Version"
 Write-Host '  正在卸载，请稍候……'
 Write-Host ''
 if ($DryRun) { Write-Host '  （预演模式：只检查，不删除任何文件）' }
