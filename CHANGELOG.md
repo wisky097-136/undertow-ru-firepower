@@ -1,9 +1,35 @@
 # 变更记录
 
-版本号以 `modpack/undertow_ru_firepower/mod.json` 的 `version` 为准（当前 **0.2.4**）。
+版本号以 `modpack/undertow_ru_firepower/mod.json` 的 `version` 为准（当前 **0.3.2**）。
 说明：`docs/` 里只有 **v0.2.0** 有完整时间线；0.2.1–0.2.4 之间没有逐版本留档，因此下面把"确定存在于当前 0.2.4 数据"的修复放在 0.2.4，并注明其版本归属**未验证**；凡未核实的都不写死。
 
-## v0.2.4（当前）
+## v0.3.2（2026-12-31，当前）
+
+- **RBK-500 SPBE-D 近环回调（D-008）**：`loadouts.su35sm_rbk500_spbe.blast_rings` 只动第 2、3 环命中率，`vehicle_hit` **0.30 → 0.24**、**0.18 → 0.14**；首环 **0.34** 与 0.04 / 0.01 保持不动，`per_aircraft 8`、`cep_m 60`、`vehicle_penetration 88`、`vehicle_damage 80` 全部不变。
+- **两条杠杆分界**：v0.3.1 的 A1+A2+A4 管"密度与架次"，v0.3.2 只回调"环值"；两版都未动 `artillery.json`、`uavs.json`，也未写 `vehicles.json`（整包从不写该文件）。
+- **战报导出器 v3.4**（工具侧，不进包体）：空袭与直升机战果改为认领式回溯绑定（同回合多次波次不重复认领同一批记录）、步兵白名单补 `LLF Javelin Team` 一类、`[MISSION]` 阵营归一化、8 mm 误解析行移出穿深直方图改记"其他破片"。
+- Release 标题即「v0.3.2 — RBK-500 近环回调（0.24 / 0.14）」，资产 `WESTERN_UNDERTOW_FIREPOWER_v0.3.2_20261231_1021.zip`。
+
+## v0.3.1（2026-12-31）
+
+- **航空末敏弹 A1+A2+A4 落地并冻结（D-007）**：改动仅限 `data/aircraft.json` 的 `loadouts.su35sm_rbk500_spbe` 与 `aircraft.su35sm`；三项按决策编号 A1 / A2 / A4 记录，数值以磁盘已落地值为准（不按旧版 Option 1 回改，也不叠加首环 0.34 → 0.44）。
+  - A1 密度：`per_aircraft` **4 → 8**（每架次 8 个落点）。
+  - A2 覆盖：`cep_m` **25 → 60**。
+  - A4 架次 / 响应 / 价格：`sorties` **2 → 3**、`response_turns` **5 → 3**、`cost` **60**（不降价；`support_catalog.json` 的 `cost_lp` 与 `economy_override.json` 同步为 60，防止 45 实验值残留）。
+  - 环值（ring 0 / 1 / 2）**0.34 / 0.30 / 0.18**（第 2 环 0.20 → 0.30、第 3 环 0.10 → 0.18，首环按拍板保持 0.34）；`vehicle_penetration 88`、`vehicle_damage 80` 不动。
+- **百科文案**：`su35sm` 英文改为 eight RBK-500 dispensers / one hundred and twenty sensor-fuzed submunitions。
+- **否决与暂缓**：B1 / B2 / B3（含在 `vehicles.json` 里把 2A72 换 3UBR11）全部否决，包边界写死"禁止写入或覆盖 `vehicles.json`"（D-006）；v0.4 四杠杆（A / B / C / D）全部 STANDBY。
+
+## v0.3.0（2026-12-31）
+
+- **26 项支援全面调价**：`support_catalog.json` 总价 1,217 → **1,046 LP**，总维护 166 → **126 LP**；三支精锐回调为 18 / 22 / 25 LP（合计 65）。价格与 `economy_override.json` 锁步，安装器照常合并。
+- **阶段解锁提前**：`molniya-2`、`supercam-s350`、`italmas-54`、`kub-2E`、`lancet-3M`、`orlan-30`、`2S42 Lotos`、`Forpost-RU`、`2S44 Giatsint-K` 提前到 P1；`2S35 Koalitsiya-SV`、`Tornado-S`、`S-70` 提前到 P2。
+- **Bug 修复**：Su-35SM / S-70 英文简介与 `_note` 的「three sorties」改为实际 2 架次；RBK-500 顶层 `vehicle_penetration`/`vehicle_damage` 与首圈倒挂、冗余 `id`、缺 `weapon` 字段修正；29 条百科 `photo.title` 去掉 “— reference photograph”；`Tornado-S` 名称改为 “Tornado-S 300mm MLRS” 并补末敏弹描述；`elite_infantry_attachments` 侦察组描述与 `infantry.json`（six-man）对齐；安装器增量中文 PO 保留头部（Content-Type / Language）。
+- **BUG-01 复核不改**：`SENSOR_FUZED` 是引擎原生枚举（`combat/laser_guidance.gd:4`），原版 `SMART`/`BONUS` 同用，末敏弹保持该值。
+- **战报导出器 v2**：修阵营归因与 `DESTROYED!` 解析（同一局重算：敌方 16 车 + 2 步兵，我方 7 车 + 1 班 + 1 架无人机）。
+- 包规模：43 文件 / 9,574,579 B（安装后 44 文件）。
+
+## v0.2.4
 
 - **Su-57 挂载补齐 `weapon_groups`**：5 套挂载（R-77M、R-73、Kh-38、Kh-58UShK、OFAB-500）全部含 `weapon_groups`，修复"空 `weapon_groups`"导致的伤害/UI 异常。
 - **Mi-28NM 反装甲挂载命名统一**：`8× 9M120 Ataka + 2A42 30 mm`（`weapon: "9M120 ATAKA"`），与 Ka-52M 的 `12× 9K121 Vikhr + 2A42 30 mm` 命名风格一致。
