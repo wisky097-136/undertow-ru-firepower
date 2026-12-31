@@ -21,6 +21,7 @@
 import csv
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import zipfile
@@ -28,13 +29,24 @@ from datetime import datetime
 from pathlib import Path
 
 def _desktop() -> Path:
-    r"""可见桌面优先：用户桌面在 %USERPROFILE%\Desktop；OneDrive 仅作镜像。"""
+    r"""可见桌面：本机桌面被重定向到 OneDrive\Desktop，读注册表为准，再退回本地。"""
     home = Path.home()
-    local = home / "Desktop"
-    if local.is_dir():
-        return local
+    try:
+        import winreg
+        with winreg.OpenKey(
+            winreg.HKEY_CURRENT_USER,
+            r"Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders",
+        ) as k:
+            raw, _ = winreg.QueryValueEx(k, "Desktop")
+            p = Path(os.path.expandvars(raw))
+            if p.is_dir():
+                return p
+    except Exception:
+        pass
     od = home / "OneDrive" / "Desktop"
-    return od if od.is_dir() else local
+    if od.is_dir():
+        return od
+    return home / "Desktop"
 
 ROOT = Path(__file__).resolve().parent.parent
 PACK = ROOT / "modpack" / "undertow_ru_firepower"
@@ -136,6 +148,14 @@ for name in ("REVIEW_PACK.md", "ACCEPTANCE.md", "DECISIONS.md", "COPY_MANIFEST.m
     p = DOCS / name
     if p.exists():
         (OUT / "05_docs" / name).write_text(p.read_text(encoding="utf-8"), encoding="utf-8")
+# analysis docs (diff notes, review gap, backlog tails) -- inside 05_docs/analysis
+ana = DOCS / "analysis"
+if ana.exists():
+    dst = OUT / "05_docs" / "analysis"
+    dst.mkdir(parents=True, exist_ok=True)
+    for p in sorted(ana.glob("*.md")):
+        (dst / p.name).write_text(p.read_text(encoding="utf-8", errors="replace"), encoding="utf-8")
+
 po = DOCS / "locale" / "zh_dlc.po"
 if po.exists():
     (OUT / "05_docs" / "locale" / "zh_dlc.po").write_text(po.read_text(encoding="utf-8"), encoding="utf-8")
@@ -266,8 +286,16 @@ with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
         if p.is_file():
             z.write(p, p.relative_to(OUT).as_posix())
 
+# 同一版本只保留最新一份复审包，避免桌面上出现三个"看起来都像"的 zip
+for old in zip_path.parent.glob(f"firepower_v{VER}_full_review_*.zip"):
+    if old != zip_path:
+        try:
+            old.unlink()
+            print(f"pruned old bundle: {old.name}")
+        except OSError:
+            pass
+
 print(f"zip  : {zip_path}  ({zip_path.stat().st_size:,} B)")
 print(f"files: {sum(1 for _ in OUT.rglob('*') if _.is_file())}")
 print(f"check: verify_exit={code1} leaks_exit={code2}")
 print(f"stage: {OUT}")
-
