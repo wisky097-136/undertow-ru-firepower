@@ -18,7 +18,7 @@
     "HE_82": 40,
     "SMOKE": 6
    },
-   "cost": 20,
+   "cost": 15,
    "support_faction": "russia",
    "type": "SP MORTAR",
    "name_zh": "2S41 自行迫击炮营",
@@ -44,7 +44,7 @@
     "KITOLOV_2": 10,
     "RU_THERMAL_SMOKE": 2
    },
-   "cost": 35,
+   "cost": 25,
    "support_faction": "russia",
    "type": "SP MORTAR",
    "name_zh": "2S40 迫榴炮营",
@@ -70,7 +70,7 @@
     "KITOLOV_2": 10,
     "RU_THERMAL_SMOKE": 2
    },
-   "cost": 45,
+   "cost": 32,
    "support_faction": "russia",
    "type": "SP MORTAR",
    "name_zh": "2S42 空降迫榴炮营",
@@ -98,7 +98,7 @@
     "KRASNOPOL_M2": 16,
     "RU_THERMAL_SMOKE": 2
    },
-   "cost": 50,
+   "cost": 38,
    "support_faction": "russia",
    "type": "SPG",
    "name_zh": "2S43 轮式自行火炮营",
@@ -125,7 +125,7 @@
     "KRASNOPOL_M2": 16,
     "RU_THERMAL_SMOKE": 2
    },
-   "cost": 60,
+   "cost": 45,
    "support_faction": "russia",
    "type": "SPG",
    "name_zh": "2S44 长管自行火炮营",
@@ -153,7 +153,7 @@
     "KRASNOPOL_M2": 12,
     "RU_THERMAL_SMOKE": 2
    },
-   "cost": 75,
+   "cost": 55,
    "support_faction": "russia",
    "type": "SPG",
    "name_zh": "2S35 自行火炮营",
@@ -176,7 +176,7 @@
    "ammo": {
     "TOS_THERMOBARIC": 8
    },
-   "cost": 55,
+   "cost": 40,
    "support_faction": "russia",
    "type": "SPG",
    "name_zh": "TOS-2 轮式温压炮营",
@@ -199,7 +199,7 @@
    "ammo": {
     "TOS_THERMOBARIC": 6
    },
-   "cost": 60,
+   "cost": 45,
    "support_faction": "russia",
    "type": "SPG",
    "name_zh": "TOS-3 履带温压炮营",
@@ -208,7 +208,7 @@
   "ru_tornado_s": {
    "id": "ru_tornado_s",
    "caliber_mm": 300,
-   "name": "Tornado-S 9M544",
+   "name": "Tornado-S 300mm MLRS",
    "description": "A battery of BM-30 Smerch launchers with the Tornado-S upgrade and 9M544 satellite-corrected rockets. Wide area fire with a guided rocket reserved for a single high-value grid.",
    "side": "OPFOR",
    "guns": 3,
@@ -221,12 +221,13 @@
    "relocate_turns": 1,
    "ammo": {
     "HE": 12,
-    "9M544": 8
+    "9M544": 8,
+    "9M55K1_SPBE": 18
    },
-   "cost": 75,
+   "cost": 55,
    "support_faction": "russia",
    "type": "SPG",
-   "name_zh": "旋风-S 火箭炮营",
+   "name_zh": "龙卷风-S 300mm 火箭炮营",
    "description_zh": "300毫米制导火箭炮营，覆盖面广，适合打击集结区与后勤节点。局限：制导火箭锁定呼叫坐标而非持续跟踪机动目标，对高速转移装甲效果有限，且再装填时间较长。"
   },
   "ru_iskander_m": {
@@ -246,7 +247,7 @@
    "ammo": {
     "ISKANDER_M": 3
    },
-   "cost": 100,
+   "cost": 75,
    "support_faction": "russia",
    "type": "SPG",
    "name_zh": "伊斯坎德尔-M 导弹营",
@@ -419,6 +420,68 @@
    "signature": 1.4,
    "name_zh": "9M723 弹道导弹",
    "description_zh": "单发高能战术导弹，依赖卫星与惯性制导精确命中呼叫坐标，毁伤范围集中。局限：不具备动态追瞄移动目标能力，备弹少、重装填慢。"
+  },
+  "9M55K1_SPBE": {
+   "id": "9M55K1_SPBE",
+   "code": "9M55K1",
+   "name": "9M55K1 cluster rocket (SPBE-D)",
+   "short": "9M55K1",
+   "name_zh": "9M55K1 集束火箭弹（SPBE-D）",
+   "guidance": "UNGUIDED",
+   "blast_rings": [
+    {
+     "vehicle_hit": 0.3,
+     "fragment_penetration": 78,
+     "vehicle_damage": 62,
+     "infantry_hit": 0.0,
+     "infantry_damage": 0,
+     "hit_location": "hull_roof"
+    },
+    {
+     "vehicle_hit": 0.16,
+     "fragment_penetration": 76,
+     "vehicle_damage": 62,
+     "infantry_hit": 0.0,
+     "infantry_damage": 0,
+     "hit_location": "hull_roof"
+    },
+    {
+     "vehicle_hit": 0.06,
+     "fragment_penetration": 72,
+     "vehicle_damage": 50,
+     "infantry_hit": 0.0,
+     "infantry_damage": 0,
+     "hit_location": "hull_roof"
+    },
+    {
+     "vehicle_hit": 0.02,
+     "fragment_penetration": 68,
+     "vehicle_damage": 38,
+     "infantry_hit": 0.0,
+     "infantry_damage": 0,
+     "hit_location": "hull_roof"
+    },
+    {
+     "vehicle_hit": 0.0,
+     "fragment_penetration": 64,
+     "vehicle_damage": 30,
+     "infantry_hit": 0.0,
+     "infantry_damage": 0,
+     "hit_location": "hull_roof"
+    }
+   ],
+   "submunitions_per_shell": 5,
+   "submunition_spread_cep_m": 140,
+   "shells_per_gun": 1,
+   "suppression": 0,
+   "anti_armour": true,
+   "ammo_code": "SPBE",
+   "signature": 1.15,
+   "_note": "Submunition round: the engine only branches on LASER / GPS when picking targets; SENSOR_FUZED is the value vanilla SMART/BONUS carry, and it has no code path here. Written as UNGUIDED to match the RBK-500 air loadout; damage comes from blast_rings only.",
+   "description_zh": "300 毫米集束末敏火箭弹：每发携带 5 枚 SPBE-D 末端敏感子弹，伞降扫描热源后向车顶垂直起爆成型装药。只对装甲目标有效，对散兵几乎无伤；按无制导方式覆盖落区，不能跟踪已驶离落区的车辆。",
+   "vehicle_penetration": 78,
+   "vehicle_damage": 62,
+   "blast_radius_hexes": 4
   }
  }
 }
