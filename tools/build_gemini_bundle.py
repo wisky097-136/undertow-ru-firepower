@@ -13,11 +13,25 @@ import zipfile
 from datetime import datetime
 from pathlib import Path
 
-def _desktop() -> Path:
-    """真实桌面：OneDrive 重定向时 Path.home()/Desktop 不是可见桌面。"""
+﻿def _desktop() -> Path:
+    r"""可见桌面：读注册表 User Shell Folders；本机桌面重定向到 OneDrive\Desktop。"""
     home = Path.home()
+    try:
+        import winreg
+        with winreg.OpenKey(
+            winreg.HKEY_CURRENT_USER,
+            r"Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders",
+        ) as k:
+            raw, _ = winreg.QueryValueEx(k, "Desktop")
+            p = Path(str(raw).replace("%USERPROFILE%", str(home)))
+            if p.is_dir():
+                return p
+    except Exception:
+        pass
     od = home / "OneDrive" / "Desktop"
-    return od if od.is_dir() else home / "Desktop"
+    if od.is_dir():
+        return od
+    return home / "Desktop"
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "out" / "full_review"
