@@ -11,6 +11,7 @@ Layout inside the zip (extract anywhere, run install_firepower.cmd):
 from __future__ import annotations
 
 import hashlib
+import json
 import shutil
 import sys
 import time
@@ -18,20 +19,24 @@ import zipfile
 from pathlib import Path
 
 def _desktop() -> Path:
-    """真实桌面：OneDrive 重定向时 Path.home()/Desktop 不是可见桌面。"""
+    r"""可见桌面优先：用户桌面在 %USERPROFILE%\Desktop；OneDrive 仅作镜像。"""
     home = Path.home()
+    local = home / "Desktop"
+    if local.is_dir():
+        return local
     od = home / "OneDrive" / "Desktop"
-    return od if od.is_dir() else home / "Desktop"
+    return od if od.is_dir() else local
 
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(r"E:\SteamLibrary\steamapps\workshop\content\1286220\3834750007\sw_work\firepower_v02_work")
+VER = json.loads((ROOT / "modpack" / "undertow_ru_firepower" / "mod.json").read_text(encoding="utf-8"))["version"]
 PACK = ROOT / "modpack" / "undertow_ru_firepower"
 INSTALLER = ROOT / "Installer"
 DOCS = ROOT / "docs"
 DESKTOP = _desktop()
 
-README_ZH = """西线暗潮 · 俄军场外支援扩展 v0.2（demo）
+README_ZH = """西线暗潮 · 俄军场外支援扩展 v{VER}（demo）
 ========================================
 
 适用：Steel Wolverines 0.8.6.2（Steam / PC）
@@ -102,7 +107,7 @@ def main() -> None:
             man.append(f"| `{p.relative_to(stage).as_posix()}` | {p.stat().st_size:,} | `{sha(p)}` |")
     (stage / "PACKAGE_MANIFEST.md").write_text("\n".join(man) + "\n", encoding="utf-8")
 
-    zpath = DESKTOP / f"WESTERN_UNDERTOW_FIREPOWER_v0.2_{ts}.zip"
+    zpath = DESKTOP / f"WESTERN_UNDERTOW_FIREPOWER_v{VER}_{ts}.zip"
     if zpath.exists():
         zpath.unlink()
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
