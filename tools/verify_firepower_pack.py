@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """undertow_ru_firepower v0.2 自检：数据接线、价格、经济表、立绘、泄漏。
 
@@ -374,6 +374,96 @@ else:
         enemy_placed[key] = enemy_placed.get(key, 0) + 1
     if enemy_placed != enemy_expected:
         errors.append(f"range scenario: enemy placements {enemy_placed} do not match roster {enemy_expected}")
+
+# ---- 末端敏感弹药（SPBE-D）：只允许 ring 的 6 个有效键，步兵零伤 ----
+ART = json.loads((MOD_DIR / "data" / "artillery.json").read_text(encoding="utf-8")) or {}
+RING_KEYS_OK = {"vehicle_hit", "infantry_hit", "fragment_penetration",
+                "vehicle_damage", "infantry_damage", "hit_location"}
+RING_KEYS_DEAD = {"vehicle_penetration", "roof_hit", "suppression"}
+
+
+def check_sensor_fuzed(rings, where):
+    if len(rings) != 5:
+        errors.append(f"{where}: expected 5 blast rings, got {len(rings)}")
+    for i, r in enumerate(rings):
+        dead = sorted(set(r) & RING_KEYS_DEAD)
+        if dead:
+            errors.append(f"{where} ring{i}: dead keys read by nothing: {dead}")
+        unknown = sorted(set(r) - RING_KEYS_OK)
+        if unknown:
+            errors.append(f"{where} ring{i}: unknown ring keys: {unknown}")
+        if str(r.get("hit_location", "")) != "hull_roof":
+            errors.append(f"{where} ring{i}: hit_location must be hull_roof")
+        if float(r.get("infantry_hit", 0.0)) != 0.0 or int(r.get("infantry_damage", 0)) != 0:
+            errors.append(f"{where} ring{i}: sensor-fuzed EFP must not hurt infantry")
+        if int(r.get("fragment_penetration", 0)) < 60:
+            errors.append(f"{where} ring{i}: EFP penetration below 60 mm RHA-equivalent")
+
+
+spbe = ART.get("rounds", {}).get("9M55K1_SPBE")
+if not spbe:
+    errors.append("artillery.json: missing sensor-fuzed round 9M55K1_SPBE")
+else:
+    if int(spbe.get("submunitions_per_shell", 0)) != 5:
+        errors.append("9M55K1_SPBE: submunitions_per_shell must be 5")
+    if int(spbe.get("submunition_spread_cep_m", 0)) <= 0:
+        errors.append("9M55K1_SPBE: submunition_spread_cep_m required (cluster impacts need a footprint)")
+    if int(spbe.get("suppression", 0)) != 0:
+        errors.append("9M55K1_SPBE: suppression must be 0 (EFP has no blast wave)")
+    # 引擎对子弹药弹种不读 guidance（只有 LASER / GPS 两处分流）；原版 SMART/BONUS 写 SENSOR_FUZED。
+    # 复审拍板：与航空末敏弹 su35sm_rbk500_spbe 的 UNGUIDED 对齐，避免"死枚举"歧义。
+    if str(spbe.get("guidance", "")) != "UNGUIDED":
+        errors.append("9M55K1_SPBE: guidance must be UNGUIDED (air SPBE loadout uses UNGUIDED)")
+    if int(spbe.get("blast_radius_hexes", 0)) != 4:
+        errors.append("9M55K1_SPBE: blast_radius_hexes must be 4")
+    check_sensor_fuzed(spbe.get("blast_rings") or [], "9M55K1_SPBE")
+    if int((ART.get("batteries", {}).get("ru_tornado_s", {}).get("ammo", {}) or {}).get("9M55K1_SPBE", 0)) != 18:
+        errors.append("ru_tornado_s: stock of 9M55K1_SPBE must be 18")
+
+spbe_air = (air.get("loadouts") or {}).get("su35sm_rbk500_spbe")
+if not spbe_air:
+    errors.append("aircraft.json: missing loadout su35sm_rbk500_spbe")
+else:
+    if "su35sm_rbk500_spbe" not in ((air.get("aircraft") or {}).get("su35sm", {}).get("loadouts") or []):
+        errors.append("su35sm.loadouts: su35sm_rbk500_spbe not offered")
+    if int(spbe_air.get("per_aircraft", 0)) != 8:
+        errors.append("su35sm_rbk500_spbe: per_aircraft must be 8 (A1)")
+    if bool(spbe_air.get("guided", True)):
+        errors.append("su35sm_rbk500_spbe: cluster bombs are unguided")
+    check_sensor_fuzed(spbe_air.get("blast_rings") or [], "su35sm_rbk500_spbe")
+
+# ---- spbe-air 引擎核查（I_spbe_engine.md）追加的硬约束 ----
+if spbe:
+    # 直击路径读 round 级 vehicle_penetration / vehicle_damage，缺省 35 会把 EFP 打成挠痒。
+    if int(spbe.get("vehicle_penetration", 0)) < 70:
+        errors.append("9M55K1_SPBE: round needs vehicle_penetration >= 70 for the direct-hit path")
+    if int(spbe.get("vehicle_damage", 0)) < 50:
+        errors.append("9M55K1_SPBE: round needs vehicle_damage >= 50 for the direct-hit path")
+    if "blast_as" in spbe:
+        errors.append("9M55K1_SPBE: blast_as is not read by any code path")
+if spbe_air:
+    for dead in ("blast_radius_hexes", "seeker"):
+        if dead in spbe_air:
+            errors.append(f"su35sm_rbk500_spbe: {dead} is not read for air loadouts")
+
+# 航弹挂载必须自带 blast_rings：航空结算复用 _apply_damage_mission，ring 为空 = 零毁伤。
+BOMB_TOKENS = ("OFAB", "FAB", "KAB", "RBK")
+for lid, ldata in (air.get("loadouts") or {}).items():
+    label = f"{lid} {ldata.get('name', '')} {ldata.get('weapon', '')}".upper()
+    if any(tok in label for tok in BOMB_TOKENS) and not (ldata.get("blast_rings") or []):
+        errors.append(f"loadout {lid}: bomb loadout without blast_rings would deal zero damage")
+    if str(ldata.get("guidance", "")).upper() == "UNGUIDED" and not (ldata.get("blast_rings") or []):
+        errors.append(f"loadout {lid}: unguided loadout without blast_rings would deal zero damage")
+
+enc = json.loads((MOD_DIR / "data" / "encyclopedia.json").read_text(encoding="utf-8")) or {}
+for uid in ("ru_tornado_s", "su35sm"):
+    blurb = json.dumps(enc.get("entries", {}).get(uid, {}), ensure_ascii=False)
+    if "SPBE" not in blurb:
+        errors.append(f"encyclopedia {uid}: does not mention the SPBE-D munition")
+for it in items:
+    if it.get("unit_id") in ("ru_tornado_s", "su_35sm"):
+        if "SPBE" not in json.dumps(it, ensure_ascii=False):
+            errors.append(f"support_catalog {it['unit_id']}: munition note does not mention SPBE-D")
 
 # ---- mod.json：每个登记模块的路径都要真存在 ----
 mod_json = json.loads((MOD_DIR / "mod.json").read_text(encoding="utf-8")) or {}
