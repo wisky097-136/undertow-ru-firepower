@@ -1,7 +1,7 @@
 {
   "id": "undertow_ru_firepower",
   "name": "Undertow: Russian Firepower",
-  "version": "0.2.4",
+  "version": "0.3.2",
   "enabled": true,
   "replaces_base": false,
   "description": "Standalone Russian off-map fire support and elite recon package for Steel Wolverines. Designed for modular one-click install and removal without altering base campaign files.",
