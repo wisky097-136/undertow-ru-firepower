@@ -32,12 +32,13 @@
    "offmap_support": {
     "airframes": 1,
     "response_turns": 1,
-    "cost": 15,
+    "cost": 10,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 1
    },
    "description": "Fixed-wing ISR airframe with no rotors and a basic laser designator. Vulnerable to single-shot SAM destruction; smoke breaks laser lock. Arrival: on station on turn 1 of the battle (press TAB to take control).",
    "description_zh": "固定翼侦察机体，无旋翼，配基础激光照射器。抗打击极弱，防空导弹单发即可摧毁；烟幕会切断激光引导。 到场：开战后第 1 回合抵达阵位（按 TAB 切换控制）。",
@@ -73,12 +74,13 @@
    "offmap_support": {
     "airframes": 1,
     "response_turns": 2,
-    "cost": 30,
+    "cost": 20,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 3
    },
    "description": "Fixed-wing artillery spotter with no rotors and a standard laser designator. Single-shot destroyed by SAMs; smoke or cover breaks target lock. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "固定翼炮兵校射机，无旋翼，配标准激光照射器。防空火力单发可击毁；烟幕或遮蔽物会中断锁定。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
@@ -113,12 +115,13 @@
    "offmap_support": {
     "airframes": 1,
     "response_turns": 2,
-    "cost": 50,
+    "cost": 35,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 4
    },
    "description": "Fixed-wing ISR platform with no rotors and enhanced dual-target optical/laser optics. Large profile draws SAM fire; destroyed by a single hit. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "固定翼长航时侦察机，无旋翼，配增强型双目标光电与激光引导。目标明显易招防空，单发命中即毁。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
@@ -177,12 +180,13 @@
    "offmap_support": {
     "airframes": 1,
     "response_turns": 2,
-    "cost": 60,
+    "cost": 45,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 5
    },
    "description": "Twin-ship Orion UCAV flight on a long-endurance station, each airframe carrying one KAB-50 laser-guided bomb. They strike from stand-off altitude and are taken by the pair in turn; a single loss leaves one airframe with its bomb. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "猎户座双机编队长航时警戒，每架挂 1 枚 KAB-50 激光制导炸弹，自高空站外投弹；两架依次出动，损失一架仍有另一架带着炸弹。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
@@ -241,12 +245,13 @@
    "offmap_support": {
     "airframes": 3,
     "response_turns": 2,
-    "cost": 15,
+    "cost": 10,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 1
    },
    "description": "Expendable FPV strike drone for soft targets and attrition. Its RPG-derived shaped charge can crack hull roofs; ERA and composite arrays blunt it, and the commercial-grade control link falls apart under jamming or rifle fire. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "战斗部可击穿车体顶甲，但反应装甲与复合装甲会削弱效果。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
@@ -305,12 +310,13 @@
    "offmap_support": {
     "airframes": 1,
     "response_turns": 2,
-    "cost": 28,
+    "cost": 20,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 2
    },
    "description": "Compact electric loitering munition against exposed infantry, crew-served weapons and thin-skinned trucks. Its shaped charge can crack hull roofs, but the front-arc composite arrays and reinforced bunkers shrug it off; the slow loiter exposes it to point defence. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "小型电动巡飞弹，打暴露步兵、班组武器与薄皮卡车。战斗部可击穿车体顶甲，但正面复合装甲与加固掩体难以打穿；慢速盘旋易被近防火力拦截。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
@@ -369,12 +375,13 @@
    "offmap_support": {
     "airframes": 1,
     "response_turns": 2,
-    "cost": 40,
+    "cost": 28,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 3
    },
    "description": "Precision loitering munition with shaped charge for top attack. Near miss fails to pierce hull roof; stopped by screens or jamming. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "破甲型巡飞弹，可执行攻顶打击。近失弹难以击穿顶甲，且易受防护网与电子干扰影响。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
@@ -433,12 +440,13 @@
    "offmap_support": {
     "airframes": 1,
     "response_turns": 2,
-    "cost": 25,
+    "cost": 18,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 2
    },
    "description": "Long-range piston loitering munition for rear artillery and depots. Slow flight speed exposes it to SHORAD; near miss spares armored hulls. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "长航程巡飞弹，袭扰后方炮兵与节点。飞行速度慢，易被近程防空拦截；近失弹难伤重装甲。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
@@ -497,12 +505,13 @@
    "offmap_support": {
     "airframes": 3,
     "response_turns": 2,
-    "cost": 55,
+    "cost": 40,
     "enemy_allocation": {
      "low": 0.0,
      "medium": 0.0,
      "high": 0.0
-    }
+    },
+    "upkeep": 4
    },
    "description": "Tube-launched compact loitering munition for rapid tactical strikes. Modest warhead loses effect in dense cover; weak against composite armor. Arrival: on station on turn 2 of the battle (press TAB to take control).",
    "description_zh": "筒射小型巡飞弹，适合快速战术打击。战斗部威力有限，受密林掩体削弱，难破复合装甲。 到场：开战后第 2 回合抵达阵位（按 TAB 切换控制）。",
