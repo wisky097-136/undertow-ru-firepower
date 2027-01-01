@@ -7,7 +7,7 @@
 
 | 我想… | 去哪儿 |
 |---|---|
-| 🎯 **下载最新版（推荐）** | **[releases/latest](https://github.com/wisky097-136/undertow-ru-firepower/releases/latest)** |
+| 🎯 **下载最新版（唯一入口）** | **[releases/latest](https://github.com/wisky097-136/undertow-ru-firepower/releases/latest)** —— 它每次自动跳到最新版本页，不用改链接 |
 | 📚 找旧版本 | [全部 Releases（v0.2.0 → v0.3.3 共 9 个）](https://github.com/wisky097-136/undertow-ru-firepower/releases) |
 | 🔧 安装 / 卸载 / 回滚 | [INSTALL.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/INSTALL.md) |
 | 📝 看更新日志 | [CHANGELOG.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/CHANGELOG.md) |
@@ -21,7 +21,6 @@
 | 项目 | 内容 |
 |---|---|
 | 最新版下载 | <https://github.com/wisky097-136/undertow-ru-firepower/releases/latest> |
-| 版本页 | <https://github.com/wisky097-136/undertow-ru-firepower/releases/tag/v0.3.3> |
 | 资产文件 | `WESTERN_UNDERTOW_FIREPOWER_v0.3.3_20270101_1158.zip`（23,999,686 字节，约 22.9 MiB） |
 | SHA256 | `627f9087f509758db04523a12c84b7ebe629f4de9f80b1e9b92a112f4f64eb92` |
 | 直链（仅给脚本/镜像，**普通玩家别存**） | <https://github.com/wisky097-136/undertow-ru-firepower/releases/download/v0.3.3/WESTERN_UNDERTOW_FIREPOWER_v0.3.3_20270101_1158.zip> |
