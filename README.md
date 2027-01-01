@@ -1,3 +1,52 @@
+<!-- total-entry-nav:start -->
+
+## 🚀 总入口 · 只看这一页
+
+> **维护约定**：本区块是《俄军火力包》**唯一的链接入口**。公告、群消息、演示页、安装器完成页需要指路时，一律指回本页，不再各自维护版本号、资产名和下载直链。
+> 发新版时**只改本区块的「当前版本」一行**（版本号 / 资产名 / 大小 / SHA256），其余链接全部自动跟随。
+
+| 我想… | 去哪儿 |
+|---|---|
+| 🎯 **下载最新版（推荐）** | **[releases/latest](https://github.com/wisky097-136/undertow-ru-firepower/releases/latest)** |
+| 📚 找旧版本 | [全部 Releases（v0.2.0 → v0.3.3 共 9 个）](https://github.com/wisky097-136/undertow-ru-firepower/releases) |
+| 🔧 安装 / 卸载 / 回滚 | [INSTALL.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/INSTALL.md) |
+| 📝 看更新日志 | [CHANGELOG.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/CHANGELOG.md) |
+| 🐞 反馈问题 / 报 bug | [Issues](https://github.com/wisky097-136/undertow-ru-firepower/issues) |
+| 🧩 自己接 mod / 查字段 | [MODDING.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/MODDING.md) · [DATA_REFERENCE.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/DATA_REFERENCE.md) |
+| 🇨🇳 中文本地化 | [SteelWolverines-zh-CN](https://github.com/wisky097-136/SteelWolverines-zh-CN)（Cpt-Ryo 汉化的润色版；反馈仍请走上面主仓库 Issues） |
+| 🙏 致谢 / 素材许可 | [CREDITS.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/CREDITS.md) · [LICENSE-ASSETS.txt](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/LICENSE-ASSETS.txt) · [LICENSE-CODE.txt](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/LICENSE-CODE.txt) |
+
+### 当前版本：**v0.3.3**
+
+| 项目 | 内容 |
+|---|---|
+| 最新版下载 | <https://github.com/wisky097-136/undertow-ru-firepower/releases/latest> |
+| 版本页 | <https://github.com/wisky097-136/undertow-ru-firepower/releases/tag/v0.3.3> |
+| 资产文件 | `WESTERN_UNDERTOW_FIREPOWER_v0.3.3_20261231_1657.zip`（23,251,241 字节，约 22.2 MiB） |
+| SHA256 | `627f9087f509758db04523a12c84b7ebe629f4de9f80b1e9b92a112f4f64eb92` |
+| 直链（仅给脚本/镜像，**普通玩家别存**） | <https://github.com/wisky097-136/undertow-ru-firepower/releases/download/v0.3.3/WESTERN_UNDERTOW_FIREPOWER_v0.3.3_20261231_1657.zip> |
+
+> 上面的直链带版本号，**发新版就失效**；请始终用 `releases/latest`，它会自动跳到最新一版。
+
+### 安装三步（详见 [INSTALL.md](https://github.com/wisky097-136/undertow-ru-firepower/blob/main/INSTALL.md)）
+
+1. 解压发布 zip 到**任意目录**（不要解压进游戏安装目录）。
+2. 双击 **`安装火力包.cmd`**（等价：`install_firepower.cmd`）。
+3. 进游戏 → 主菜单 → **想定（SCENARIOS）** → 「**火力支援测试靶场**」。
+
+> 兼容 Steel Wolverines **0.8.6.2**；`replaces_base: false`，包内零脚本，卸载用 `uninstall_firepower.cmd`。
+
+### 维护说明（给维护者，也是唯一的版本号出处）
+
+1. **唯一入口 = 本页**：`https://github.com/wisky097-136/undertow-ru-firepower`。任何地方要写下载地址，就写 `releases/latest`，不写 `releases/tag/vX.Y.Z`、不写 `releases/download/...` 资产直链。
+2. **发新版只改三处**：本区块「当前版本」表的版本号 / 资产名+大小 / SHA256；`CHANGELOG.md` 顶部新增一节；仓库 description 里的版本号。
+3. **其余文档一律链本页**，不再各自复制版本号和附件大小——历史上 `demo-v0.1` 的说明在 7 个文件里写了 7 份，已经漂移成「Demo v0.2 / 5.1MB」，而实际是「Demo v0.3 / 17.8MB」。
+4. ISSUES / 讨论：只用主仓库 Issues。本仓库无 wiki（`/wiki` 会跳回首页）、无 GitHub Pages、无 issue 模板，故本页不提供这些入口。
+
+<!-- total-entry-nav:end -->
+
+---
+
 # Undertow: Russian Firepower ——《钢铁意志》俄军火力扩展包
 
 一个给《Steel Wolverines - Modern Armored Combat》（玩家常称"钢铁意志"）用的**纯数据**俄军火力 mod：
@@ -5,7 +54,7 @@
 29 张立绘、一张独立测试靶场，以及一个不碰原版 PCK 的独立安装器。
 
 - mod id：`undertow_ru_firepower`
-- 当前包版本：`0.3.2`（`modpack/undertow_ru_firepower/mod.json`）
+- 当前包版本：`0.3.3`（`modpack/undertow_ru_firepower/mod.json`）
 - 目标游戏版本：Steel Wolverines **0.8.6.2**（原版 PCK 基线 SHA256 `672ca2477191c13e37c0635970d7a06c7f0cbe872b9009eb8ce35b0329b4a5da`）
 - `replaces_base: false`，包内**零脚本**（没有任何 `.gd`/`.gdc`/`.pck` 替换或注入）
 - 面向人群：想在 PvP / 遭遇战里用俄系火力打"图外支援 + 无人机照射 + 战机架次"的玩家；以及想照着接自己 mod 的模组作者
@@ -85,7 +134,7 @@
 | [MODDING.md](MODDING.md) | 给模组作者：目录结构、合并规则、复用方式、冲突面 |
 | [DATA_REFERENCE.md](DATA_REFERENCE.md) | 我们数据的字段表（aircraft / loadouts / artillery / uavs / infantry / encyclopedia / support_catalog / economy_override） |
 | [CREDITS.md](CREDITS.md) | 致谢与免责声明 |
-| [CHANGELOG.md](CHANGELOG.md) | v0.1 → v0.3.2 变更 |
+| [CHANGELOG.md](CHANGELOG.md) | v0.1 → v0.3.3 变更 |
 | [LICENSE-CODE.txt](LICENSE-CODE.txt) | 代码/数据许可（MIT） |
 | [LICENSE-ASSETS.txt](LICENSE-ASSETS.txt) | 美术与第三方素材说明 |
 
